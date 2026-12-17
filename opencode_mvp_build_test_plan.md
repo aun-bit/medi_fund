@@ -1,55 +1,69 @@
-# MEDIFUND AI — OpenCode MVP Build & Testing Specification
+# MEDIFUND AI — OpenCode MVP Build & Testing Specification (Canonical)
 
-**Target Agent:** OpenCode (CLI / Coding Agent)  
-**Project Scope:** Finance • Medicine • Procurement (Strictly NO Contracts, Utilities, or Payroll)  
-**Tech Stack:** Python 3.10+, Pandas, Streamlit, Matplotlib/Plotly (optional), Pytest  
+**Canonical Location:** `medi_fund/OPENCODE_MVP_PLAN.md` *(Delete any duplicate copy outside the repo root to avoid drift and reference this file from `README.md`.)*
+
+**Target Agent:** OpenCode (CLI / Coding Agent)
+
+**Project Scope:** Finance • Medicine • Procurement *(Strictly NO Contracts, Utilities, or Payroll)*
+
+**Tech Stack:** Python 3.10+, Pandas, Streamlit *(native Streamlit charts only—no Matplotlib/Plotly needed)*, Pytest
+
 **Core Rule:** Deterministic Python math for all financial calculations and alerts. AI is strictly optional for plain-language summaries (with rule-based template fallbacks).
+
+**Unit Convention (STRICT):** All numeric monetary values in CSVs, code, and formulas are stored in **PKR Millions** (e.g., `100.0` = Rs. 100 million). Every dashboard table, KPI, chart label, and alert banner **must** explicitly display `(Rs. Million)` or `Rs. X.XM`.
 
 ---
 
 ## 📁 Required Project Structure
 
-OpenCode should generate the following minimal, clean directory layout:
+Standardize the workspace inside the `medi_fund` repo root so imports (`from src...`) and `python -m pytest -v` work reliably without extra packaging:
 
 ```text
-medifund_ai/
+medi_fund/
 ├── data/
 │   ├── finance.csv
 │   ├── procurement_orders.csv
 │   └── medicine_stock.csv
 ├── src/
 │   ├── __init__.py
-│   ├── loader.py          # CSV loading & data validation
+│   ├── loader.py          # CSV loading & strict ValueError validation
 │   ├── engine.py          # Non-duplicating commitment accounting & stock-days math
-│   └── alerts.py          # Color alert rules, low-stock flags, & summary templates
+│   └── alerts.py          # Color alert rules, stock flags, & summary templates
 ├── tests/
-│   └── test_engine.py     # Automated pytest suite verifying all business rules
+│   └── test_engine.py     # Automated pytest suite verifying all business & edge-case rules
 ├── app.py                 # Single-file Streamlit dashboard
-└── requirements.txt       # pandas, streamlit, pytest
+├── requirements.txt       # pandas, streamlit, pytest
+├── OPENCODE_MVP_PLAN.md   # This canonical specification
+└── README.md              # Links to OPENCODE_MVP_PLAN.md and run instructions
 ```
 
 ---
 
-## 🗄️ Exact CSV Schemas (Milestone 1 Baseline)
+## 🗄️ Exact CSV Schemas & Seed Data (PKR Millions)
 
 ### 1. `data/finance.csv`
-Columns: `account_code,head_of_account,revised_budget_pkr,cash_released_pkr,prior_year_liability_pkr,last_updated`
 
-Seed Data (amounts in PKR / Rs. Million for easy demo readability, or full PKR—keep consistent across all files; below uses **Rs. Million**):
+Columns: `account_code,head_of_account,revised_budget_pkr_m,cash_released_pkr_m,prior_year_liability_pkr_m,last_updated`
+
 ```csv
-account_code,head_of_account,revised_budget_pkr,cash_released_pkr,prior_year_liability_pkr,last_updated
+account_code,head_of_account,revised_budget_pkr_m,cash_released_pkr_m,prior_year_liability_pkr_m,last_updated
 MED-001,Essential Medicines,100.0,85.0,0.0,2026-12-17
 MED-002,General Medicines,80.0,70.0,0.0,2026-12-17
 EMG-003,Emergency Consumables,50.0,45.0,0.0,2026-12-17
 ```
 
 ### 2. `data/procurement_orders.csv`
-Columns: `po_id,account_code,item_name,vendor,order_value_pkr,invoice_id,bill_status,paid_amount_pkr,order_date`  
-Valid `bill_status` values: `Open Order`, `Unpaid Bill`, `Paid`, `Cancelled`
 
-Seed Data (ensuring **Essential Medicines = Rs. 60M Paid + Rs. 20M Unpaid + Rs. 15M Open = Rs. 95M / 95% Orange** initially):
+Columns: `po_id,account_code,item_name,vendor,order_value_pkr_m,invoice_id,bill_status,paid_amount_pkr_m,order_date`
+
+* **Allowed `bill_status` values (enforced):** `Open Order`, `Unpaid Bill`, `Paid`, `Cancelled`
+* **`paid_amount_pkr_m` consistency rule:** Must equal `order_value_pkr_m` when `bill_status == "Paid"`, and `0.0` for `Open Order`, `Unpaid Bill`, and `Cancelled`.
+* **`invoice_id` rule:** May be blank/null for `Open Order` or `Cancelled`; duplicate checks **ignore** null/empty `invoice_id` values.
+
+Seed data *(Essential Medicines = Rs. 60.0M Paid + Rs. 20.0M Unpaid + Rs. 15.0M Open = Rs. 95.0M / 95.0% Orange)*:
+
 ```csv
-po_id,account_code,item_name,vendor,order_value_pkr,invoice_id,bill_status,paid_amount_pkr,order_date
+po_id,account_code,item_name,vendor,order_value_pkr_m,invoice_id,bill_status,paid_amount_pkr_m,order_date
 PO-101,MED-001,IV Antibiotics Batch A,Alpha Pharma,60.0,INV-501,Paid,60.0,2026-11-01
 PO-102,MED-001,Emergency Insulin Supply,Beta Meds,20.0,INV-502,Unpaid Bill,0.0,2026-11-20
 PO-103,MED-001,Cardiac Emergency Kits,Gamma Health,15.0,,Open Order,0.0,2026-12-10
@@ -62,10 +76,13 @@ PO-303,EMG-003,Surgical Gloves,Delta Care,7.0,,Open Order,0.0,2026-12-14
 ```
 
 ### 3. `data/medicine_stock.csv`
-Columns: `item_id,item_name,account_code,usable_stock_units,avg_daily_consumption,expiry_date,priority_tier`  
-Valid `priority_tier` values: `Critical`, `High`, `Routine`, `Deferrable`
 
-Seed Data (including **3.0 days stock** for a Critical item):
+Columns: `item_id,item_name,account_code,usable_stock_units,avg_daily_consumption,expiry_date,priority_tier`
+
+* **Allowed `priority_tier` values (enforced):** `Critical`, `High`, `Routine`, `Deferrable`
+
+Seed data *(includes **3.0 stock days** for Critical item `ITEM-01`)*:
+
 ```csv
 item_id,item_name,account_code,usable_stock_units,avg_daily_consumption,expiry_date,priority_tier
 ITEM-01,Emergency Oxygen / Insulin,MED-001,300,100,2027-06-30,Critical
@@ -76,127 +93,141 @@ ITEM-04,Sterile Gauze & Bandages,EMG-003,400,80,2027-09-10,High
 
 ---
 
+## 🔒 Validation & Error Contract (Explicit)
+
+All validation functions in `src/loader.py` and mutation functions in `src/engine.py` follow one consistent contract: **raise `ValueError` with a clear, user-readable message on invalid data**. Never silently swallow bad rows.
+
+1. **Required columns check:** Missing any required column in any CSV raises `ValueError("Missing required columns: ...")`.
+2. **Referential integrity:** Both `procurement_orders.account_code` **and** `medicine_stock.account_code` must exist in `finance.account_code`; otherwise raise `ValueError`.
+3. **Duplicates:**
+   * Duplicate `po_id` → raise `ValueError`.
+   * Duplicate non-empty `invoice_id` (strip whitespace; ignore `NaN` and `""`) → raise `ValueError`.
+   * Duplicate `item_id` in `medicine_stock.csv` → raise `ValueError`.
+4. **Numeric & status checks:**
+   * `order_value_pkr_m` must be numeric and `> 0`; `paid_amount_pkr_m` must be numeric and `>= 0`.
+   * `bill_status` must be in `{"Open Order", "Unpaid Bill", "Paid", "Cancelled"}`.
+   * `paid_amount_pkr_m` must equal `order_value_pkr_m` when `bill_status == "Paid"` and `0.0` otherwise.
+   * `usable_stock_units` and `avg_daily_consumption` must be numeric and `>= 0`.
+   * `order_date`, `expiry_date`, and `last_updated` must parse as valid ISO dates (`YYYY-MM-DD`).
+5. **Zero/missing budget:** Allowed in `finance.csv` so the engine can demonstrate safe handling (`Exposure_Pct = None`, status = `"Review"`) without dividing by zero.
+
+---
+
 ## 🚀 MVP Milestones & OpenCode Instructions
 
 ### Milestone 1: Project Scaffold, Data Files & Requirements
-* **Goal:** Set up repository structure, `requirements.txt`, and exact seed CSVs.
-* **Tasks:**
-  1. Create `requirements.txt` with `pandas`, `streamlit`, and `pytest`.
-  2. Create `data/finance.csv`, `data/procurement_orders.csv`, and `data/medicine_stock.csv` using the exact schemas and seed data above.
-* **Verification / Test Gate:**
-  * Run `pip install -r requirements.txt` cleanly.
-  * Confirm all 3 CSVs load via `pandas.read_csv()` without null header errors.
 
----
+* **Tasks:** Create `requirements.txt` (`pandas`, `streamlit`, `pytest`), `src/__init__.py`, `data/*.csv` with the exact schemas above, and a brief `README.md` referencing `OPENCODE_MVP_PLAN.md`.
+* **Test Gate:** Dependencies install cleanly via `python -m pip install -r requirements.txt` and all 3 CSVs load without column errors.
 
 ### Milestone 2: Data Loader & Validation (`src/loader.py`)
-* **Goal:** Safely load CSVs and reject bad/duplicate records before calculations run.
-* **Tasks:**
-  1. Implement `load_data(data_dir="data")` returning `(finance_df, orders_df, stock_df)`.
-  2. Implement `validate_orders(orders_df, valid_account_codes)` that checks and flags:
-     * Missing or unknown `account_code`
-     * Duplicate `po_id`
-     * Duplicate non-empty `invoice_id`
-  3. Implement `validate_finance(finance_df)` that flags zero or missing `revised_budget_pkr`.
-* **Verification / Test Gate (`pytest`):**
-  * Duplicate `po_id` or duplicate `invoice_id` raises a validation error or returns a flagged error list.
-  * Missing/unknown `account_code` is caught and flagged.
 
----
+* **Functions:**
+  * `load_data(data_dir: str = "data") -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]`
+  * `validate_finance(finance_df: pd.DataFrame) -> pd.DataFrame` *(raises `ValueError` on missing columns/duplicate `account_code`/invalid dates; allows zero/NaN budget for Review flagging)*
+  * `validate_orders(orders_df: pd.DataFrame, valid_account_codes: set[str]) -> pd.DataFrame` *(enforces all schema, status, paid-amount, non-empty invoice duplicate, and PO duplicate rules)*
+  * `validate_stock(stock_df: pd.DataFrame, valid_account_codes: set[str]) -> pd.DataFrame` *(enforces required columns, duplicate `item_id`, allowed `priority_tier`, numeric non-negative values, and valid `account_code`)*
+* **Test Gate:** Invalid columns, unknown statuses, duplicate PO/invoice IDs, and bad `account_code` in orders or stock all raise `ValueError`.
 
 ### Milestone 3: Core Calculation Engine (`src/engine.py`)
-* **Goal:** Implement deterministic, non-duplicating commitment accounting and medicine stock-days math.
+
 * **Formulas (Exact):**
-  * Exclude rows where `bill_status == "Cancelled"`.
-  * `Paid = sum(order_value_pkr where bill_status == "Paid")`
-  * `Unpaid_Bills = sum(order_value_pkr where bill_status == "Unpaid Bill")`
-  * `Open_Orders = sum(order_value_pkr where bill_status == "Open Order")`
+  * Exclude rows where `bill_status == "Cancelled"`. Raise `ValueError` if an unknown `bill_status` is encountered.
+  * `Paid = sum(order_value_pkr_m where bill_status == "Paid")`
+  * `Unpaid_Bills = sum(order_value_pkr_m where bill_status == "Unpaid Bill")`
+  * `Open_Orders = sum(order_value_pkr_m where bill_status == "Open Order")`
   * `Budget_Exposure = Paid + Unpaid_Bills + Open_Orders`
-  * `Uncommitted_Budget = revised_budget_pkr - Budget_Exposure`
-  * `Exposure_Pct = (Budget_Exposure / revised_budget_pkr) * 100` *(If budget <= 0 or NaN, set `Exposure_Pct = None` and flag `"Review Budget"`—NEVER divide by zero.)*
-  * `Stock_Days = usable_stock_units / avg_daily_consumption` *(If consumption <= 0 or NaN, set `Stock_Days = None` and flag `"No Consumption Data"`.)*
-* **Functions to Implement:**
+  * `Uncommitted_Budget = revised_budget_pkr_m - Budget_Exposure`
+  * `Exposure_Pct = (Budget_Exposure / revised_budget_pkr_m) * 100` *(If budget is `NaN` or `<= 0`, set `Exposure_Pct = None` — never divide by zero.)*
+  * `Stock_Days = usable_stock_units / avg_daily_consumption` *(If consumption is `NaN` or `<= 0`, set `Stock_Days = None` — never divide by zero.)*
+* **Functions:**
   1. `calculate_budget_summary(finance_df, orders_df) -> pd.DataFrame`
-  2. `calculate_stock_risk(stock_df) -> pd.DataFrame` (sorted ascending by `Stock_Days`)
-  3. `add_purchase_order(orders_df, new_po_dict) -> pd.DataFrame` (rejects duplicate `po_id` / `invoice_id`)
-  4. `transition_bill_to_paid(orders_df, po_id) -> pd.DataFrame` (moves `Unpaid Bill` → `Paid`, sets `paid_amount_pkr = order_value_pkr`)
-* **Verification / Test Gate (`pytest`):**
-  * Baseline `MED-001`: Budget `100.0`, Paid `60.0`, Unpaid `20.0`, Open `15.0` → Exposure `95.0` (`95.0%`), Uncommitted `5.0`.
-  * Adding a new `10.0` Open Order to `MED-001` → Exposure `105.0` (`105.0%`), Uncommitted `-5.0`.
-  * Transitioning `PO-102` (`20.0`, `Unpaid Bill` → `Paid`) → Paid becomes `80.0`, Unpaid becomes `0.0`, **Total Exposure remains `95.0`**.
-  * `ITEM-01` (`300` units, `100/day`) → `Stock_Days == 3.0`.
-  * Zero budget account → does not raise `ZeroDivisionError`; returns flagged status.
+  2. `calculate_stock_risk(stock_df) -> pd.DataFrame` *(sorted ascending by `Stock_Days`, with `None` values placed last)*
+  3. `add_purchase_order(orders_df, new_po_dict, valid_account_codes) -> pd.DataFrame` *(validates via `validate_orders` before appending; raises `ValueError` on duplicate `po_id`, duplicate non-empty `invoice_id`, missing fields, invalid status, or bad `account_code`)*
+  4. `transition_bill_to_paid(orders_df, po_id) -> pd.DataFrame` *(preconditions: `po_id` must exist **and** have `bill_status == "Unpaid Bill"`; otherwise raise `ValueError`. On success, sets `bill_status = "Paid"` and `paid_amount_pkr_m = order_value_pkr_m`.)*
 
----
+### Milestone 4: Alert Rules & Summary Generator (`src/alerts.py`)
 
-### Milestone 4: Alert Rules & Plain-Language Summary (`src/alerts.py`)
-* **Goal:** Assign status colors and generate clear, rule-based management recommendations.
-* **Alert Thresholds:**
+* **Budget Alert Thresholds (`Status`):**
+  * `Exposure_Pct is None` → `Review` (`Missing or zero budget`)
   * `Exposure_Pct < 80` → `Green` (`Routine monitoring`)
   * `80 <= Exposure_Pct < 90` → `Amber` (`Review upcoming procurement needs`)
   * `90 <= Exposure_Pct < 100` → `Orange` (`Notify Finance and department head`)
-  * `Exposure_Pct >= 100` → `Red` (`Escalate immediately; distinguish 100% exhausted from >100% exceeded`)
-  * `Exposure_Pct is None` → `Review` (`Missing or zero budget`)
-* **Stock Risk Rules:**
-  * `priority_tier == "Critical"` and `Stock_Days <= 5.0` → `Critical Stock Alert`
-* **Summary Generator:**
-  * Implement `generate_management_summary(summary_df, stock_df) -> list[str]` returning concise, human-readable alert banners (e.g., combining `MED-001` 105% Red alert with `ITEM-01` 3.0 days stock remaining).
-
----
+  * `Exposure_Pct == 100` → `Red` (`Budget exhausted — escalate before new commitments`)
+  * `Exposure_Pct > 100` → `Red` (`Budget exceeded — immediate escalation required`)
+* **Stock Risk Status (`Stock_Status`):**
+  * `Stock_Days is None` → `No Consumption Data` *(neutral gray badge; if `priority_tier == "Critical"`, append `"(Review)"`)*
+  * `priority_tier == "Critical"` and `Stock_Days <= 5.0` → `Critical Stock Alert` *(red badge)*
+  * Otherwise → `Adequate` *(green badge)*
+* **Management Summary Rules:**
+  * `generate_management_summary(summary_df, stock_df) -> list[str]` returns deduplicated plain-language recommendations ordered by urgency:
+    1. `Red` budget accounts (include Rs. million overcommitment or exhaustion)
+    2. `Critical Stock Alert` items (include exact `Stock_Days`)
+    3. `Orange` and `Review` budget accounts
+    4. If none triggered, return `["All accounts and essential medicine stock are within normal thresholds."]`
 
 ### Milestone 5: Streamlit Dashboard (`app.py`)
-* **Goal:** Build a clean, single-file interactive dashboard for the live judge demo.
+
 * **Required UI Components:**
-  1. **Header & Timestamp:** Title *"MEDIFUND AI — Finance, Medicine & Procurement Monitor"* + last successful update timestamp.
-  2. **Top KPI Row:** Total Revised Budget, Total Exposure, Uncommitted Budget, Critical Stock Alerts count.
-  3. **Alert Banners:** Color-coded banners for any `Red` / `Orange` accounts and `Critical` low-stock medicines.
-  4. **Budget Summary Table & Bar Chart:** Table showing `Head of Account`, `Budget`, `Paid`, `Unpaid Bills`, `Open Orders`, `Exposure %`, `Status`; horizontal/vertical bar chart with a dashed `100%` budget line.
-  5. **Medicine Stock-Days Table:** Sorted lowest days remaining first, highlighting `<= 5.0` days in red.
-  6. **Interactive Sidebar / Forms (Live Demo Controls):**
-     * **Add New Purchase Order Form:** Select account code, item name, vendor, order value, PO ID → appends to `st.session_state.orders_df` (validates duplicates) and refreshes dashboard immediately.
-     * **Mark Unpaid Bill as Paid Form:** Select an existing `Unpaid Bill` PO ID → calls `transition_bill_to_paid()` and proves total exposure stays unchanged.
-     * **Reset Demo Data Button:** Reloads original CSVs cleanly.
-  7. **Management Recommendations Panel:** Displays plain-language guidance from `generate_management_summary()`.
+  1. **Header & Timestamp:** Title *"MEDIFUND AI — Finance, Medicine & Procurement Monitor (Rs. Million)"* + `last_updated_at` timestamp (initialized on CSV load and updated on every successful form mutation).
+  2. **Top KPI Row:** Total Revised Budget (Rs. M), Total Exposure (Rs. M), Uncommitted Budget (Rs. M), Critical Stock Alerts count.
+  3. **Alert Banners:** Color-coded banners for `Red`, `Orange`, `Review`, and `Critical Stock Alert`.
+  4. **Budget Summary Table & Native Bar Chart:** Show `Head of Account`, `Budget (Rs. M)`, `Paid`, `Unpaid Bills`, `Open Orders`, `Exposure %`, `Status`; render exposure using native `st.bar_chart` (no external charting dependency required).
+  5. **Medicine Stock-Days Table:** Sorted lowest days remaining first; clearly label `No Consumption Data` and highlight `Critical Stock Alert` rows.
+  6. **Interactive Sidebar Controls (with `try/except ValueError` UI error handling):**
+     * **Add New Purchase Order Form** → calls `add_purchase_order()`; displays `st.error(str(e))` on invalid/duplicate submission without mutating state.
+     * **Mark Unpaid Bill as Paid Form** → dropdown of `Unpaid Bill` PO IDs calling `transition_bill_to_paid()`; displays `st.error(str(e))` on invalid state.
+     * **Reset Demo Data Button** → reloads original CSVs and updates `last_updated_at`.
+  7. **Management Recommendations Panel:** Renders `generate_management_summary()`.
 
 ---
 
 ## 🧪 Automated Test Suite (`tests/test_engine.py`)
 
-OpenCode **must** create and run `pytest -v` and verify **100% pass** on the following test cases:
+OpenCode **must** create and run `python -m pytest -v` from the `medi_fund/` root and verify **100% pass** on all 11 tests:
 
-1. `test_baseline_med001_exposure`: Assert `MED-001` exposure is `95.0`, uncommitted is `5.0`, exposure % is `95.0`, and status is `Orange`.
-2. `test_add_po_triggers_red_alert`: Add a `10.0` Open Order to `MED-001`; assert exposure becomes `105.0`, exposure % is `105.0`, uncommitted is `-5.0`, and status is `Red`.
-3. `test_duplicate_po_and_invoice_rejected`: Attempt adding an existing `po_id` (`PO-101`) or `invoice_id` (`INV-501`); assert duplicate is rejected and total exposure does not change.
-4. `test_unpaid_to_paid_preserves_total_exposure`: Transition `PO-102` (`20.0`) from `Unpaid Bill` to `Paid`; assert `Paid` increases by `20.0`, `Unpaid` decreases by `20.0`, and **Total Exposure stays exactly `95.0`**.
-5. `test_medicine_stock_days_and_critical_flag`: Assert `ITEM-01` has `3.0` stock days remaining and is flagged as a `Critical Stock Alert`.
-6. `test_zero_budget_no_division_by_zero`: Pass an account with `revised_budget_pkr = 0.0`; assert no exception is raised and status is `Review`.
-7. `test_zero_consumption_no_division_by_zero`: Pass a medicine with `avg_daily_consumption = 0`; assert no exception is raised and stock status is `No Consumption Data`.
+1. `test_baseline_med001_exposure`: `calculate_budget_summary` returns `MED-001` exposure `95.0`, uncommitted `5.0`, exposure % `95.0`, status `Orange`.
+2. `test_add_po_triggers_red_alert`: `add_purchase_order` adds a `10.0` Open Order to `MED-001` → exposure `105.0`, exposure % `105.0`, uncommitted `-5.0`, status `Red`.
+3. `test_duplicate_po_and_invoice_rejected`: `add_purchase_order` raises `ValueError` for duplicate `po_id` (`PO-101`) and duplicate non-empty `invoice_id` (`INV-501`), while allowing blank `invoice_id` on new Open Orders.
+4. `test_unpaid_to_paid_preserves_total_exposure`: `transition_bill_to_paid` moves `PO-102` (`20.0`) from `Unpaid Bill` to `Paid` → `Paid` becomes `80.0`, `Unpaid` becomes `0.0`, **total exposure stays `95.0`**.
+5. `test_transition_rejects_non_unpaid_po`: `transition_bill_to_paid` raises `ValueError` when called with a missing PO, an already `Paid` PO (`PO-101`), an `Open Order` (`PO-103`), or a `Cancelled` PO.
+6. `test_cancelled_orders_excluded`: A `Cancelled` order does not contribute to `Paid`, `Unpaid_Bills`, `Open_Orders`, or `Budget_Exposure`.
+7. `test_invalid_status_and_missing_column_rejected`: `validate_orders` raises `ValueError` for an unknown `bill_status` or missing required column.
+8. `test_stock_account_validation`: `validate_stock` raises `ValueError` when `medicine_stock.account_code` is not in `finance.account_code`.
+9. `test_medicine_stock_days_and_critical_flag`: `calculate_stock_risk` computes `ITEM-01` = `3.0` stock days and flags `Critical Stock Alert`.
+10. `test_zero_budget_no_division_by_zero`: Account with `revised_budget_pkr_m = 0.0` produces `Exposure_Pct = None` and status `Review` with no exception.
+11. `test_zero_consumption_and_summary_output`: Medicine with `avg_daily_consumption = 0` produces `Stock_Days = None` and `No Consumption Data` (no exception), and `generate_management_summary` includes `Red`/`Critical Stock Alert` messages without duplicates.
 
 ---
 
-## ✅ Final Verification Commands for OpenCode
+## ✅ Final Verification Commands (Windows / Cross-Platform)
 
-Run these commands in order before declaring the MVP complete:
+Run from the `medi_fund/` repo root:
 
-```bash
-# 1. Install dependencies
-pip install -r requirements.txt
+```powershell
+# 1. Create and activate virtual environment (recommended on Windows)
+python -m venv .venv
+.venv\Scripts\activate
 
-# 2. Run automated tests (must show 7 passed, 0 failed)
-pytest -v
+# 2. Install dependencies
+python -m pip install -r requirements.txt
 
-# 3. Smoke-test Streamlit app launch (no syntax/import errors)
+# 3. Run automated test suite (must show 11 passed, 0 failed)
+python -m pytest -v
+
+# 4. Syntax/import smoke check
 python -m py_compile app.py src/loader.py src/engine.py src/alerts.py
 
-# 4. Run the live dashboard
+# 5. Launch live web dashboard
 streamlit run app.py
 ```
 
 ---
 
-## 🎤 5-Step Judge Demo Checklist (Once App Runs)
-1. Show **Essential Medicines (`MED-001`)** at Rs. 100M budget, Rs. 95M exposed (**95% — Orange**).
-2. Submit a new **Rs. 10M PO** via the sidebar form.
-3. Show the dashboard update instantly to **105% (Red)** with a **Rs. 5M overcommitment** warning.
-4. Point to **Emergency Oxygen / Insulin (`ITEM-01`)** showing **3.0 stock days remaining** with the Critical alert banner.
-5. Transition **`PO-102` (Rs. 20M Unpaid Bill)** to **Paid** and prove total budget exposure does **not** increase.
+## 🎤 5-Step Judge Demo Checklist
+
+1. Show **Essential Medicines (`MED-001`)** at Rs. 100.0M budget, Rs. 95.0M exposed (**95.0% — Orange**).
+2. Submit a new **Rs. 10.0M PO** via the sidebar form.
+3. Show the dashboard update instantly to **105.0% (Red)** with a **Rs. 5.0M overcommitment** warning.
+4. Point to **Emergency Oxygen / Insulin (`ITEM-01`)** showing **3.0 stock days remaining** with the `Critical Stock Alert` banner.
+5. Transition **`PO-102` (Rs. 20.0M Unpaid Bill)** to **Paid** and prove total budget exposure does **not** increase.
