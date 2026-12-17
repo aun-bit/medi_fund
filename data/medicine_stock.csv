@@ -1,0 +1,5 @@
+item_id,item_name,account_code,usable_stock_units,avg_daily_consumption,expiry_date,priority_tier
+ITEM-01,Emergency Oxygen / Insulin,MED-001,300,100,2027-06-30,Critical
+ITEM-02,IV Antibiotics Batch A,MED-001,1200,150,2027-08-15,High
+ITEM-03,Analgesics & Antipyretics,MED-002,2500,100,2027-12-01,Routine
+ITEM-04,Sterile Gauze & Bandages,EMG-003,400,80,2027-09-10,High
