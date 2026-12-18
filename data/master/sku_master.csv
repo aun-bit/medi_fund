@@ -1,0 +1,51 @@
+sku,item_name,account_code,category,supplier,unit_cost_pkr,reorder_point,stock_on_hand,lead_time_days
+PK-SKU-001,Essential Medicines Item 1,A03927,Essential Medicines,Searle Pakistan,120,100,156,14
+PK-SKU-002,IV & Fluids Item 2,A03927,IV & Fluids,Getz Pharma,1600,100,208,21
+PK-SKU-003,Diagnostics Item 3,A03927,Diagnostics,Martin Dow,120,200,209,14
+PK-SKU-004,Surgical Supplies Item 4,A03942,Surgical Supplies,AGP Limited,850,200,84,21
+PK-SKU-005,Generator & Stores Item 5,A03942,Generator & Stores,PSO Commercial,450,200,488,7
+PK-SKU-006,Essential Medicines Item 6,A03927,Essential Medicines,Medline PK,3200,50,173,30
+PK-SKU-007,IV & Fluids Item 7,A03927,IV & Fluids,Searle Pakistan,1600,200,100,30
+PK-SKU-008,Diagnostics Item 8,A03927,Diagnostics,Getz Pharma,3200,50,601,21
+PK-SKU-009,Surgical Supplies Item 9,A03942,Surgical Supplies,Martin Dow,120,400,290,7
+PK-SKU-010,Generator & Stores Item 10,A03942,Generator & Stores,AGP Limited,850,200,110,21
+PK-SKU-011,Essential Medicines Item 11,A03927,Essential Medicines,PSO Commercial,120,100,237,30
+PK-SKU-012,IV & Fluids Item 12,A03927,IV & Fluids,Medline PK,3200,200,325,30
+PK-SKU-013,Diagnostics Item 13,A03927,Diagnostics,Searle Pakistan,6500,200,312,7
+PK-SKU-014,Surgical Supplies Item 14,A03942,Surgical Supplies,Getz Pharma,850,50,656,45
+PK-SKU-015,Generator & Stores Item 15,A03305,Generator & Stores,Martin Dow,120,400,491,7
+PK-SKU-016,Essential Medicines Item 16,A03927,Essential Medicines,AGP Limited,250,200,533,7
+PK-SKU-017,IV & Fluids Item 17,A03927,IV & Fluids,PSO Commercial,450,400,223,30
+PK-SKU-018,Diagnostics Item 18,A03927,Diagnostics,Medline PK,120,100,160,30
+PK-SKU-019,Surgical Supplies Item 19,A03942,Surgical Supplies,Searle Pakistan,1600,400,518,21
+PK-SKU-020,Generator & Stores Item 20,A03942,Generator & Stores,Getz Pharma,3200,50,698,30
+PK-SKU-021,Essential Medicines Item 21,A03927,Essential Medicines,Martin Dow,850,100,179,30
+PK-SKU-022,IV & Fluids Item 22,A03927,IV & Fluids,AGP Limited,450,200,534,45
+PK-SKU-023,Diagnostics Item 23,A03927,Diagnostics,PSO Commercial,6500,200,450,14
+PK-SKU-024,Surgical Supplies Item 24,A03942,Surgical Supplies,Medline PK,1600,400,359,30
+PK-SKU-025,Generator & Stores Item 25,A03942,Generator & Stores,Searle Pakistan,120,200,689,14
+PK-SKU-026,Essential Medicines Item 26,A03927,Essential Medicines,Getz Pharma,450,200,464,45
+PK-SKU-027,IV & Fluids Item 27,A03927,IV & Fluids,Martin Dow,6500,50,666,45
+PK-SKU-028,Diagnostics Item 28,A03927,Diagnostics,AGP Limited,850,400,81,30
+PK-SKU-029,Surgical Supplies Item 29,A03942,Surgical Supplies,PSO Commercial,250,100,81,7
+PK-SKU-030,Generator & Stores Item 30,A03305,Generator & Stores,Medline PK,250,100,161,45
+PK-SKU-031,Essential Medicines Item 31,A03927,Essential Medicines,Searle Pakistan,120,200,132,7
+PK-SKU-032,IV & Fluids Item 32,A03927,IV & Fluids,Getz Pharma,250,200,475,14
+PK-SKU-033,Diagnostics Item 33,A03927,Diagnostics,Martin Dow,850,200,135,7
+PK-SKU-034,Surgical Supplies Item 34,A03942,Surgical Supplies,AGP Limited,120,50,286,7
+PK-SKU-035,Generator & Stores Item 35,A03942,Generator & Stores,PSO Commercial,450,100,397,30
+PK-SKU-036,Essential Medicines Item 36,A03927,Essential Medicines,Medline PK,450,200,605,21
+PK-SKU-037,IV & Fluids Item 37,A03927,IV & Fluids,Searle Pakistan,120,50,205,14
+PK-SKU-038,Diagnostics Item 38,A03927,Diagnostics,Getz Pharma,450,200,191,45
+PK-SKU-039,Surgical Supplies Item 39,A03942,Surgical Supplies,Martin Dow,850,50,164,21
+PK-SKU-040,Generator & Stores Item 40,A03942,Generator & Stores,AGP Limited,450,50,262,30
+PK-SKU-041,Essential Medicines Item 41,A03927,Essential Medicines,PSO Commercial,450,400,149,30
+PK-SKU-042,IV & Fluids Item 42,A03927,IV & Fluids,Medline PK,6500,50,159,30
+PK-SKU-043,Diagnostics Item 43,A03927,Diagnostics,Searle Pakistan,120,200,213,21
+PK-SKU-044,Surgical Supplies Item 44,A03942,Surgical Supplies,Getz Pharma,850,100,529,45
+PK-SKU-045,Generator & Stores Item 45,A03305,Generator & Stores,Martin Dow,3200,50,563,45
+PK-SKU-046,Essential Medicines Item 46,A03927,Essential Medicines,AGP Limited,1600,200,179,14
+PK-SKU-047,IV & Fluids Item 47,A03927,IV & Fluids,PSO Commercial,120,100,576,30
+PK-SKU-048,Diagnostics Item 48,A03927,Diagnostics,Medline PK,3200,400,159,14
+PK-SKU-049,Surgical Supplies Item 49,A03942,Surgical Supplies,Searle Pakistan,3200,100,583,45
+PK-SKU-050,Generator & Stores Item 50,A03942,Generator & Stores,Getz Pharma,1600,200,581,21

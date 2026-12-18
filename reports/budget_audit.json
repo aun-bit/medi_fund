@@ -1,0 +1,831 @@
+{
+  "generated_at": "2026-12-19T01:57:30",
+  "clean_dir": "D:\\Github\\MEDIFUND AI\\medi_fund\\data\\clean",
+  "units": "PKR millions (Rs. Million)",
+  "budget_years": [
+    "2026-27"
+  ],
+  "tolerance_pkr_million": 0.01,
+  "row_counts": {
+    "budget_releases": 50,
+    "monthly_budget_ledger": 300,
+    "purchase_orders_invoices": 200
+  },
+  "duplicate_key_rows": {
+    "budget_releases": 0,
+    "monthly_budget_ledger": 0,
+    "purchase_orders_invoices": 0
+  },
+  "totals": {
+    "facility_count": 50,
+    "budget_release_row_count": 50,
+    "approved_budget_pkr_million": 669.8,
+    "revised_budget_pkr_million": 684.6,
+    "cash_releases_pkr_million": 434.01,
+    "monthly_release_pkr_million": 434.0095,
+    "committed_pkr_million": 399.8486,
+    "actual_expenditure_pkr_million": 362.6477,
+    "uncommitted_release_pkr_million": 34.1609,
+    "ledger_row_count": 300,
+    "release_lag_pkr_million": 250.59,
+    "cash_release_to_revised_ratio": 0.633961,
+    "release_lag_pct": 36.603856,
+    "release_lag_flag": true,
+    "commitment_overrun_row_count": 51,
+    "commitment_overrun_amount_pkr_million": 2.8268,
+    "commitment_overrun_flag": true,
+    "cumulative_commitment_overrun_flag": false,
+    "po_count": 200,
+    "paid_po_count": 73,
+    "partial_po_count": 77,
+    "unpaid_po_count": 50,
+    "payable_po_count": 127,
+    "po_value_pkr_million": 1441.24,
+    "paid_pkr_million": 887.3,
+    "payable_exposure_pkr_million": 553.94,
+    "payable_exposure_flag": true
+  },
+  "by_account": {
+    "A03927": {
+      "facility_count": 17,
+      "approved_budget_pkr_million": 644.0,
+      "revised_budget_pkr_million": 658.8,
+      "cash_releases_pkr_million": 412.62,
+      "monthly_release_pkr_million": 412.6196,
+      "committed_pkr_million": 380.8419,
+      "actual_expenditure_pkr_million": 345.4212,
+      "uncommitted_release_pkr_million": 31.7777,
+      "ledger_row_count": 102,
+      "release_lag_pkr_million": 246.18,
+      "cash_release_to_revised_ratio": 0.626321,
+      "release_lag_pct": 37.367942,
+      "release_lag_flag": true,
+      "ledger_vs_budget_cash_diff": -0.0004,
+      "ledger_release_reconciles": true,
+      "commitment_overrun_row_count": 23,
+      "commitment_overrun_amount_pkr_million": 2.7606,
+      "commitment_overrun_flag": true,
+      "cumulative_commitment_overrun_flag": false,
+      "max_ledger_uncommitted_diff": 0.0,
+      "po_count": 120,
+      "paid_po_count": 39,
+      "partial_po_count": 47,
+      "unpaid_po_count": 34,
+      "payable_po_count": 81,
+      "po_value_pkr_million": 834.2,
+      "paid_pkr_million": 484.63,
+      "payable_exposure_pkr_million": 349.57,
+      "payable_exposure_pct_of_po_value": 41.904819,
+      "payable_exposure_flag": true,
+      "max_po_value_check_diff": 0.0,
+      "flags": [
+        "RELEASE_LAG",
+        "COMMITMENT_OVERRUN",
+        "PAYABLE_EXPOSURE"
+      ]
+    },
+    "A03305": {
+      "facility_count": 17,
+      "approved_budget_pkr_million": 2.5,
+      "revised_budget_pkr_million": 2.5,
+      "cash_releases_pkr_million": 2.34,
+      "monthly_release_pkr_million": 2.3399,
+      "committed_pkr_million": 2.1896,
+      "actual_expenditure_pkr_million": 1.9685,
+      "uncommitted_release_pkr_million": 0.1503,
+      "ledger_row_count": 102,
+      "release_lag_pkr_million": 0.16,
+      "cash_release_to_revised_ratio": 0.936,
+      "release_lag_pct": 6.4,
+      "release_lag_flag": true,
+      "ledger_vs_budget_cash_diff": -0.0001,
+      "ledger_release_reconciles": true,
+      "commitment_overrun_row_count": 16,
+      "commitment_overrun_amount_pkr_million": 0.0148,
+      "commitment_overrun_flag": true,
+      "cumulative_commitment_overrun_flag": false,
+      "max_ledger_uncommitted_diff": 0.0,
+      "po_count": 12,
+      "paid_po_count": 6,
+      "partial_po_count": 5,
+      "unpaid_po_count": 1,
+      "payable_po_count": 6,
+      "po_value_pkr_million": 90.67,
+      "paid_pkr_million": 66.31,
+      "payable_exposure_pkr_million": 24.36,
+      "payable_exposure_pct_of_po_value": 26.866659,
+      "payable_exposure_flag": true,
+      "max_po_value_check_diff": 0.0,
+      "flags": [
+        "RELEASE_LAG",
+        "COMMITMENT_OVERRUN",
+        "PAYABLE_EXPOSURE"
+      ]
+    },
+    "A03942": {
+      "facility_count": 16,
+      "approved_budget_pkr_million": 23.3,
+      "revised_budget_pkr_million": 23.3,
+      "cash_releases_pkr_million": 19.05,
+      "monthly_release_pkr_million": 19.05,
+      "committed_pkr_million": 16.8171,
+      "actual_expenditure_pkr_million": 15.258,
+      "uncommitted_release_pkr_million": 2.2329,
+      "ledger_row_count": 96,
+      "release_lag_pkr_million": 4.25,
+      "cash_release_to_revised_ratio": 0.817597,
+      "release_lag_pct": 18.240343,
+      "release_lag_flag": true,
+      "ledger_vs_budget_cash_diff": 0.0,
+      "ledger_release_reconciles": true,
+      "commitment_overrun_row_count": 12,
+      "commitment_overrun_amount_pkr_million": 0.0514,
+      "commitment_overrun_flag": true,
+      "cumulative_commitment_overrun_flag": false,
+      "max_ledger_uncommitted_diff": 0.0,
+      "po_count": 68,
+      "paid_po_count": 28,
+      "partial_po_count": 25,
+      "unpaid_po_count": 15,
+      "payable_po_count": 40,
+      "po_value_pkr_million": 516.37,
+      "paid_pkr_million": 336.36,
+      "payable_exposure_pkr_million": 180.01,
+      "payable_exposure_pct_of_po_value": 34.860662,
+      "payable_exposure_flag": true,
+      "max_po_value_check_diff": 0.0,
+      "flags": [
+        "RELEASE_LAG",
+        "COMMITMENT_OVERRUN",
+        "PAYABLE_EXPOSURE"
+      ]
+    }
+  },
+  "flags": {
+    "release_lag_accounts": [
+      "A03927",
+      "A03305",
+      "A03942"
+    ],
+    "commitment_overrun_accounts": [
+      "A03927",
+      "A03305",
+      "A03942"
+    ],
+    "payable_exposure_accounts": [
+      "A03927",
+      "A03305",
+      "A03942"
+    ],
+    "commitment_overrun_row_count": 51,
+    "commitment_overrun_amount_pkr_million": 2.8268,
+    "commitment_overrun_rows": [
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-001",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 5.9729,
+        "committed_pkr_million": 6.1846,
+        "overrun_amount_pkr_million": 0.2117
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-001",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 3.4878,
+        "committed_pkr_million": 3.5069,
+        "overrun_amount_pkr_million": 0.0191
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-002",
+        "year_month": "2026-08",
+        "monthly_release_pkr_million": 0.0215,
+        "committed_pkr_million": 0.0222,
+        "overrun_amount_pkr_million": 0.0007
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-003",
+        "year_month": "2026-08",
+        "monthly_release_pkr_million": 0.0307,
+        "committed_pkr_million": 0.0313,
+        "overrun_amount_pkr_million": 0.0006
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-003",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.2073,
+        "committed_pkr_million": 0.2157,
+        "overrun_amount_pkr_million": 0.0084
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-004",
+        "year_month": "2026-08",
+        "monthly_release_pkr_million": 3.6112,
+        "committed_pkr_million": 3.6849,
+        "overrun_amount_pkr_million": 0.0737
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-004",
+        "year_month": "2026-09",
+        "monthly_release_pkr_million": 0.6047,
+        "committed_pkr_million": 0.607,
+        "overrun_amount_pkr_million": 0.0023
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-004",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 1.7981,
+        "committed_pkr_million": 1.887,
+        "overrun_amount_pkr_million": 0.0889
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-006",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 0.2069,
+        "committed_pkr_million": 0.2111,
+        "overrun_amount_pkr_million": 0.0042
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-006",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.2902,
+        "committed_pkr_million": 0.2999,
+        "overrun_amount_pkr_million": 0.0097
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-007",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 12.9856,
+        "committed_pkr_million": 13.2562,
+        "overrun_amount_pkr_million": 0.2706
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-008",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 0.0705,
+        "committed_pkr_million": 0.0722,
+        "overrun_amount_pkr_million": 0.0017
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-008",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.0215,
+        "committed_pkr_million": 0.0225,
+        "overrun_amount_pkr_million": 0.001
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-009",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 0.124,
+        "committed_pkr_million": 0.1273,
+        "overrun_amount_pkr_million": 0.0033
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-010",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.1814,
+        "committed_pkr_million": 0.1836,
+        "overrun_amount_pkr_million": 0.0022
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-010",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 0.9202,
+        "committed_pkr_million": 0.9461,
+        "overrun_amount_pkr_million": 0.0259
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-012",
+        "year_month": "2026-09",
+        "monthly_release_pkr_million": 0.2261,
+        "committed_pkr_million": 0.2287,
+        "overrun_amount_pkr_million": 0.0026
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-016",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 7.5545,
+        "committed_pkr_million": 7.7525,
+        "overrun_amount_pkr_million": 0.198
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-017",
+        "year_month": "2026-08",
+        "monthly_release_pkr_million": 0.0615,
+        "committed_pkr_million": 0.0617,
+        "overrun_amount_pkr_million": 0.0002
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-017",
+        "year_month": "2026-09",
+        "monthly_release_pkr_million": 0.0921,
+        "committed_pkr_million": 0.0963,
+        "overrun_amount_pkr_million": 0.0042
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-019",
+        "year_month": "2026-08",
+        "monthly_release_pkr_million": 4.4059,
+        "committed_pkr_million": 4.4304,
+        "overrun_amount_pkr_million": 0.0245
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-020",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.0304,
+        "committed_pkr_million": 0.0319,
+        "overrun_amount_pkr_million": 0.0015
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-020",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.0234,
+        "committed_pkr_million": 0.0237,
+        "overrun_amount_pkr_million": 0.0003
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-022",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 7.4938,
+        "committed_pkr_million": 7.7575,
+        "overrun_amount_pkr_million": 0.2637
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-024",
+        "year_month": "2026-09",
+        "monthly_release_pkr_million": 0.0488,
+        "committed_pkr_million": 0.0509,
+        "overrun_amount_pkr_million": 0.0021
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-025",
+        "year_month": "2026-09",
+        "monthly_release_pkr_million": 7.9533,
+        "committed_pkr_million": 8.274,
+        "overrun_amount_pkr_million": 0.3207
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-025",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 11.7443,
+        "committed_pkr_million": 12.0924,
+        "overrun_amount_pkr_million": 0.3481
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-026",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.0042,
+        "committed_pkr_million": 0.0043,
+        "overrun_amount_pkr_million": 0.0001
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-026",
+        "year_month": "2026-08",
+        "monthly_release_pkr_million": 0.0083,
+        "committed_pkr_million": 0.0087,
+        "overrun_amount_pkr_million": 0.0004
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-027",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.0174,
+        "committed_pkr_million": 0.0182,
+        "overrun_amount_pkr_million": 0.0008
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-028",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 1.0774,
+        "committed_pkr_million": 1.1185,
+        "overrun_amount_pkr_million": 0.0411
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-029",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.0081,
+        "committed_pkr_million": 0.0082,
+        "overrun_amount_pkr_million": 0.0001
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-031",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.1673,
+        "committed_pkr_million": 0.1734,
+        "overrun_amount_pkr_million": 0.0061
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-034",
+        "year_month": "2026-08",
+        "monthly_release_pkr_million": 5.6788,
+        "committed_pkr_million": 5.9145,
+        "overrun_amount_pkr_million": 0.2357
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-034",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 7.5811,
+        "committed_pkr_million": 7.754,
+        "overrun_amount_pkr_million": 0.1729
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-034",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.8734,
+        "committed_pkr_million": 0.8837,
+        "overrun_amount_pkr_million": 0.0103
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-034",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 2.4512,
+        "committed_pkr_million": 2.5012,
+        "overrun_amount_pkr_million": 0.05
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-035",
+        "year_month": "2026-09",
+        "monthly_release_pkr_million": 0.0457,
+        "committed_pkr_million": 0.0466,
+        "overrun_amount_pkr_million": 0.0009
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-037",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 1.0656,
+        "committed_pkr_million": 1.0999,
+        "overrun_amount_pkr_million": 0.0343
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-038",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.0229,
+        "committed_pkr_million": 0.0233,
+        "overrun_amount_pkr_million": 0.0004
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-039",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.406,
+        "committed_pkr_million": 0.4225,
+        "overrun_amount_pkr_million": 0.0165
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-040",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.5331,
+        "committed_pkr_million": 0.5452,
+        "overrun_amount_pkr_million": 0.0121
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-041",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.1443,
+        "committed_pkr_million": 0.1444,
+        "overrun_amount_pkr_million": 0.0001
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-041",
+        "year_month": "2026-10",
+        "monthly_release_pkr_million": 0.0511,
+        "committed_pkr_million": 0.0527,
+        "overrun_amount_pkr_million": 0.0016
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-042",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 0.0939,
+        "committed_pkr_million": 0.0968,
+        "overrun_amount_pkr_million": 0.0029
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-043",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 1.2275,
+        "committed_pkr_million": 1.2635,
+        "overrun_amount_pkr_million": 0.036
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-044",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.0486,
+        "committed_pkr_million": 0.0491,
+        "overrun_amount_pkr_million": 0.0005
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-045",
+        "year_month": "2026-07",
+        "monthly_release_pkr_million": 0.0251,
+        "committed_pkr_million": 0.0253,
+        "overrun_amount_pkr_million": 0.0002
+      },
+      {
+        "account_code": "A03305",
+        "facility_id": "PK-FAC-047",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 0.0251,
+        "committed_pkr_million": 0.0262,
+        "overrun_amount_pkr_million": 0.0011
+      },
+      {
+        "account_code": "A03942",
+        "facility_id": "PK-FAC-048",
+        "year_month": "2026-12",
+        "monthly_release_pkr_million": 0.005,
+        "committed_pkr_million": 0.0051,
+        "overrun_amount_pkr_million": 0.0001
+      },
+      {
+        "account_code": "A03927",
+        "facility_id": "PK-FAC-049",
+        "year_month": "2026-11",
+        "monthly_release_pkr_million": 11.591,
+        "committed_pkr_million": 11.9037,
+        "overrun_amount_pkr_million": 0.3127
+      }
+    ]
+  },
+  "reconciliation": {
+    "tolerance_pkr_million": 0.01,
+    "checks": [
+      {
+        "name": "budget_releases_unique_keys",
+        "description": "Duplicate (facility_id, account_code) rows in budget_releases (must be 0)",
+        "expected": 0.0,
+        "actual": 0.0,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.0,
+        "unit": "rows",
+        "status": "PASS"
+      },
+      {
+        "name": "monthly_ledger_unique_keys",
+        "description": "Duplicate (facility_id, account_code, year_month) rows in monthly_budget_ledger (must be 0)",
+        "expected": 0.0,
+        "actual": 0.0,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.0,
+        "unit": "rows",
+        "status": "PASS"
+      },
+      {
+        "name": "purchase_orders_unique_keys",
+        "description": "Duplicate po_id rows in purchase_orders_invoices (must be 0)",
+        "expected": 0.0,
+        "actual": 0.0,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.0,
+        "unit": "rows",
+        "status": "PASS"
+      },
+      {
+        "name": "ledger_monthly_release_vs_budget_cash_releases",
+        "description": "Total monthly ledger releases reconcile to budget_releases cash releases",
+        "expected": 434.01,
+        "actual": 434.0095,
+        "difference": -0.0005,
+        "abs_difference": 0.0005,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "ledger_uncommitted_vs_release_minus_committed",
+        "description": "Ledger uncommitted_release equals monthly_release - committed",
+        "expected": 34.1609,
+        "actual": 34.1609,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "po_value_vs_paid_plus_payable",
+        "description": "PO value equals paid + payable_balance",
+        "expected": 1441.24,
+        "actual": 1441.24,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "account_A03927_ledger_vs_cash_releases",
+        "description": "A03927: ledger monthly releases vs budget cash releases",
+        "expected": 412.62,
+        "actual": 412.6196,
+        "difference": -0.0004,
+        "abs_difference": 0.0004,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "account_A03927_po_value_vs_paid_plus_payable",
+        "description": "A03927: PO value vs paid + payable balance",
+        "expected": 834.2,
+        "actual": 834.2,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "account_A03305_ledger_vs_cash_releases",
+        "description": "A03305: ledger monthly releases vs budget cash releases",
+        "expected": 2.34,
+        "actual": 2.3399,
+        "difference": -0.0001,
+        "abs_difference": 0.0001,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "account_A03305_po_value_vs_paid_plus_payable",
+        "description": "A03305: PO value vs paid + payable balance",
+        "expected": 90.67,
+        "actual": 90.67,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "account_A03942_ledger_vs_cash_releases",
+        "description": "A03942: ledger monthly releases vs budget cash releases",
+        "expected": 19.05,
+        "actual": 19.05,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "account_A03942_po_value_vs_paid_plus_payable",
+        "description": "A03942: PO value vs paid + payable balance",
+        "expected": 516.37,
+        "actual": 516.37,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_approved_budget",
+        "description": "Sum of per-account approved budgets equals direct budget_releases sum",
+        "expected": 669.8,
+        "actual": 669.8,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_revised_budget",
+        "description": "Sum of per-account revised budgets equals direct budget_releases sum",
+        "expected": 684.6,
+        "actual": 684.6,
+        "difference": -0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_cash_releases",
+        "description": "Sum of per-account cash releases equals direct budget_releases sum",
+        "expected": 434.01,
+        "actual": 434.01,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_monthly_release",
+        "description": "Sum of per-account monthly releases equals direct ledger sum",
+        "expected": 434.0095,
+        "actual": 434.0095,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_committed",
+        "description": "Sum of per-account commitments equals direct ledger sum",
+        "expected": 399.8486,
+        "actual": 399.8486,
+        "difference": -0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_actual_expenditure",
+        "description": "Sum of per-account actual expenditure equals direct ledger sum",
+        "expected": 362.6477,
+        "actual": 362.6477,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_po_value",
+        "description": "Sum of per-account PO values equals direct PO sum",
+        "expected": 1441.24,
+        "actual": 1441.24,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_paid",
+        "description": "Sum of per-account paid amounts equals direct PO sum",
+        "expected": 887.3,
+        "actual": 887.3,
+        "difference": -0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      },
+      {
+        "name": "sum_accounts_equals_total_payable",
+        "description": "Sum of per-account payable balances equals direct PO sum",
+        "expected": 553.94,
+        "actual": 553.94,
+        "difference": 0.0,
+        "abs_difference": 0.0,
+        "tolerance": 0.01,
+        "unit": "Rs. M",
+        "status": "PASS"
+      }
+    ],
+    "all_passed": true,
+    "failed_checks": []
+  }
+}

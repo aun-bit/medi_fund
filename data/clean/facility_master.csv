@@ -1,0 +1,51 @@
+facility_id,facility_name,district,tehsil,province,level,total_beds,icu_beds,population_ref
+PK-FAC-001,Mailsi DHQ Hospital #1,Vehari,Mailsi,Punjab,DHQ Hospital,400,20,1583220
+PK-FAC-002,Vehari THQ Hospital #2,Vehari,Vehari,Punjab,THQ Hospital,400,40,282193
+PK-FAC-003,Multan City RHC #3,Multan,Multan City,Punjab,RHC,100,5,350393
+PK-FAC-004,Lahore City BHU #4,Lahore,Lahore City,Punjab,BHU,100,8,2126253
+PK-FAC-005,Faisalabad City Teaching Hospital #5,Faisalabad,Faisalabad City,Punjab,Teaching Hospital,50,4,888232
+PK-FAC-006,Rawalpindi DHQ Hospital #6,Rawalpindi,Rawalpindi,Punjab,DHQ Hospital,600,60,835148
+PK-FAC-007,Bahawalpur City THQ Hospital #7,Bahawalpur,Bahawalpur City,Punjab,THQ Hospital,50,5,1144873
+PK-FAC-008,Sahiwal RHC #8,Sahiwal,Sahiwal,Punjab,RHC,600,48,825762
+PK-FAC-009,Gujranwala BHU #9,Gujranwala,Gujranwala,Punjab,BHU,50,5,1240099
+PK-FAC-010,Sialkot Teaching Hospital #10,Sialkot,Sialkot,Punjab,Teaching Hospital,400,20,1983839
+PK-FAC-011,DG Khan DHQ Hospital #11,DG Khan,DG Khan,Punjab,DHQ Hospital,100,5,846684
+PK-FAC-012,Dunyapur THQ Hospital #12,Lodhran,Dunyapur,Punjab,THQ Hospital,400,20,783913
+PK-FAC-013,Gulshan RHC #13,Karachi,Gulshan,Sindh,RHC,50,4,845164
+PK-FAC-014,Islamabad BHU #14,Islamabad,Islamabad,ICT,BHU,200,10,591037
+PK-FAC-015,Peshawar Teaching Hospital #15,Peshawar,Peshawar,KPK,Teaching Hospital,400,32,1315405
+PK-FAC-016,Quetta DHQ Hospital #16,Quetta,Quetta,Balochistan,DHQ Hospital,200,16,1152267
+PK-FAC-017,Mailsi THQ Hospital #17,Vehari,Mailsi,Punjab,THQ Hospital,100,10,1577524
+PK-FAC-018,Vehari RHC #18,Vehari,Vehari,Punjab,RHC,100,10,821360
+PK-FAC-019,Multan City BHU #19,Multan,Multan City,Punjab,BHU,50,2,1674745
+PK-FAC-020,Lahore City Teaching Hospital #20,Lahore,Lahore City,Punjab,Teaching Hospital,400,20,1374809
+PK-FAC-021,Faisalabad City DHQ Hospital #21,Faisalabad,Faisalabad City,Punjab,DHQ Hospital,100,5,1364555
+PK-FAC-022,Rawalpindi THQ Hospital #22,Rawalpindi,Rawalpindi,Punjab,THQ Hospital,400,32,1197101
+PK-FAC-023,Bahawalpur City RHC #23,Bahawalpur,Bahawalpur City,Punjab,RHC,50,4,2019427
+PK-FAC-024,Sahiwal BHU #24,Sahiwal,Sahiwal,Punjab,BHU,50,2,1035211
+PK-FAC-025,Gujranwala Teaching Hospital #25,Gujranwala,Gujranwala,Punjab,Teaching Hospital,30,2,1971952
+PK-FAC-026,Sialkot DHQ Hospital #26,Sialkot,Sialkot,Punjab,DHQ Hospital,600,60,870801
+PK-FAC-027,DG Khan THQ Hospital #27,DG Khan,DG Khan,Punjab,THQ Hospital,600,60,567310
+PK-FAC-028,Dunyapur RHC #28,Lodhran,Dunyapur,Punjab,RHC,200,10,928976
+PK-FAC-029,Gulshan BHU #29,Karachi,Gulshan,Sindh,BHU,600,30,356026
+PK-FAC-030,Islamabad Teaching Hospital #30,Islamabad,Islamabad,ICT,Teaching Hospital,50,5,1611303
+PK-FAC-031,Peshawar DHQ Hospital #31,Peshawar,Peshawar,KPK,DHQ Hospital,30,2,298016
+PK-FAC-032,Quetta THQ Hospital #32,Quetta,Quetta,Balochistan,THQ Hospital,400,40,1587153
+PK-FAC-033,Mailsi RHC #33,Vehari,Mailsi,Punjab,RHC,30,3,1225891
+PK-FAC-034,Vehari BHU #34,Vehari,Vehari,Punjab,BHU,400,20,1435597
+PK-FAC-035,Multan City Teaching Hospital #35,Multan,Multan City,Punjab,Teaching Hospital,30,2,666525
+PK-FAC-036,Lahore City DHQ Hospital #36,Lahore,Lahore City,Punjab,DHQ Hospital,30,2,772110
+PK-FAC-037,Faisalabad City THQ Hospital #37,Faisalabad,Faisalabad City,Punjab,THQ Hospital,30,3,1686303
+PK-FAC-038,Rawalpindi RHC #38,Rawalpindi,Rawalpindi,Punjab,RHC,30,2,1186399
+PK-FAC-039,Bahawalpur City BHU #39,Bahawalpur,Bahawalpur City,Punjab,BHU,200,16,1805505
+PK-FAC-040,Sahiwal Teaching Hospital #40,Sahiwal,Sahiwal,Punjab,Teaching Hospital,50,5,2179531
+PK-FAC-041,Gujranwala DHQ Hospital #41,Gujranwala,Gujranwala,Punjab,DHQ Hospital,30,2,699657
+PK-FAC-042,Sialkot THQ Hospital #42,Sialkot,Sialkot,Punjab,THQ Hospital,100,10,1718580
+PK-FAC-043,DG Khan RHC #43,DG Khan,DG Khan,Punjab,RHC,30,2,355840
+PK-FAC-044,Dunyapur BHU #44,Lodhran,Dunyapur,Punjab,BHU,30,3,805727
+PK-FAC-045,Gulshan Teaching Hospital #45,Karachi,Gulshan,Sindh,Teaching Hospital,600,48,845037
+PK-FAC-046,Islamabad DHQ Hospital #46,Islamabad,Islamabad,ICT,DHQ Hospital,200,10,434766
+PK-FAC-047,Peshawar THQ Hospital #47,Peshawar,Peshawar,KPK,THQ Hospital,600,60,1549657
+PK-FAC-048,Quetta RHC #48,Quetta,Quetta,Balochistan,RHC,600,48,1069411
+PK-FAC-049,Mailsi BHU #49,Vehari,Mailsi,Punjab,BHU,200,20,1009016
+PK-FAC-050,Vehari Teaching Hospital #50,Vehari,Vehari,Punjab,Teaching Hospital,50,2,639701

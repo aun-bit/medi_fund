@@ -1,0 +1,3554 @@
+{
+  "generated_at": "2026-12-18T21:15:47+00:00",
+  "summary_markdown": "executive_summary.md",
+  "summary_docx": "executive_summary.docx",
+  "sources": {
+    "budget_audit": {
+      "path": "D:\\Github\\MEDIFUND AI\\medi_fund\\reports\\budget_audit.json",
+      "generated_at": "2026-12-19T01:57:30",
+      "units": "PKR millions (Rs. Million)",
+      "budget_years": [
+        "2026-27"
+      ],
+      "reconciliation_all_passed": true,
+      "checks_total": 21,
+      "checks_passed": 21,
+      "failed_checks": [],
+      "tolerance_pkr_million": 0.01
+    },
+    "ops_analytics": {
+      "path": "D:\\Github\\MEDIFUND AI\\medi_fund\\reports\\ops_analytics.json",
+      "generated_at": "2026-12-19T02:01:47",
+      "reconciliation_all_passed": true,
+      "checks_total": 23,
+      "checks_passed": 23,
+      "failed_checks": [],
+      "all_fk_match_master": true,
+      "all_data_quality_checks_passed": true
+    }
+  },
+  "headline_figure_ids": [
+    "budget_audit.totals.approved_budget_pkr_million",
+    "budget_audit.totals.revised_budget_pkr_million",
+    "budget_audit.totals.cash_releases_pkr_million",
+    "budget_audit.totals.cash_release_to_revised_ratio",
+    "budget_audit.totals.release_lag_pkr_million",
+    "budget_audit.totals.release_lag_pct",
+    "budget_audit.totals.monthly_release_pkr_million",
+    "budget_audit.totals.committed_pkr_million",
+    "budget_audit.totals.actual_expenditure_pkr_million",
+    "budget_audit.totals.uncommitted_release_pkr_million",
+    "budget_audit.totals.commitment_overrun_row_count",
+    "budget_audit.totals.commitment_overrun_amount_pkr_million",
+    "budget_audit.totals.po_value_pkr_million",
+    "budget_audit.totals.paid_pkr_million",
+    "budget_audit.totals.payable_exposure_pkr_million",
+    "budget_audit.totals.facility_count",
+    "budget_audit.totals.po_count",
+    "budget_audit.totals.payable_po_count",
+    "ops_analytics.supply_chain.sku_count",
+    "ops_analytics.supply_chain.reorder_alert_count",
+    "ops_analytics.supply_chain.total_stock_movement_count",
+    "ops_analytics.supply_chain.total_qty_ordered",
+    "ops_analytics.supply_chain.total_stock_movement_value_pkr",
+    "ops_analytics.supply_chain.status_movement_counts.Delivered",
+    "ops_analytics.supply_chain.status_movement_counts.In Transit",
+    "ops_analytics.supply_chain.status_movement_counts.Pending Release",
+    "ops_analytics.capacity.facility_count",
+    "ops_analytics.capacity.district_count",
+    "ops_analytics.capacity.total_visits",
+    "ops_analytics.capacity.total_icu_required",
+    "ops_analytics.capacity.icu_required_rate_pct",
+    "ops_analytics.capacity.total_readmitted_30d",
+    "ops_analytics.capacity.readmission_rate_pct",
+    "ops_analytics.capacity.callouts.vehari_district.visit_count",
+    "ops_analytics.capacity.callouts.vehari_district.icu_required_count",
+    "ops_analytics.capacity.callouts.vehari_district.readmitted_30d_count",
+    "ops_analytics.capacity.callouts.mailsi_tehsil.visit_count",
+    "ops_analytics.capacity.callouts.mailsi_tehsil.icu_required_count",
+    "ops_analytics.capacity.callouts.mailsi_tehsil.readmitted_30d_count",
+    "ops_analytics.procurement.vendor_count",
+    "ops_analytics.procurement.total_bids",
+    "ops_analytics.procurement.responsive_count",
+    "ops_analytics.procurement.non_responsive_count",
+    "ops_analytics.procurement.responsive_rate_pct",
+    "ops_analytics.procurement.total_bid_value_pkr_million",
+    "ops_analytics.procurement.responsive_bid_value_pkr_million",
+    "ops_analytics.procurement.non_responsive_bid_value_pkr_million",
+    "ops_analytics.procurement.knockdown_pass_count",
+    "ops_analytics.procurement.knockdown_fail_count",
+    "ops_analytics.procurement.avg_technical_score",
+    "ops_analytics.data_quality.master_allowlist_counts.facility_ids",
+    "ops_analytics.data_quality.master_allowlist_counts.skus",
+    "ops_analytics.data_quality.master_allowlist_counts.bid_ids",
+    "ops_analytics.data_quality.foreign_key_checks.sum_field.orphan_rows",
+    "budget_audit.reconciliation.checks.count_where.status",
+    "budget_audit.reconciliation.checks.length",
+    "ops_analytics.reconciliation.checks.count_where.status",
+    "ops_analytics.reconciliation.checks.length",
+    "budget_audit.tolerance_pkr_million"
+  ],
+  "total_figures": 190,
+  "headline_figures_count": 59,
+  "verified_figures": 190,
+  "all_figures_verified": true,
+  "figures": [
+    {
+      "id": "budget_audit.totals.approved_budget_pkr_million",
+      "label": "Approved Budget (Rs. M)",
+      "value": 669.8,
+      "formatted_value": "669.8000",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.approved_budget_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.revised_budget_pkr_million",
+      "label": "Revised Budget (Rs. M)",
+      "value": 684.6,
+      "formatted_value": "684.6000",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.revised_budget_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.cash_releases_pkr_million",
+      "label": "Cash Releases (Rs. M)",
+      "value": 434.01,
+      "formatted_value": "434.0100",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.cash_releases_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.cash_release_to_revised_ratio",
+      "label": "Cash Release / Revised Budget Ratio",
+      "value": 0.633961,
+      "formatted_value": "63.40%",
+      "unit": "percent",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.cash_release_to_revised_ratio",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 100.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.release_lag_pkr_million",
+      "label": "Release Lag (Rs. M)",
+      "value": 250.59,
+      "formatted_value": "250.5900",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.release_lag_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.release_lag_pct",
+      "label": "Release Lag (%)",
+      "value": 36.603856,
+      "formatted_value": "36.60%",
+      "unit": "percent",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.release_lag_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.monthly_release_pkr_million",
+      "label": "Monthly Ledger Releases (Rs. M)",
+      "value": 434.0095,
+      "formatted_value": "434.0095",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.monthly_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.committed_pkr_million",
+      "label": "Committed (Rs. M)",
+      "value": 399.8486,
+      "formatted_value": "399.8486",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.committed_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.actual_expenditure_pkr_million",
+      "label": "Actual Expenditure (Rs. M)",
+      "value": 362.6477,
+      "formatted_value": "362.6477",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.actual_expenditure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.uncommitted_release_pkr_million",
+      "label": "Uncommitted Release (Rs. M)",
+      "value": 34.1609,
+      "formatted_value": "34.1609",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.uncommitted_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.commitment_overrun_row_count",
+      "label": "Commitment Overrun Rows",
+      "value": 51,
+      "formatted_value": "51",
+      "unit": "rows",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.commitment_overrun_row_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.commitment_overrun_amount_pkr_million",
+      "label": "Commitment Overrun Amount (Rs. M)",
+      "value": 2.8268,
+      "formatted_value": "2.8268",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.commitment_overrun_amount_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.po_value_pkr_million",
+      "label": "PO Value (Rs. M)",
+      "value": 1441.24,
+      "formatted_value": "1441.2400",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.po_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.paid_pkr_million",
+      "label": "Paid (Rs. M)",
+      "value": 887.3,
+      "formatted_value": "887.3000",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.paid_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.payable_exposure_pkr_million",
+      "label": "Payable Exposure (Rs. M)",
+      "value": 553.94,
+      "formatted_value": "553.9400",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.payable_exposure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.facility_count",
+      "label": "Facilities",
+      "value": 50,
+      "formatted_value": "50",
+      "unit": "facilities",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.facility_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.po_count",
+      "label": "Purchase Orders",
+      "value": 200,
+      "formatted_value": "200",
+      "unit": "purchase orders",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.po_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.totals.payable_po_count",
+      "label": "Payable POs",
+      "value": 127,
+      "formatted_value": "127",
+      "unit": "purchase orders",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "totals.payable_po_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.sku_count",
+      "label": "SKUs Monitored",
+      "value": 50,
+      "formatted_value": "50",
+      "unit": "SKUs",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.sku_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.reorder_alert_count",
+      "label": "Reorder-Point Alert SKUs",
+      "value": 14,
+      "formatted_value": "14",
+      "unit": "SKUs",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.reorder_alert_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.total_stock_movement_count",
+      "label": "Stock Movement Rows",
+      "value": 1800,
+      "formatted_value": "1,800",
+      "unit": "rows",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.total_stock_movement_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.total_qty_ordered",
+      "label": "Total Qty Ordered",
+      "value": 209712.0,
+      "formatted_value": "209,712",
+      "unit": "units",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.total_stock_movement_value_pkr",
+      "label": "Total Stock Movement Value (PKR)",
+      "value": 295013840.0,
+      "formatted_value": "295,013,840.00",
+      "unit": "PKR",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.total_stock_movement_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.status_movement_counts.Delivered",
+      "label": "Delivered Movements",
+      "value": 1240,
+      "formatted_value": "1,240",
+      "unit": "rows",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.status_movement_counts.Delivered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.status_movement_counts.In Transit",
+      "label": "In Transit Movements",
+      "value": 266,
+      "formatted_value": "266",
+      "unit": "rows",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.status_movement_counts.In Transit",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.supply_chain.status_movement_counts.Pending Release",
+      "label": "Pending Release Movements",
+      "value": 294,
+      "formatted_value": "294",
+      "unit": "rows",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.status_movement_counts.Pending Release",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.facility_count",
+      "label": "Facilities",
+      "value": 50,
+      "formatted_value": "50",
+      "unit": "facilities",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.facility_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.district_count",
+      "label": "Districts",
+      "value": 15,
+      "formatted_value": "15",
+      "unit": "districts",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.district_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.total_visits",
+      "label": "Total Visits",
+      "value": 1500,
+      "formatted_value": "1,500",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.total_visits",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.total_icu_required",
+      "label": "ICU Required Visits",
+      "value": 71,
+      "formatted_value": "71",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.total_icu_required",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.icu_required_rate_pct",
+      "label": "ICU Required Rate",
+      "value": 4.73,
+      "formatted_value": "4.73%",
+      "unit": "percent",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.icu_required_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.total_readmitted_30d",
+      "label": "30-Day Readmissions",
+      "value": 95,
+      "formatted_value": "95",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.total_readmitted_30d",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.readmission_rate_pct",
+      "label": "30-Day Readmission Rate",
+      "value": 6.33,
+      "formatted_value": "6.33%",
+      "unit": "percent",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.readmission_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.visit_count",
+      "label": "Vehari District Visits",
+      "value": 240,
+      "formatted_value": "240",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.visit_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.icu_required_count",
+      "label": "Vehari District ICU Required",
+      "value": 6,
+      "formatted_value": "6",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.icu_required_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.readmitted_30d_count",
+      "label": "Vehari District 30-Day Readmissions",
+      "value": 11,
+      "formatted_value": "11",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.readmitted_30d_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.visit_count",
+      "label": "Mailsi Tehsil Visits",
+      "value": 120,
+      "formatted_value": "120",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.visit_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.icu_required_count",
+      "label": "Mailsi Tehsil ICU Required",
+      "value": 3,
+      "formatted_value": "3",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.icu_required_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.readmitted_30d_count",
+      "label": "Mailsi Tehsil 30-Day Readmissions",
+      "value": 4,
+      "formatted_value": "4",
+      "unit": "visits",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.readmitted_30d_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.vendor_count",
+      "label": "Vendors",
+      "value": 20,
+      "formatted_value": "20",
+      "unit": "vendors",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.vendor_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.total_bids",
+      "label": "Total Bids",
+      "value": 50,
+      "formatted_value": "50",
+      "unit": "bids",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.total_bids",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.responsive_count",
+      "label": "Responsive Bids",
+      "value": 32,
+      "formatted_value": "32",
+      "unit": "bids",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.responsive_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.non_responsive_count",
+      "label": "Non-Responsive Bids",
+      "value": 18,
+      "formatted_value": "18",
+      "unit": "bids",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.non_responsive_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.responsive_rate_pct",
+      "label": "Responsive Rate",
+      "value": 64.0,
+      "formatted_value": "64.00%",
+      "unit": "percent",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.responsive_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.total_bid_value_pkr_million",
+      "label": "Total Bid Value (Rs. M)",
+      "value": 4208.53,
+      "formatted_value": "4,208.53",
+      "unit": "PKR millions",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.total_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.responsive_bid_value_pkr_million",
+      "label": "Responsive Bid Value (Rs. M)",
+      "value": 2627.31,
+      "formatted_value": "2,627.31",
+      "unit": "PKR millions",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.responsive_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.non_responsive_bid_value_pkr_million",
+      "label": "Non-Responsive Bid Value (Rs. M)",
+      "value": 1581.22,
+      "formatted_value": "1,581.22",
+      "unit": "PKR millions",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.non_responsive_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.knockdown_pass_count",
+      "label": "Knockdown Pass",
+      "value": 45,
+      "formatted_value": "45",
+      "unit": "bids",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.knockdown_pass_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.knockdown_fail_count",
+      "label": "Knockdown Fail",
+      "value": 5,
+      "formatted_value": "5",
+      "unit": "bids",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.knockdown_fail_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.procurement.avg_technical_score",
+      "label": "Average Technical Score",
+      "value": 64.3,
+      "formatted_value": "64.30",
+      "unit": "score",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.avg_technical_score",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.data_quality.master_allowlist_counts.facility_ids",
+      "label": "Master Facility Allow-List IDs",
+      "value": 50,
+      "formatted_value": "50",
+      "unit": "IDs",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "data_quality.master_allowlist_counts.facility_ids",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.data_quality.master_allowlist_counts.skus",
+      "label": "Master SKU Allow-List IDs",
+      "value": 50,
+      "formatted_value": "50",
+      "unit": "IDs",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "data_quality.master_allowlist_counts.skus",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.data_quality.master_allowlist_counts.bid_ids",
+      "label": "Master Bid Allow-List IDs",
+      "value": 50,
+      "formatted_value": "50",
+      "unit": "IDs",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "data_quality.master_allowlist_counts.bid_ids",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.data_quality.foreign_key_checks.sum_field.orphan_rows",
+      "label": "FK Orphan Rows",
+      "value": 0,
+      "formatted_value": "0",
+      "unit": "rows",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "data_quality.foreign_key_checks",
+      "derived": true,
+      "derivation": {
+        "kind": "sum_field",
+        "path": "data_quality.foreign_key_checks",
+        "field": "orphan_rows",
+        "equals": null
+      },
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.reconciliation.checks.count_where.status",
+      "label": "Budget Reconciliation Checks Passed",
+      "value": 21,
+      "formatted_value": "21",
+      "unit": "checks",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "reconciliation.checks",
+      "derived": true,
+      "derivation": {
+        "kind": "count_where",
+        "path": "reconciliation.checks",
+        "field": "status",
+        "equals": "PASS"
+      },
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.reconciliation.checks.length",
+      "label": "Budget Reconciliation Checks Total",
+      "value": 21,
+      "formatted_value": "21",
+      "unit": "checks",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "reconciliation.checks",
+      "derived": true,
+      "derivation": {
+        "kind": "length",
+        "path": "reconciliation.checks",
+        "field": null,
+        "equals": null
+      },
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.reconciliation.checks.count_where.status",
+      "label": "Ops Analytics Reconciliation Checks Passed",
+      "value": 23,
+      "formatted_value": "23",
+      "unit": "checks",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "reconciliation.checks",
+      "derived": true,
+      "derivation": {
+        "kind": "count_where",
+        "path": "reconciliation.checks",
+        "field": "status",
+        "equals": "PASS"
+      },
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "ops_analytics.reconciliation.checks.length",
+      "label": "Ops Analytics Reconciliation Checks Total",
+      "value": 23,
+      "formatted_value": "23",
+      "unit": "checks",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "reconciliation.checks",
+      "derived": true,
+      "derivation": {
+        "kind": "length",
+        "path": "reconciliation.checks",
+        "field": null,
+        "equals": null
+      },
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.tolerance_pkr_million",
+      "label": "Budget Reconciliation Tolerance (Rs. M)",
+      "value": 0.01,
+      "formatted_value": "0.01",
+      "unit": "PKR millions",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "tolerance_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": true
+    },
+    {
+      "id": "budget_audit.by_account.A03927.revised_budget_pkr_million",
+      "label": "A03927 Revised (Rs. M)",
+      "value": 658.8,
+      "formatted_value": "658.8000",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.revised_budget_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03927.cash_releases_pkr_million",
+      "label": "A03927 Cash Releases (Rs. M)",
+      "value": 412.62,
+      "formatted_value": "412.6200",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.cash_releases_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03927.cash_release_to_revised_ratio",
+      "label": "A03927 Cash/Revised",
+      "value": 0.626321,
+      "formatted_value": "62.63%",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.cash_release_to_revised_ratio",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 100.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03927.monthly_release_pkr_million",
+      "label": "A03927 Ledger Releases (Rs. M)",
+      "value": 412.6196,
+      "formatted_value": "412.6196",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.monthly_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03927.committed_pkr_million",
+      "label": "A03927 Committed (Rs. M)",
+      "value": 380.8419,
+      "formatted_value": "380.8419",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.committed_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03927.actual_expenditure_pkr_million",
+      "label": "A03927 Actual Expenditure (Rs. M)",
+      "value": 345.4212,
+      "formatted_value": "345.4212",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.actual_expenditure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03927.uncommitted_release_pkr_million",
+      "label": "A03927 Uncommitted (Rs. M)",
+      "value": 31.7777,
+      "formatted_value": "31.7777",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.uncommitted_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03927.payable_exposure_pkr_million",
+      "label": "A03927 Payable Exposure (Rs. M)",
+      "value": 349.57,
+      "formatted_value": "349.5700",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03927.payable_exposure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.revised_budget_pkr_million",
+      "label": "A03305 Revised (Rs. M)",
+      "value": 2.5,
+      "formatted_value": "2.5000",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.revised_budget_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.cash_releases_pkr_million",
+      "label": "A03305 Cash Releases (Rs. M)",
+      "value": 2.34,
+      "formatted_value": "2.3400",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.cash_releases_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.cash_release_to_revised_ratio",
+      "label": "A03305 Cash/Revised",
+      "value": 0.936,
+      "formatted_value": "93.60%",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.cash_release_to_revised_ratio",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 100.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.monthly_release_pkr_million",
+      "label": "A03305 Ledger Releases (Rs. M)",
+      "value": 2.3399,
+      "formatted_value": "2.3399",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.monthly_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.committed_pkr_million",
+      "label": "A03305 Committed (Rs. M)",
+      "value": 2.1896,
+      "formatted_value": "2.1896",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.committed_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.actual_expenditure_pkr_million",
+      "label": "A03305 Actual Expenditure (Rs. M)",
+      "value": 1.9685,
+      "formatted_value": "1.9685",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.actual_expenditure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.uncommitted_release_pkr_million",
+      "label": "A03305 Uncommitted (Rs. M)",
+      "value": 0.1503,
+      "formatted_value": "0.1503",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.uncommitted_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03305.payable_exposure_pkr_million",
+      "label": "A03305 Payable Exposure (Rs. M)",
+      "value": 24.36,
+      "formatted_value": "24.3600",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03305.payable_exposure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.revised_budget_pkr_million",
+      "label": "A03942 Revised (Rs. M)",
+      "value": 23.3,
+      "formatted_value": "23.3000",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.revised_budget_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.cash_releases_pkr_million",
+      "label": "A03942 Cash Releases (Rs. M)",
+      "value": 19.05,
+      "formatted_value": "19.0500",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.cash_releases_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.cash_release_to_revised_ratio",
+      "label": "A03942 Cash/Revised",
+      "value": 0.817597,
+      "formatted_value": "81.76%",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.cash_release_to_revised_ratio",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 100.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.monthly_release_pkr_million",
+      "label": "A03942 Ledger Releases (Rs. M)",
+      "value": 19.05,
+      "formatted_value": "19.0500",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.monthly_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.committed_pkr_million",
+      "label": "A03942 Committed (Rs. M)",
+      "value": 16.8171,
+      "formatted_value": "16.8171",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.committed_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.actual_expenditure_pkr_million",
+      "label": "A03942 Actual Expenditure (Rs. M)",
+      "value": 15.258,
+      "formatted_value": "15.2580",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.actual_expenditure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.uncommitted_release_pkr_million",
+      "label": "A03942 Uncommitted (Rs. M)",
+      "value": 2.2329,
+      "formatted_value": "2.2329",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.uncommitted_release_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "budget_audit.by_account.A03942.payable_exposure_pkr_million",
+      "label": "A03942 Payable Exposure (Rs. M)",
+      "value": 180.01,
+      "formatted_value": "180.0100",
+      "unit": "",
+      "source_report": "reports/budget_audit.json",
+      "json_path": "by_account.A03942.payable_exposure_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 4,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.0.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-028",
+      "value": 81,
+      "formatted_value": "81",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.0.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.0.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-028",
+      "value": 400,
+      "formatted_value": "400",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.0.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.0.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-028",
+      "value": 79.75,
+      "formatted_value": "79.75%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.0.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.0.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-028",
+      "value": 30,
+      "formatted_value": "30",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.0.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.0.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-028",
+      "value": 5063.0,
+      "formatted_value": "5,063",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.0.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.0.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-028",
+      "value": 4303550.0,
+      "formatted_value": "4,303,550.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.0.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.1.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-041",
+      "value": 149,
+      "formatted_value": "149",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.1.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.1.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-041",
+      "value": 400,
+      "formatted_value": "400",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.1.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.1.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-041",
+      "value": 62.75,
+      "formatted_value": "62.75%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.1.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.1.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-041",
+      "value": 30,
+      "formatted_value": "30",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.1.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.1.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-041",
+      "value": 4257.0,
+      "formatted_value": "4,257",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.1.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.1.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-041",
+      "value": 1915650.0,
+      "formatted_value": "1,915,650.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.1.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.2.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-048",
+      "value": 159,
+      "formatted_value": "159",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.2.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.2.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-048",
+      "value": 400,
+      "formatted_value": "400",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.2.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.2.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-048",
+      "value": 60.25,
+      "formatted_value": "60.25%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.2.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.2.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-048",
+      "value": 14,
+      "formatted_value": "14",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.2.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.2.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-048",
+      "value": 4572.0,
+      "formatted_value": "4,572",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.2.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.2.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-048",
+      "value": 14630400.0,
+      "formatted_value": "14,630,400.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.2.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.3.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-004",
+      "value": 84,
+      "formatted_value": "84",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.3.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.3.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-004",
+      "value": 200,
+      "formatted_value": "200",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.3.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.3.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-004",
+      "value": 58.0,
+      "formatted_value": "58.00%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.3.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.3.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-004",
+      "value": 21,
+      "formatted_value": "21",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.3.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.3.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-004",
+      "value": 3788.0,
+      "formatted_value": "3,788",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.3.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.3.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-004",
+      "value": 3219800.0,
+      "formatted_value": "3,219,800.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.3.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.4.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-007",
+      "value": 100,
+      "formatted_value": "100",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.4.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.4.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-007",
+      "value": 200,
+      "formatted_value": "200",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.4.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.4.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-007",
+      "value": 50.0,
+      "formatted_value": "50.00%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.4.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.4.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-007",
+      "value": 30,
+      "formatted_value": "30",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.4.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.4.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-007",
+      "value": 4838.0,
+      "formatted_value": "4,838",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.4.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.4.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-007",
+      "value": 7740800.0,
+      "formatted_value": "7,740,800.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.4.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.5.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-010",
+      "value": 110,
+      "formatted_value": "110",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.5.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.5.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-010",
+      "value": 200,
+      "formatted_value": "200",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.5.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.5.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-010",
+      "value": 45.0,
+      "formatted_value": "45.00%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.5.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.5.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-010",
+      "value": 21,
+      "formatted_value": "21",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.5.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.5.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-010",
+      "value": 4322.0,
+      "formatted_value": "4,322",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.5.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.5.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-010",
+      "value": 3673700.0,
+      "formatted_value": "3,673,700.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.5.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.6.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-017",
+      "value": 223,
+      "formatted_value": "223",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.6.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.6.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-017",
+      "value": 400,
+      "formatted_value": "400",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.6.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.6.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-017",
+      "value": 44.25,
+      "formatted_value": "44.25%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.6.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.6.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-017",
+      "value": 30,
+      "formatted_value": "30",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.6.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.6.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-017",
+      "value": 4601.0,
+      "formatted_value": "4,601",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.6.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.6.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-017",
+      "value": 2070450.0,
+      "formatted_value": "2,070,450.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.6.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.7.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-031",
+      "value": 132,
+      "formatted_value": "132",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.7.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.7.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-031",
+      "value": 200,
+      "formatted_value": "200",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.7.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.7.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-031",
+      "value": 34.0,
+      "formatted_value": "34.00%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.7.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.7.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-031",
+      "value": 7,
+      "formatted_value": "7",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.7.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.7.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-031",
+      "value": 4168.0,
+      "formatted_value": "4,168",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.7.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.7.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-031",
+      "value": 500160.0,
+      "formatted_value": "500,160.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.7.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.8.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-033",
+      "value": 135,
+      "formatted_value": "135",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.8.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.8.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-033",
+      "value": 200,
+      "formatted_value": "200",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.8.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.8.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-033",
+      "value": 32.5,
+      "formatted_value": "32.50%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.8.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.8.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-033",
+      "value": 7,
+      "formatted_value": "7",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.8.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.8.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-033",
+      "value": 3860.0,
+      "formatted_value": "3,860",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.8.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.8.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-033",
+      "value": 3281000.0,
+      "formatted_value": "3,281,000.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.8.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.9.stock_on_hand",
+      "label": "Stock on hand \u2014 PK-SKU-009",
+      "value": 290,
+      "formatted_value": "290",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.9.stock_on_hand",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.9.reorder_point",
+      "label": "Reorder point \u2014 PK-SKU-009",
+      "value": 400,
+      "formatted_value": "400",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.9.reorder_point",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.9.reorder_shortfall_pct",
+      "label": "Reorder shortfall % \u2014 PK-SKU-009",
+      "value": 27.5,
+      "formatted_value": "27.50%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.9.reorder_shortfall_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.9.lead_time_days",
+      "label": "Lead time days \u2014 PK-SKU-009",
+      "value": 7,
+      "formatted_value": "7",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.9.lead_time_days",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.9.total_qty_ordered",
+      "label": "Total qty ordered \u2014 PK-SKU-009",
+      "value": 4059.0,
+      "formatted_value": "4,059",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.9.total_qty_ordered",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.supply_chain.top_at_risk_skus.9.total_value_pkr",
+      "label": "Movement value \u2014 PK-SKU-009",
+      "value": 487080.0,
+      "formatted_value": "487,080.00",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "supply_chain.top_at_risk_skus.9.total_value_pkr",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.facility_count",
+      "label": "Vehari District facilities",
+      "value": 8,
+      "formatted_value": "8",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.facility_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.visit_count#2",
+      "label": "Vehari District visits",
+      "value": 240,
+      "formatted_value": "240",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.visit_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.icu_required_count#2",
+      "label": "Vehari District ICU required",
+      "value": 6,
+      "formatted_value": "6",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.icu_required_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.icu_required_rate_pct",
+      "label": "Vehari District ICU rate",
+      "value": 2.5,
+      "formatted_value": "2.50%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.icu_required_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.readmitted_30d_count#2",
+      "label": "Vehari District readmitted 30d",
+      "value": 11,
+      "formatted_value": "11",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.readmitted_30d_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.readmission_rate_pct",
+      "label": "Vehari District readmission rate",
+      "value": 4.58,
+      "formatted_value": "4.58%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.readmission_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.total_beds",
+      "label": "Vehari District total beds",
+      "value": 1680,
+      "formatted_value": "1,680",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.total_beds",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.icu_beds",
+      "label": "Vehari District ICU beds",
+      "value": 125,
+      "formatted_value": "125",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.icu_beds",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_district.total_oxygen_units",
+      "label": "Vehari District oxygen units",
+      "value": 1192.0,
+      "formatted_value": "1,192",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_district.total_oxygen_units",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.facility_count",
+      "label": "Mailsi Tehsil facilities",
+      "value": 4,
+      "formatted_value": "4",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.facility_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.visit_count#2",
+      "label": "Mailsi Tehsil visits",
+      "value": 120,
+      "formatted_value": "120",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.visit_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.icu_required_count#2",
+      "label": "Mailsi Tehsil ICU required",
+      "value": 3,
+      "formatted_value": "3",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.icu_required_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.icu_required_rate_pct",
+      "label": "Mailsi Tehsil ICU rate",
+      "value": 2.5,
+      "formatted_value": "2.50%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.icu_required_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.readmitted_30d_count#2",
+      "label": "Mailsi Tehsil readmitted 30d",
+      "value": 4,
+      "formatted_value": "4",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.readmitted_30d_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.readmission_rate_pct",
+      "label": "Mailsi Tehsil readmission rate",
+      "value": 3.33,
+      "formatted_value": "3.33%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.readmission_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.total_beds",
+      "label": "Mailsi Tehsil total beds",
+      "value": 730,
+      "formatted_value": "730",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.total_beds",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.icu_beds",
+      "label": "Mailsi Tehsil ICU beds",
+      "value": 53,
+      "formatted_value": "53",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.icu_beds",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.mailsi_tehsil.total_oxygen_units",
+      "label": "Mailsi Tehsil oxygen units",
+      "value": 554.0,
+      "formatted_value": "554",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.mailsi_tehsil.total_oxygen_units",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.facility_count",
+      "label": "Vehari Tehsil facilities",
+      "value": 4,
+      "formatted_value": "4",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.facility_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.visit_count",
+      "label": "Vehari Tehsil visits",
+      "value": 120,
+      "formatted_value": "120",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.visit_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.icu_required_count",
+      "label": "Vehari Tehsil ICU required",
+      "value": 3,
+      "formatted_value": "3",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.icu_required_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.icu_required_rate_pct",
+      "label": "Vehari Tehsil ICU rate",
+      "value": 2.5,
+      "formatted_value": "2.50%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.icu_required_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.readmitted_30d_count",
+      "label": "Vehari Tehsil readmitted 30d",
+      "value": 7,
+      "formatted_value": "7",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.readmitted_30d_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.readmission_rate_pct",
+      "label": "Vehari Tehsil readmission rate",
+      "value": 5.83,
+      "formatted_value": "5.83%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.readmission_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.total_beds",
+      "label": "Vehari Tehsil total beds",
+      "value": 950,
+      "formatted_value": "950",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.total_beds",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.icu_beds",
+      "label": "Vehari Tehsil ICU beds",
+      "value": 72,
+      "formatted_value": "72",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.icu_beds",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.capacity.callouts.vehari_tehsil.total_oxygen_units",
+      "label": "Vehari Tehsil oxygen units",
+      "value": 638.0,
+      "formatted_value": "638",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "capacity.callouts.vehari_tehsil.total_oxygen_units",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.bid_count",
+      "label": "Lot 1 - Security bids",
+      "value": 25,
+      "formatted_value": "25",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.bid_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.responsive_count",
+      "label": "Lot 1 - Security responsive bids",
+      "value": 16,
+      "formatted_value": "16",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.responsive_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.non_responsive_count",
+      "label": "Lot 1 - Security non-responsive bids",
+      "value": 9,
+      "formatted_value": "9",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.non_responsive_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.responsive_rate_pct",
+      "label": "Lot 1 - Security responsive rate",
+      "value": 64.0,
+      "formatted_value": "64.00%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.responsive_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.total_bid_value_pkr_million",
+      "label": "Lot 1 - Security total bid value",
+      "value": 2004.34,
+      "formatted_value": "2,004.34",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.total_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.responsive_bid_value_pkr_million",
+      "label": "Lot 1 - Security responsive bid value",
+      "value": 1182.81,
+      "formatted_value": "1,182.81",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.responsive_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.non_responsive_bid_value_pkr_million",
+      "label": "Lot 1 - Security non-responsive bid value",
+      "value": 821.53,
+      "formatted_value": "821.53",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.non_responsive_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.avg_technical_score",
+      "label": "Lot 1 - Security average technical score",
+      "value": 70.56,
+      "formatted_value": "70.56",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.avg_technical_score",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.knockdown_pass_count",
+      "label": "Lot 1 - Security knockdown pass",
+      "value": 25,
+      "formatted_value": "25",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.knockdown_pass_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.0.knockdown_fail_count",
+      "label": "Lot 1 - Security knockdown fail",
+      "value": 0,
+      "formatted_value": "0",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.0.knockdown_fail_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.bid_count",
+      "label": "Lot 2 - Janitorial bids",
+      "value": 25,
+      "formatted_value": "25",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.bid_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.responsive_count",
+      "label": "Lot 2 - Janitorial responsive bids",
+      "value": 16,
+      "formatted_value": "16",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.responsive_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.non_responsive_count",
+      "label": "Lot 2 - Janitorial non-responsive bids",
+      "value": 9,
+      "formatted_value": "9",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.non_responsive_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.responsive_rate_pct",
+      "label": "Lot 2 - Janitorial responsive rate",
+      "value": 64.0,
+      "formatted_value": "64.00%",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.responsive_rate_pct",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": "%"
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.total_bid_value_pkr_million",
+      "label": "Lot 2 - Janitorial total bid value",
+      "value": 2204.19,
+      "formatted_value": "2,204.19",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.total_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.responsive_bid_value_pkr_million",
+      "label": "Lot 2 - Janitorial responsive bid value",
+      "value": 1444.5,
+      "formatted_value": "1,444.50",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.responsive_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.non_responsive_bid_value_pkr_million",
+      "label": "Lot 2 - Janitorial non-responsive bid value",
+      "value": 759.69,
+      "formatted_value": "759.69",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.non_responsive_bid_value_pkr_million",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": true,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.avg_technical_score",
+      "label": "Lot 2 - Janitorial average technical score",
+      "value": 58.04,
+      "formatted_value": "58.04",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.avg_technical_score",
+      "derived": false,
+      "format": {
+        "decimals": 2,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.knockdown_pass_count",
+      "label": "Lot 2 - Janitorial knockdown pass",
+      "value": 20,
+      "formatted_value": "20",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.knockdown_pass_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    },
+    {
+      "id": "ops_analytics.procurement.by_lot.1.knockdown_fail_count",
+      "label": "Lot 2 - Janitorial knockdown fail",
+      "value": 5,
+      "formatted_value": "5",
+      "unit": "",
+      "source_report": "reports/ops_analytics.json",
+      "json_path": "procurement.by_lot.1.knockdown_fail_count",
+      "derived": false,
+      "format": {
+        "decimals": 0,
+        "comma": false,
+        "scale": 1.0,
+        "suffix": ""
+      },
+      "verification": "PASS",
+      "headline": false
+    }
+  ],
+  "checks": {
+    "all_figures_traceable": true,
+    "budget_reconciliation_passed": true,
+    "ops_reconciliation_passed": true,
+    "all_fk_match_master": true,
+    "docx_generated": true
+  }
+}

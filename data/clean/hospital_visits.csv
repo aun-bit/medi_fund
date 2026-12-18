@@ -1,0 +1,1501 @@
+visit_id,facility_id,visit_date,department,admission_type,severity,length_of_stay,icu_required,oxygen_units,readmitted_30d
+PK-VIS-0001,PK-FAC-001,2026-07-01,Emergency,OPD,Mild,0,No,0,Yes
+PK-VIS-0002,PK-FAC-002,2026-07-02,General Medicine,Inpatient,Moderate,8,No,12,No
+PK-VIS-0003,PK-FAC-003,2026-07-03,Pediatrics,Emergency,Severe,10,No,0,No
+PK-VIS-0004,PK-FAC-004,2026-07-05,Gynecology,OPD,Critical,0,No,0,No
+PK-VIS-0005,PK-FAC-005,2026-07-06,Surgery,Inpatient,Mild,10,No,60,No
+PK-VIS-0006,PK-FAC-006,2026-07-08,Emergency,Emergency,Moderate,2,No,0,No
+PK-VIS-0007,PK-FAC-007,2026-07-09,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0008,PK-FAC-008,2026-07-10,Pediatrics,Inpatient,Critical,6,No,0,No
+PK-VIS-0009,PK-FAC-009,2026-07-12,Gynecology,Emergency,Mild,8,Yes,60,No
+PK-VIS-0010,PK-FAC-010,2026-07-13,Surgery,OPD,Moderate,0,No,0,Yes
+PK-VIS-0011,PK-FAC-011,2026-07-15,Emergency,Inpatient,Severe,8,No,0,No
+PK-VIS-0012,PK-FAC-012,2026-07-16,General Medicine,Emergency,Critical,10,No,0,No
+PK-VIS-0013,PK-FAC-013,2026-07-17,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0014,PK-FAC-014,2026-07-19,Gynecology,Inpatient,Moderate,11,No,12,No
+PK-VIS-0015,PK-FAC-015,2026-07-20,Surgery,Emergency,Severe,3,No,0,No
+PK-VIS-0016,PK-FAC-016,2026-07-22,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-0017,PK-FAC-017,2026-07-23,General Medicine,Inpatient,Mild,7,No,0,No
+PK-VIS-0018,PK-FAC-018,2026-07-24,Pediatrics,Emergency,Moderate,11,No,0,No
+PK-VIS-0019,PK-FAC-019,2026-07-26,Gynecology,OPD,Severe,0,No,0,Yes
+PK-VIS-0020,PK-FAC-020,2026-07-27,Surgery,Inpatient,Critical,3,No,0,No
+PK-VIS-0021,PK-FAC-021,2026-07-29,Emergency,Emergency,Mild,11,Yes,60,No
+PK-VIS-0022,PK-FAC-022,2026-07-30,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0023,PK-FAC-023,2026-07-31,Pediatrics,Inpatient,Severe,11,No,0,No
+PK-VIS-0024,PK-FAC-024,2026-08-02,Gynecology,Emergency,Critical,5,No,0,No
+PK-VIS-0025,PK-FAC-025,2026-08-03,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0026,PK-FAC-026,2026-08-05,Emergency,Inpatient,Moderate,6,No,60,No
+PK-VIS-0027,PK-FAC-027,2026-08-06,General Medicine,Emergency,Severe,6,No,0,No
+PK-VIS-0028,PK-FAC-028,2026-08-07,Pediatrics,OPD,Critical,0,No,0,Yes
+PK-VIS-0029,PK-FAC-029,2026-08-09,Gynecology,Inpatient,Mild,10,No,28,No
+PK-VIS-0030,PK-FAC-030,2026-08-10,Surgery,Emergency,Moderate,10,No,0,No
+PK-VIS-0031,PK-FAC-031,2026-08-12,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0032,PK-FAC-032,2026-08-13,General Medicine,Inpatient,Critical,12,No,0,No
+PK-VIS-0033,PK-FAC-033,2026-08-14,Pediatrics,Emergency,Mild,4,Yes,0,No
+PK-VIS-0034,PK-FAC-034,2026-08-16,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0035,PK-FAC-035,2026-08-17,Surgery,Inpatient,Severe,1,No,0,No
+PK-VIS-0036,PK-FAC-036,2026-08-19,Emergency,Emergency,Critical,4,No,0,No
+PK-VIS-0037,PK-FAC-037,2026-08-20,General Medicine,OPD,Mild,0,No,0,Yes
+PK-VIS-0038,PK-FAC-038,2026-08-21,Pediatrics,Inpatient,Moderate,9,No,0,No
+PK-VIS-0039,PK-FAC-039,2026-08-23,Gynecology,Emergency,Severe,1,No,0,No
+PK-VIS-0040,PK-FAC-040,2026-08-24,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-0041,PK-FAC-041,2026-08-26,Emergency,Inpatient,Mild,6,No,28,No
+PK-VIS-0042,PK-FAC-042,2026-08-27,General Medicine,Emergency,Moderate,12,No,0,No
+PK-VIS-0043,PK-FAC-043,2026-08-28,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0044,PK-FAC-044,2026-08-30,Gynecology,Inpatient,Critical,5,No,12,No
+PK-VIS-0045,PK-FAC-045,2026-08-31,Surgery,Emergency,Mild,7,Yes,28,No
+PK-VIS-0046,PK-FAC-046,2026-09-02,Emergency,OPD,Moderate,0,No,0,Yes
+PK-VIS-0047,PK-FAC-047,2026-09-03,General Medicine,Inpatient,Severe,8,No,0,No
+PK-VIS-0048,PK-FAC-048,2026-09-04,Pediatrics,Emergency,Critical,5,No,0,No
+PK-VIS-0049,PK-FAC-049,2026-09-06,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0050,PK-FAC-050,2026-09-07,Surgery,Inpatient,Moderate,11,No,0,No
+PK-VIS-0051,PK-FAC-001,2026-09-09,Emergency,Emergency,Severe,13,No,0,No
+PK-VIS-0052,PK-FAC-002,2026-09-10,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-0053,PK-FAC-003,2026-09-11,Pediatrics,Inpatient,Mild,4,No,12,No
+PK-VIS-0054,PK-FAC-004,2026-09-13,Gynecology,Emergency,Moderate,5,No,0,No
+PK-VIS-0055,PK-FAC-005,2026-09-14,Surgery,OPD,Severe,0,No,0,Yes
+PK-VIS-0056,PK-FAC-006,2026-09-16,Emergency,Inpatient,Critical,13,No,0,No
+PK-VIS-0057,PK-FAC-007,2026-09-17,General Medicine,Emergency,Mild,5,Yes,0,No
+PK-VIS-0058,PK-FAC-008,2026-09-18,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0059,PK-FAC-009,2026-09-20,Gynecology,Inpatient,Severe,1,No,0,No
+PK-VIS-0060,PK-FAC-010,2026-09-21,Surgery,Emergency,Critical,12,No,0,No
+PK-VIS-0061,PK-FAC-011,2026-09-23,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0062,PK-FAC-012,2026-09-24,General Medicine,Inpatient,Moderate,7,No,60,No
+PK-VIS-0063,PK-FAC-013,2026-09-26,Pediatrics,Emergency,Severe,3,No,0,No
+PK-VIS-0064,PK-FAC-014,2026-09-27,Gynecology,OPD,Critical,0,No,0,Yes
+PK-VIS-0065,PK-FAC-015,2026-09-28,Surgery,Inpatient,Mild,8,No,60,No
+PK-VIS-0066,PK-FAC-016,2026-09-30,Emergency,Emergency,Moderate,1,No,0,No
+PK-VIS-0067,PK-FAC-017,2026-10-01,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0068,PK-FAC-018,2026-10-03,Pediatrics,Inpatient,Critical,10,No,0,No
+PK-VIS-0069,PK-FAC-019,2026-10-04,Gynecology,Emergency,Mild,1,Yes,0,No
+PK-VIS-0070,PK-FAC-020,2026-10-05,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0071,PK-FAC-021,2026-10-07,Emergency,Inpatient,Severe,8,No,12,No
+PK-VIS-0072,PK-FAC-022,2026-10-08,General Medicine,Emergency,Critical,1,No,0,No
+PK-VIS-0073,PK-FAC-023,2026-10-10,Pediatrics,OPD,Mild,0,No,0,Yes
+PK-VIS-0074,PK-FAC-024,2026-10-11,Gynecology,Inpatient,Moderate,5,No,28,No
+PK-VIS-0075,PK-FAC-025,2026-10-12,Surgery,Emergency,Severe,5,No,0,No
+PK-VIS-0076,PK-FAC-026,2026-10-14,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-0077,PK-FAC-027,2026-10-15,General Medicine,Inpatient,Mild,13,No,60,No
+PK-VIS-0078,PK-FAC-028,2026-10-17,Pediatrics,Emergency,Moderate,12,No,0,No
+PK-VIS-0079,PK-FAC-029,2026-10-18,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0080,PK-FAC-030,2026-10-19,Surgery,Inpatient,Critical,12,No,12,No
+PK-VIS-0081,PK-FAC-031,2026-10-21,Emergency,Emergency,Mild,11,Yes,60,No
+PK-VIS-0082,PK-FAC-032,2026-10-22,General Medicine,OPD,Moderate,0,No,0,Yes
+PK-VIS-0083,PK-FAC-033,2026-10-24,Pediatrics,Inpatient,Severe,4,No,60,No
+PK-VIS-0084,PK-FAC-034,2026-10-25,Gynecology,Emergency,Critical,4,No,0,No
+PK-VIS-0085,PK-FAC-035,2026-10-26,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0086,PK-FAC-036,2026-10-28,Emergency,Inpatient,Moderate,10,No,0,No
+PK-VIS-0087,PK-FAC-037,2026-10-29,General Medicine,Emergency,Severe,10,No,0,No
+PK-VIS-0088,PK-FAC-038,2026-10-31,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-0089,PK-FAC-039,2026-11-01,Gynecology,Inpatient,Mild,5,No,0,No
+PK-VIS-0090,PK-FAC-040,2026-11-02,Surgery,Emergency,Moderate,2,No,0,No
+PK-VIS-0091,PK-FAC-041,2026-11-04,Emergency,OPD,Severe,0,No,0,Yes
+PK-VIS-0092,PK-FAC-042,2026-11-05,General Medicine,Inpatient,Critical,7,No,0,No
+PK-VIS-0093,PK-FAC-043,2026-11-07,Pediatrics,Emergency,Mild,3,Yes,28,No
+PK-VIS-0094,PK-FAC-044,2026-11-08,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0095,PK-FAC-045,2026-11-09,Surgery,Inpatient,Severe,10,No,12,No
+PK-VIS-0096,PK-FAC-046,2026-11-11,Emergency,Emergency,Critical,10,No,0,No
+PK-VIS-0097,PK-FAC-047,2026-11-12,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0098,PK-FAC-048,2026-11-14,Pediatrics,Inpatient,Moderate,9,No,0,No
+PK-VIS-0099,PK-FAC-049,2026-11-15,Gynecology,Emergency,Severe,4,No,0,No
+PK-VIS-0100,PK-FAC-050,2026-11-16,Surgery,OPD,Critical,0,No,0,Yes
+PK-VIS-0101,PK-FAC-001,2026-11-18,Emergency,Inpatient,Mild,3,No,12,No
+PK-VIS-0102,PK-FAC-002,2026-11-19,General Medicine,Emergency,Moderate,5,No,0,No
+PK-VIS-0103,PK-FAC-003,2026-11-21,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0104,PK-FAC-004,2026-11-22,Gynecology,Inpatient,Critical,6,No,12,No
+PK-VIS-0105,PK-FAC-005,2026-11-23,Surgery,Emergency,Mild,7,Yes,12,No
+PK-VIS-0106,PK-FAC-006,2026-11-25,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0107,PK-FAC-007,2026-11-26,General Medicine,Inpatient,Severe,9,No,12,No
+PK-VIS-0108,PK-FAC-008,2026-11-28,Pediatrics,Emergency,Critical,3,No,0,No
+PK-VIS-0109,PK-FAC-009,2026-11-29,Gynecology,OPD,Mild,0,No,0,Yes
+PK-VIS-0110,PK-FAC-010,2026-11-30,Surgery,Inpatient,Moderate,6,No,60,No
+PK-VIS-0111,PK-FAC-011,2026-12-02,Emergency,Emergency,Severe,3,No,0,No
+PK-VIS-0112,PK-FAC-012,2026-12-03,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-0113,PK-FAC-013,2026-12-05,Pediatrics,Inpatient,Mild,7,No,12,No
+PK-VIS-0114,PK-FAC-014,2026-12-06,Gynecology,Emergency,Moderate,11,No,0,No
+PK-VIS-0115,PK-FAC-015,2026-12-07,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0116,PK-FAC-016,2026-12-09,Emergency,Inpatient,Critical,7,No,12,No
+PK-VIS-0117,PK-FAC-017,2026-12-10,General Medicine,Emergency,Mild,2,Yes,0,No
+PK-VIS-0118,PK-FAC-018,2026-12-12,Pediatrics,OPD,Moderate,0,No,0,Yes
+PK-VIS-0119,PK-FAC-019,2026-12-13,Gynecology,Inpatient,Severe,11,No,60,No
+PK-VIS-0120,PK-FAC-020,2026-12-15,Surgery,Emergency,Critical,9,No,0,No
+PK-VIS-0121,PK-FAC-021,2025-07-01,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0122,PK-FAC-022,2025-07-01,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0123,PK-FAC-023,2025-07-01,Pediatrics,Inpatient,Critical,5,No,0,No
+PK-VIS-0124,PK-FAC-024,2025-07-02,Gynecology,Emergency,Severe,7,Yes,10,No
+PK-VIS-0125,PK-FAC-025,2025-07-02,Surgery,Emergency,Severe,13,Yes,10,No
+PK-VIS-0126,PK-FAC-026,2025-07-02,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0127,PK-FAC-027,2025-07-03,General Medicine,Inpatient,Mild,12,No,0,No
+PK-VIS-0128,PK-FAC-028,2025-07-03,Pediatrics,Inpatient,Critical,11,No,10,Yes
+PK-VIS-0129,PK-FAC-029,2025-07-04,Gynecology,Inpatient,Moderate,8,No,0,No
+PK-VIS-0130,PK-FAC-030,2025-07-04,Surgery,Inpatient,Mild,1,No,0,No
+PK-VIS-0131,PK-FAC-031,2025-07-04,Emergency,Emergency,Moderate,15,No,0,No
+PK-VIS-0132,PK-FAC-032,2025-07-05,General Medicine,Inpatient,Moderate,13,No,0,No
+PK-VIS-0133,PK-FAC-033,2025-07-05,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0134,PK-FAC-034,2025-07-06,Gynecology,Inpatient,Critical,3,No,0,No
+PK-VIS-0135,PK-FAC-035,2025-07-06,Surgery,Inpatient,Mild,10,No,0,Yes
+PK-VIS-0136,PK-FAC-036,2025-07-06,Emergency,Inpatient,Moderate,5,No,48,No
+PK-VIS-0137,PK-FAC-037,2025-07-07,General Medicine,Inpatient,Severe,15,No,0,Yes
+PK-VIS-0138,PK-FAC-038,2025-07-07,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0139,PK-FAC-039,2025-07-07,Gynecology,Inpatient,Mild,14,No,0,No
+PK-VIS-0140,PK-FAC-040,2025-07-08,Surgery,Emergency,Moderate,15,No,0,No
+PK-VIS-0141,PK-FAC-041,2025-07-08,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0142,PK-FAC-042,2025-07-09,General Medicine,Emergency,Mild,11,No,0,No
+PK-VIS-0143,PK-FAC-043,2025-07-09,Pediatrics,Inpatient,Severe,1,No,48,No
+PK-VIS-0144,PK-FAC-044,2025-07-09,Gynecology,Inpatient,Moderate,5,No,0,No
+PK-VIS-0145,PK-FAC-045,2025-07-10,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0146,PK-FAC-046,2025-07-10,Emergency,Emergency,Severe,13,No,0,No
+PK-VIS-0147,PK-FAC-047,2025-07-11,General Medicine,Inpatient,Severe,5,No,0,No
+PK-VIS-0148,PK-FAC-048,2025-07-11,Pediatrics,Emergency,Critical,4,Yes,10,No
+PK-VIS-0149,PK-FAC-049,2025-07-11,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0150,PK-FAC-050,2025-07-12,Surgery,Inpatient,Moderate,14,No,0,No
+PK-VIS-0151,PK-FAC-001,2025-07-12,Emergency,Inpatient,Critical,3,No,0,No
+PK-VIS-0152,PK-FAC-002,2025-07-13,General Medicine,Emergency,Severe,6,No,0,No
+PK-VIS-0153,PK-FAC-003,2025-07-13,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0154,PK-FAC-004,2025-07-13,Gynecology,Inpatient,Mild,15,No,0,Yes
+PK-VIS-0155,PK-FAC-005,2025-07-14,Surgery,Inpatient,Severe,14,No,0,No
+PK-VIS-0156,PK-FAC-006,2025-07-14,Emergency,Emergency,Mild,14,No,0,No
+PK-VIS-0157,PK-FAC-007,2025-07-14,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0158,PK-FAC-008,2025-07-15,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0159,PK-FAC-009,2025-07-15,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0160,PK-FAC-010,2025-07-16,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0161,PK-FAC-011,2025-07-16,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0162,PK-FAC-012,2025-07-16,General Medicine,Inpatient,Severe,10,No,48,Yes
+PK-VIS-0163,PK-FAC-013,2025-07-17,Pediatrics,Emergency,Severe,10,Yes,48,No
+PK-VIS-0164,PK-FAC-014,2025-07-17,Gynecology,Inpatient,Mild,7,No,24,No
+PK-VIS-0165,PK-FAC-015,2025-07-18,Surgery,Inpatient,Critical,5,No,0,No
+PK-VIS-0166,PK-FAC-016,2025-07-18,Emergency,Emergency,Mild,15,No,0,No
+PK-VIS-0167,PK-FAC-017,2025-07-18,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0168,PK-FAC-018,2025-07-19,Pediatrics,Inpatient,Moderate,11,No,10,No
+PK-VIS-0169,PK-FAC-019,2025-07-19,Gynecology,Inpatient,Severe,4,No,0,No
+PK-VIS-0170,PK-FAC-020,2025-07-20,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0171,PK-FAC-021,2025-07-20,Emergency,Emergency,Severe,10,No,0,No
+PK-VIS-0172,PK-FAC-022,2025-07-20,General Medicine,Inpatient,Mild,10,No,0,No
+PK-VIS-0173,PK-FAC-023,2025-07-21,Pediatrics,Inpatient,Critical,2,No,0,Yes
+PK-VIS-0174,PK-FAC-024,2025-07-21,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0175,PK-FAC-025,2025-07-21,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0176,PK-FAC-026,2025-07-22,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0177,PK-FAC-027,2025-07-22,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0178,PK-FAC-028,2025-07-23,Pediatrics,Inpatient,Mild,15,No,0,No
+PK-VIS-0179,PK-FAC-029,2025-07-23,Gynecology,Inpatient,Moderate,6,No,0,Yes
+PK-VIS-0180,PK-FAC-030,2025-07-23,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0181,PK-FAC-031,2025-07-24,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0182,PK-FAC-032,2025-07-24,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0183,PK-FAC-033,2025-07-25,Pediatrics,Inpatient,Moderate,13,No,0,No
+PK-VIS-0184,PK-FAC-034,2025-07-25,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0185,PK-FAC-035,2025-07-25,Surgery,Inpatient,Severe,3,No,0,No
+PK-VIS-0186,PK-FAC-036,2025-07-26,Emergency,Inpatient,Mild,6,No,0,No
+PK-VIS-0187,PK-FAC-037,2025-07-26,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0188,PK-FAC-038,2025-07-26,Pediatrics,Emergency,Moderate,2,No,0,No
+PK-VIS-0189,PK-FAC-039,2025-07-27,Gynecology,Emergency,Moderate,8,No,0,No
+PK-VIS-0190,PK-FAC-040,2025-07-27,Surgery,Emergency,Moderate,11,No,0,No
+PK-VIS-0191,PK-FAC-041,2025-07-28,Emergency,Inpatient,Moderate,3,No,0,No
+PK-VIS-0192,PK-FAC-042,2025-07-28,General Medicine,Emergency,Moderate,11,No,0,No
+PK-VIS-0193,PK-FAC-043,2025-07-28,Pediatrics,Emergency,Mild,6,No,0,No
+PK-VIS-0194,PK-FAC-044,2025-07-29,Gynecology,Inpatient,Moderate,7,No,0,No
+PK-VIS-0195,PK-FAC-045,2025-07-29,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0196,PK-FAC-046,2025-07-30,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0197,PK-FAC-047,2025-07-30,General Medicine,Emergency,Moderate,7,No,0,No
+PK-VIS-0198,PK-FAC-048,2025-07-30,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0199,PK-FAC-049,2025-07-31,Gynecology,Emergency,Moderate,12,No,0,No
+PK-VIS-0200,PK-FAC-050,2025-07-31,Surgery,Emergency,Moderate,3,No,0,No
+PK-VIS-0201,PK-FAC-001,2025-08-01,Emergency,Emergency,Severe,1,No,0,No
+PK-VIS-0202,PK-FAC-002,2025-08-01,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0203,PK-FAC-003,2025-08-01,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0204,PK-FAC-004,2025-08-02,Gynecology,Inpatient,Moderate,15,No,0,No
+PK-VIS-0205,PK-FAC-005,2025-08-02,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0206,PK-FAC-006,2025-08-02,Emergency,Inpatient,Moderate,14,No,24,No
+PK-VIS-0207,PK-FAC-007,2025-08-03,General Medicine,Inpatient,Moderate,4,No,0,No
+PK-VIS-0208,PK-FAC-008,2025-08-03,Pediatrics,Inpatient,Moderate,8,No,24,No
+PK-VIS-0209,PK-FAC-009,2025-08-04,Gynecology,Emergency,Moderate,14,No,0,No
+PK-VIS-0210,PK-FAC-010,2025-08-04,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-0211,PK-FAC-011,2025-08-04,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0212,PK-FAC-012,2025-08-05,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-0213,PK-FAC-013,2025-08-05,Pediatrics,Inpatient,Mild,15,No,24,No
+PK-VIS-0214,PK-FAC-014,2025-08-06,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0215,PK-FAC-015,2025-08-06,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0216,PK-FAC-016,2025-08-06,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0217,PK-FAC-017,2025-08-07,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0218,PK-FAC-018,2025-08-07,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0219,PK-FAC-019,2025-08-08,Gynecology,Inpatient,Mild,8,No,72,No
+PK-VIS-0220,PK-FAC-020,2025-08-08,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0221,PK-FAC-021,2025-08-08,Emergency,Inpatient,Critical,11,No,0,No
+PK-VIS-0222,PK-FAC-022,2025-08-09,General Medicine,Inpatient,Moderate,11,No,0,Yes
+PK-VIS-0223,PK-FAC-023,2025-08-09,Pediatrics,Inpatient,Critical,7,No,0,No
+PK-VIS-0224,PK-FAC-024,2025-08-09,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0225,PK-FAC-025,2025-08-10,Surgery,Emergency,Moderate,6,No,0,No
+PK-VIS-0226,PK-FAC-026,2025-08-10,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0227,PK-FAC-027,2025-08-11,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0228,PK-FAC-028,2025-08-11,Pediatrics,Inpatient,Moderate,5,No,0,No
+PK-VIS-0229,PK-FAC-029,2025-08-11,Gynecology,Inpatient,Moderate,9,No,0,No
+PK-VIS-0230,PK-FAC-030,2025-08-12,Surgery,Inpatient,Severe,15,No,0,No
+PK-VIS-0231,PK-FAC-031,2025-08-12,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0232,PK-FAC-032,2025-08-13,General Medicine,Emergency,Moderate,12,No,0,No
+PK-VIS-0233,PK-FAC-033,2025-08-13,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0234,PK-FAC-034,2025-08-13,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0235,PK-FAC-035,2025-08-14,Surgery,Inpatient,Severe,12,No,0,No
+PK-VIS-0236,PK-FAC-036,2025-08-14,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0237,PK-FAC-037,2025-08-15,General Medicine,Emergency,Mild,14,No,0,No
+PK-VIS-0238,PK-FAC-038,2025-08-15,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0239,PK-FAC-039,2025-08-15,Gynecology,Inpatient,Mild,2,No,0,No
+PK-VIS-0240,PK-FAC-040,2025-08-16,Surgery,Emergency,Severe,12,Yes,24,No
+PK-VIS-0241,PK-FAC-041,2025-08-16,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0242,PK-FAC-042,2025-08-16,General Medicine,Emergency,Moderate,2,No,0,No
+PK-VIS-0243,PK-FAC-043,2025-08-17,Pediatrics,Inpatient,Moderate,8,No,0,Yes
+PK-VIS-0244,PK-FAC-044,2025-08-17,Gynecology,Inpatient,Mild,8,No,0,No
+PK-VIS-0245,PK-FAC-045,2025-08-18,Surgery,Inpatient,Moderate,1,No,24,No
+PK-VIS-0246,PK-FAC-046,2025-08-18,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0247,PK-FAC-047,2025-08-18,General Medicine,Inpatient,Severe,9,No,0,No
+PK-VIS-0248,PK-FAC-048,2025-08-19,Pediatrics,Inpatient,Mild,2,No,48,No
+PK-VIS-0249,PK-FAC-049,2025-08-19,Gynecology,Emergency,Mild,11,No,0,No
+PK-VIS-0250,PK-FAC-050,2025-08-20,Surgery,Inpatient,Severe,9,No,0,No
+PK-VIS-0251,PK-FAC-001,2025-08-20,Emergency,Inpatient,Critical,7,No,10,No
+PK-VIS-0252,PK-FAC-002,2025-08-20,General Medicine,Emergency,Severe,15,Yes,72,No
+PK-VIS-0253,PK-FAC-003,2025-08-21,Pediatrics,Inpatient,Mild,14,No,10,No
+PK-VIS-0254,PK-FAC-004,2025-08-21,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0255,PK-FAC-005,2025-08-21,Surgery,Emergency,Severe,15,Yes,72,No
+PK-VIS-0256,PK-FAC-006,2025-08-22,Emergency,Inpatient,Critical,14,No,24,No
+PK-VIS-0257,PK-FAC-007,2025-08-22,General Medicine,Inpatient,Moderate,11,No,72,No
+PK-VIS-0258,PK-FAC-008,2025-08-23,Pediatrics,Inpatient,Severe,14,No,72,Yes
+PK-VIS-0259,PK-FAC-009,2025-08-23,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0260,PK-FAC-010,2025-08-23,Surgery,Inpatient,Severe,7,No,0,No
+PK-VIS-0261,PK-FAC-011,2025-08-24,Emergency,Emergency,Critical,7,Yes,48,No
+PK-VIS-0262,PK-FAC-012,2025-08-24,General Medicine,Inpatient,Moderate,12,No,48,No
+PK-VIS-0263,PK-FAC-013,2025-08-25,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0264,PK-FAC-014,2025-08-25,Gynecology,OPD,Critical,0,No,0,No
+PK-VIS-0265,PK-FAC-015,2025-08-25,Surgery,Emergency,Moderate,10,No,0,No
+PK-VIS-0266,PK-FAC-016,2025-08-26,Emergency,Emergency,Moderate,1,No,0,No
+PK-VIS-0267,PK-FAC-017,2025-08-26,General Medicine,Emergency,Mild,6,No,0,No
+PK-VIS-0268,PK-FAC-018,2025-08-27,Pediatrics,Emergency,Moderate,12,No,0,No
+PK-VIS-0269,PK-FAC-019,2025-08-27,Gynecology,Inpatient,Severe,8,No,0,No
+PK-VIS-0270,PK-FAC-020,2025-08-27,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0271,PK-FAC-021,2025-08-28,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0272,PK-FAC-022,2025-08-28,General Medicine,Emergency,Critical,14,No,0,No
+PK-VIS-0273,PK-FAC-023,2025-08-28,Pediatrics,Inpatient,Moderate,13,No,0,Yes
+PK-VIS-0274,PK-FAC-024,2025-08-29,Gynecology,Emergency,Moderate,7,No,0,No
+PK-VIS-0275,PK-FAC-025,2025-08-29,Surgery,Inpatient,Mild,9,No,24,No
+PK-VIS-0276,PK-FAC-026,2025-08-30,Emergency,Inpatient,Mild,8,No,0,Yes
+PK-VIS-0277,PK-FAC-027,2025-08-30,General Medicine,Emergency,Moderate,7,No,0,No
+PK-VIS-0278,PK-FAC-028,2025-08-30,Pediatrics,Emergency,Moderate,9,No,0,No
+PK-VIS-0279,PK-FAC-029,2025-08-31,Gynecology,Inpatient,Critical,13,No,0,No
+PK-VIS-0280,PK-FAC-030,2025-08-31,Surgery,Inpatient,Critical,2,No,0,No
+PK-VIS-0281,PK-FAC-031,2025-09-01,Emergency,Inpatient,Mild,10,No,24,No
+PK-VIS-0282,PK-FAC-032,2025-09-01,General Medicine,Emergency,Mild,11,No,0,No
+PK-VIS-0283,PK-FAC-033,2025-09-01,Pediatrics,Emergency,Severe,10,No,0,No
+PK-VIS-0284,PK-FAC-034,2025-09-02,Gynecology,Emergency,Mild,6,No,0,No
+PK-VIS-0285,PK-FAC-035,2025-09-02,Surgery,Inpatient,Mild,8,No,0,No
+PK-VIS-0286,PK-FAC-036,2025-09-03,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0287,PK-FAC-037,2025-09-03,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0288,PK-FAC-038,2025-09-03,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0289,PK-FAC-039,2025-09-04,Gynecology,Inpatient,Critical,2,No,24,No
+PK-VIS-0290,PK-FAC-040,2025-09-04,Surgery,Inpatient,Critical,7,No,24,No
+PK-VIS-0291,PK-FAC-041,2025-09-04,Emergency,Inpatient,Moderate,6,No,0,No
+PK-VIS-0292,PK-FAC-042,2025-09-05,General Medicine,Inpatient,Mild,5,No,0,No
+PK-VIS-0293,PK-FAC-043,2025-09-05,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0294,PK-FAC-044,2025-09-06,Gynecology,Inpatient,Critical,2,No,0,No
+PK-VIS-0295,PK-FAC-045,2025-09-06,Surgery,Inpatient,Mild,15,No,48,Yes
+PK-VIS-0296,PK-FAC-046,2025-09-06,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0297,PK-FAC-047,2025-09-07,General Medicine,Emergency,Moderate,7,No,0,No
+PK-VIS-0298,PK-FAC-048,2025-09-07,Pediatrics,Inpatient,Mild,3,No,0,No
+PK-VIS-0299,PK-FAC-049,2025-09-08,Gynecology,Inpatient,Moderate,11,No,0,No
+PK-VIS-0300,PK-FAC-050,2025-09-08,Surgery,Emergency,Moderate,3,No,0,No
+PK-VIS-0301,PK-FAC-001,2025-09-08,Emergency,Emergency,Moderate,4,No,0,No
+PK-VIS-0302,PK-FAC-002,2025-09-09,General Medicine,Inpatient,Moderate,13,No,0,No
+PK-VIS-0303,PK-FAC-003,2025-09-09,Pediatrics,Emergency,Mild,13,No,0,No
+PK-VIS-0304,PK-FAC-004,2025-09-09,Gynecology,Inpatient,Moderate,15,No,0,No
+PK-VIS-0305,PK-FAC-005,2025-09-10,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0306,PK-FAC-006,2025-09-10,Emergency,Emergency,Severe,12,Yes,24,No
+PK-VIS-0307,PK-FAC-007,2025-09-11,General Medicine,Emergency,Mild,5,No,0,No
+PK-VIS-0308,PK-FAC-008,2025-09-11,Pediatrics,Inpatient,Severe,4,No,0,No
+PK-VIS-0309,PK-FAC-009,2025-09-11,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0310,PK-FAC-010,2025-09-12,Surgery,Inpatient,Severe,12,No,72,No
+PK-VIS-0311,PK-FAC-011,2025-09-12,Emergency,Emergency,Mild,12,No,0,No
+PK-VIS-0312,PK-FAC-012,2025-09-13,General Medicine,Emergency,Mild,6,No,0,No
+PK-VIS-0313,PK-FAC-013,2025-09-13,Pediatrics,Emergency,Moderate,13,No,0,No
+PK-VIS-0314,PK-FAC-014,2025-09-13,Gynecology,Inpatient,Mild,13,No,48,Yes
+PK-VIS-0315,PK-FAC-015,2025-09-14,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0316,PK-FAC-016,2025-09-14,Emergency,Emergency,Moderate,10,No,0,No
+PK-VIS-0317,PK-FAC-017,2025-09-15,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0318,PK-FAC-018,2025-09-15,Pediatrics,Inpatient,Mild,7,No,48,No
+PK-VIS-0319,PK-FAC-019,2025-09-15,Gynecology,Inpatient,Mild,9,No,0,No
+PK-VIS-0320,PK-FAC-020,2025-09-16,Surgery,Emergency,Critical,1,Yes,24,No
+PK-VIS-0321,PK-FAC-021,2025-09-16,Emergency,Emergency,Mild,12,No,0,No
+PK-VIS-0322,PK-FAC-022,2025-09-16,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0323,PK-FAC-023,2025-09-17,Pediatrics,Emergency,Mild,2,No,0,No
+PK-VIS-0324,PK-FAC-024,2025-09-17,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0325,PK-FAC-025,2025-09-18,Surgery,Inpatient,Mild,7,No,0,No
+PK-VIS-0326,PK-FAC-026,2025-09-18,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0327,PK-FAC-027,2025-09-18,General Medicine,Inpatient,Mild,11,No,0,No
+PK-VIS-0328,PK-FAC-028,2025-09-19,Pediatrics,Inpatient,Moderate,7,No,0,No
+PK-VIS-0329,PK-FAC-029,2025-09-19,Gynecology,Inpatient,Mild,13,No,0,No
+PK-VIS-0330,PK-FAC-030,2025-09-20,Surgery,Inpatient,Mild,6,No,0,No
+PK-VIS-0331,PK-FAC-031,2025-09-20,Emergency,Inpatient,Mild,12,No,48,No
+PK-VIS-0332,PK-FAC-032,2025-09-20,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0333,PK-FAC-033,2025-09-21,Pediatrics,Inpatient,Mild,12,No,0,No
+PK-VIS-0334,PK-FAC-034,2025-09-21,Gynecology,Inpatient,Mild,5,No,0,No
+PK-VIS-0335,PK-FAC-035,2025-09-22,Surgery,Inpatient,Critical,3,No,0,No
+PK-VIS-0336,PK-FAC-036,2025-09-22,Emergency,Emergency,Mild,15,No,0,No
+PK-VIS-0337,PK-FAC-037,2025-09-22,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0338,PK-FAC-038,2025-09-23,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0339,PK-FAC-039,2025-09-23,Gynecology,Inpatient,Mild,10,No,0,No
+PK-VIS-0340,PK-FAC-040,2025-09-23,Surgery,Inpatient,Mild,6,No,0,No
+PK-VIS-0341,PK-FAC-041,2025-09-24,Emergency,Inpatient,Severe,7,No,24,No
+PK-VIS-0342,PK-FAC-042,2025-09-24,General Medicine,Inpatient,Severe,7,No,0,No
+PK-VIS-0343,PK-FAC-043,2025-09-25,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0344,PK-FAC-044,2025-09-25,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0345,PK-FAC-045,2025-09-25,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0346,PK-FAC-046,2025-09-26,Emergency,Inpatient,Moderate,13,No,0,No
+PK-VIS-0347,PK-FAC-047,2025-09-26,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0348,PK-FAC-048,2025-09-27,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0349,PK-FAC-049,2025-09-27,Gynecology,Inpatient,Moderate,5,No,0,No
+PK-VIS-0350,PK-FAC-050,2025-09-27,Surgery,Inpatient,Mild,11,No,0,No
+PK-VIS-0351,PK-FAC-001,2025-09-28,Emergency,Inpatient,Mild,1,No,10,No
+PK-VIS-0352,PK-FAC-002,2025-09-28,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0353,PK-FAC-003,2025-09-29,Pediatrics,Inpatient,Mild,15,No,0,No
+PK-VIS-0354,PK-FAC-004,2025-09-29,Gynecology,Inpatient,Moderate,15,No,0,No
+PK-VIS-0355,PK-FAC-005,2025-09-29,Surgery,Emergency,Critical,10,Yes,24,No
+PK-VIS-0356,PK-FAC-006,2025-09-30,Emergency,Inpatient,Moderate,9,No,48,No
+PK-VIS-0357,PK-FAC-007,2025-09-30,General Medicine,Inpatient,Moderate,1,No,0,No
+PK-VIS-0358,PK-FAC-008,2025-09-30,Pediatrics,Inpatient,Severe,3,No,0,No
+PK-VIS-0359,PK-FAC-009,2025-10-01,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0360,PK-FAC-010,2025-10-01,Surgery,Inpatient,Mild,11,No,0,No
+PK-VIS-0361,PK-FAC-011,2025-10-02,Emergency,Emergency,Moderate,8,No,0,No
+PK-VIS-0362,PK-FAC-012,2025-10-02,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0363,PK-FAC-013,2025-10-02,Pediatrics,Inpatient,Moderate,2,No,24,No
+PK-VIS-0364,PK-FAC-014,2025-10-03,Gynecology,Inpatient,Mild,2,No,0,Yes
+PK-VIS-0365,PK-FAC-015,2025-10-03,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0366,PK-FAC-016,2025-10-04,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0367,PK-FAC-017,2025-10-04,General Medicine,Inpatient,Moderate,7,No,0,No
+PK-VIS-0368,PK-FAC-018,2025-10-04,Pediatrics,Emergency,Mild,12,No,0,No
+PK-VIS-0369,PK-FAC-019,2025-10-05,Gynecology,OPD,Critical,0,No,0,No
+PK-VIS-0370,PK-FAC-020,2025-10-05,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0371,PK-FAC-021,2025-10-05,Emergency,Inpatient,Moderate,9,No,0,No
+PK-VIS-0372,PK-FAC-022,2025-10-06,General Medicine,Emergency,Severe,15,No,0,No
+PK-VIS-0373,PK-FAC-023,2025-10-06,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0374,PK-FAC-024,2025-10-07,Gynecology,Inpatient,Moderate,1,No,0,No
+PK-VIS-0375,PK-FAC-025,2025-10-07,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0376,PK-FAC-026,2025-10-07,Emergency,Emergency,Moderate,5,No,0,No
+PK-VIS-0377,PK-FAC-027,2025-10-08,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0378,PK-FAC-028,2025-10-08,Pediatrics,Inpatient,Moderate,1,No,0,No
+PK-VIS-0379,PK-FAC-029,2025-10-09,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0380,PK-FAC-030,2025-10-09,Surgery,Inpatient,Mild,13,No,10,Yes
+PK-VIS-0381,PK-FAC-031,2025-10-09,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0382,PK-FAC-032,2025-10-10,General Medicine,Inpatient,Mild,13,No,24,No
+PK-VIS-0383,PK-FAC-033,2025-10-10,Pediatrics,Inpatient,Critical,8,No,0,No
+PK-VIS-0384,PK-FAC-034,2025-10-11,Gynecology,Emergency,Mild,5,No,0,No
+PK-VIS-0385,PK-FAC-035,2025-10-11,Surgery,Inpatient,Mild,10,No,0,No
+PK-VIS-0386,PK-FAC-036,2025-10-11,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0387,PK-FAC-037,2025-10-12,General Medicine,Inpatient,Mild,8,No,0,No
+PK-VIS-0388,PK-FAC-038,2025-10-12,Pediatrics,Emergency,Severe,3,Yes,24,No
+PK-VIS-0389,PK-FAC-039,2025-10-12,Gynecology,Inpatient,Moderate,8,No,10,No
+PK-VIS-0390,PK-FAC-040,2025-10-13,Surgery,Emergency,Critical,3,Yes,24,No
+PK-VIS-0391,PK-FAC-041,2025-10-13,Emergency,Emergency,Moderate,4,No,0,No
+PK-VIS-0392,PK-FAC-042,2025-10-14,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0393,PK-FAC-043,2025-10-14,Pediatrics,Inpatient,Severe,5,No,0,No
+PK-VIS-0394,PK-FAC-044,2025-10-14,Gynecology,Emergency,Severe,4,No,0,No
+PK-VIS-0395,PK-FAC-045,2025-10-15,Surgery,Inpatient,Moderate,1,No,0,No
+PK-VIS-0396,PK-FAC-046,2025-10-15,Emergency,Emergency,Mild,11,No,0,No
+PK-VIS-0397,PK-FAC-047,2025-10-16,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0398,PK-FAC-048,2025-10-16,Pediatrics,Inpatient,Moderate,7,No,0,No
+PK-VIS-0399,PK-FAC-049,2025-10-16,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0400,PK-FAC-050,2025-10-17,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0401,PK-FAC-001,2025-10-17,Emergency,Emergency,Mild,4,No,0,No
+PK-VIS-0402,PK-FAC-002,2025-10-18,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0403,PK-FAC-003,2025-10-18,Pediatrics,Emergency,Moderate,11,No,0,No
+PK-VIS-0404,PK-FAC-004,2025-10-18,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0405,PK-FAC-005,2025-10-19,Surgery,Emergency,Moderate,15,No,0,No
+PK-VIS-0406,PK-FAC-006,2025-10-19,Emergency,Emergency,Moderate,14,No,0,No
+PK-VIS-0407,PK-FAC-007,2025-10-19,General Medicine,Emergency,Moderate,6,No,0,No
+PK-VIS-0408,PK-FAC-008,2025-10-20,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0409,PK-FAC-009,2025-10-20,Gynecology,Inpatient,Mild,10,No,72,Yes
+PK-VIS-0410,PK-FAC-010,2025-10-21,Surgery,Inpatient,Mild,3,No,0,No
+PK-VIS-0411,PK-FAC-011,2025-10-21,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0412,PK-FAC-012,2025-10-21,General Medicine,Inpatient,Mild,7,No,48,No
+PK-VIS-0413,PK-FAC-013,2025-10-22,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0414,PK-FAC-014,2025-10-22,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0415,PK-FAC-015,2025-10-23,Surgery,Inpatient,Moderate,11,No,72,No
+PK-VIS-0416,PK-FAC-016,2025-10-23,Emergency,Emergency,Moderate,9,No,0,No
+PK-VIS-0417,PK-FAC-017,2025-10-23,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0418,PK-FAC-018,2025-10-24,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0419,PK-FAC-019,2025-10-24,Gynecology,Emergency,Severe,3,Yes,24,No
+PK-VIS-0420,PK-FAC-020,2025-10-25,Surgery,Emergency,Mild,4,No,0,No
+PK-VIS-0421,PK-FAC-021,2025-10-25,Emergency,Inpatient,Mild,1,No,24,No
+PK-VIS-0422,PK-FAC-022,2025-10-25,General Medicine,Emergency,Mild,10,No,0,No
+PK-VIS-0423,PK-FAC-023,2025-10-26,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0424,PK-FAC-024,2025-10-26,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0425,PK-FAC-025,2025-10-26,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0426,PK-FAC-026,2025-10-27,Emergency,Inpatient,Mild,4,No,0,No
+PK-VIS-0427,PK-FAC-027,2025-10-27,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0428,PK-FAC-028,2025-10-28,Pediatrics,Inpatient,Mild,5,No,48,No
+PK-VIS-0429,PK-FAC-029,2025-10-28,Gynecology,Inpatient,Severe,3,No,0,No
+PK-VIS-0430,PK-FAC-030,2025-10-28,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0431,PK-FAC-031,2025-10-29,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0432,PK-FAC-032,2025-10-29,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0433,PK-FAC-033,2025-10-30,Pediatrics,Inpatient,Mild,8,No,0,No
+PK-VIS-0434,PK-FAC-034,2025-10-30,Gynecology,Inpatient,Moderate,2,No,48,No
+PK-VIS-0435,PK-FAC-035,2025-10-30,Surgery,Inpatient,Moderate,13,No,0,Yes
+PK-VIS-0436,PK-FAC-036,2025-10-31,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0437,PK-FAC-037,2025-10-31,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0438,PK-FAC-038,2025-10-31,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0439,PK-FAC-039,2025-11-01,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0440,PK-FAC-040,2025-11-01,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0441,PK-FAC-041,2025-11-02,Emergency,Inpatient,Mild,10,No,0,Yes
+PK-VIS-0442,PK-FAC-042,2025-11-02,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0443,PK-FAC-043,2025-11-02,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0444,PK-FAC-044,2025-11-03,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0445,PK-FAC-045,2025-11-03,Surgery,Inpatient,Severe,11,No,0,No
+PK-VIS-0446,PK-FAC-046,2025-11-04,Emergency,Inpatient,Critical,12,No,0,No
+PK-VIS-0447,PK-FAC-047,2025-11-04,General Medicine,Emergency,Mild,4,No,0,No
+PK-VIS-0448,PK-FAC-048,2025-11-04,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0449,PK-FAC-049,2025-11-05,Gynecology,Inpatient,Mild,3,No,24,No
+PK-VIS-0450,PK-FAC-050,2025-11-05,Surgery,Inpatient,Mild,8,No,0,No
+PK-VIS-0451,PK-FAC-001,2025-11-06,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0452,PK-FAC-002,2025-11-06,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0453,PK-FAC-003,2025-11-06,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0454,PK-FAC-004,2025-11-07,Gynecology,Inpatient,Moderate,2,No,72,No
+PK-VIS-0455,PK-FAC-005,2025-11-07,Surgery,Inpatient,Critical,12,No,0,No
+PK-VIS-0456,PK-FAC-006,2025-11-07,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0457,PK-FAC-007,2025-11-08,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0458,PK-FAC-008,2025-11-08,Pediatrics,Inpatient,Severe,8,No,0,No
+PK-VIS-0459,PK-FAC-009,2025-11-09,Gynecology,Inpatient,Mild,12,No,0,No
+PK-VIS-0460,PK-FAC-010,2025-11-09,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0461,PK-FAC-011,2025-11-09,Emergency,Emergency,Severe,3,No,0,No
+PK-VIS-0462,PK-FAC-012,2025-11-10,General Medicine,Inpatient,Severe,13,No,0,No
+PK-VIS-0463,PK-FAC-013,2025-11-10,Pediatrics,Emergency,Severe,6,No,0,No
+PK-VIS-0464,PK-FAC-014,2025-11-11,Gynecology,Emergency,Moderate,11,No,0,No
+PK-VIS-0465,PK-FAC-015,2025-11-11,Surgery,Inpatient,Mild,9,No,0,No
+PK-VIS-0466,PK-FAC-016,2025-11-11,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-0467,PK-FAC-017,2025-11-12,General Medicine,Inpatient,Critical,13,No,0,No
+PK-VIS-0468,PK-FAC-018,2025-11-12,Pediatrics,Emergency,Critical,12,No,0,No
+PK-VIS-0469,PK-FAC-019,2025-11-13,Gynecology,Inpatient,Moderate,11,No,10,No
+PK-VIS-0470,PK-FAC-020,2025-11-13,Surgery,Inpatient,Mild,14,No,0,No
+PK-VIS-0471,PK-FAC-021,2025-11-13,Emergency,Emergency,Severe,7,Yes,72,No
+PK-VIS-0472,PK-FAC-022,2025-11-14,General Medicine,Inpatient,Moderate,11,No,24,No
+PK-VIS-0473,PK-FAC-023,2025-11-14,Pediatrics,Emergency,Severe,10,Yes,48,No
+PK-VIS-0474,PK-FAC-024,2025-11-14,Gynecology,Inpatient,Severe,11,No,0,No
+PK-VIS-0475,PK-FAC-025,2025-11-15,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0476,PK-FAC-026,2025-11-15,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0477,PK-FAC-027,2025-11-16,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-0478,PK-FAC-028,2025-11-16,Pediatrics,Inpatient,Mild,1,No,24,No
+PK-VIS-0479,PK-FAC-029,2025-11-16,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0480,PK-FAC-030,2025-11-17,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0481,PK-FAC-031,2025-11-17,Emergency,Inpatient,Moderate,12,No,0,Yes
+PK-VIS-0482,PK-FAC-032,2025-11-18,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0483,PK-FAC-033,2025-11-18,Pediatrics,Inpatient,Moderate,6,No,0,No
+PK-VIS-0484,PK-FAC-034,2025-11-18,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0485,PK-FAC-035,2025-11-19,Surgery,Emergency,Severe,3,Yes,72,No
+PK-VIS-0486,PK-FAC-036,2025-11-19,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0487,PK-FAC-037,2025-11-19,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0488,PK-FAC-038,2025-11-20,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0489,PK-FAC-039,2025-11-20,Gynecology,Inpatient,Moderate,4,No,0,No
+PK-VIS-0490,PK-FAC-040,2025-11-21,Surgery,Inpatient,Severe,13,No,24,No
+PK-VIS-0491,PK-FAC-041,2025-11-21,Emergency,Emergency,Moderate,2,No,0,No
+PK-VIS-0492,PK-FAC-042,2025-11-21,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0493,PK-FAC-043,2025-11-22,Pediatrics,Inpatient,Moderate,3,No,0,No
+PK-VIS-0494,PK-FAC-044,2025-11-22,Gynecology,Emergency,Moderate,15,No,0,No
+PK-VIS-0495,PK-FAC-045,2025-11-23,Surgery,Emergency,Moderate,11,No,0,No
+PK-VIS-0496,PK-FAC-046,2025-11-23,Emergency,Inpatient,Moderate,2,No,0,Yes
+PK-VIS-0497,PK-FAC-047,2025-11-23,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0498,PK-FAC-048,2025-11-24,Pediatrics,Inpatient,Moderate,14,No,0,No
+PK-VIS-0499,PK-FAC-049,2025-11-24,Gynecology,Emergency,Mild,12,No,0,No
+PK-VIS-0500,PK-FAC-050,2025-11-25,Surgery,Inpatient,Severe,8,No,48,Yes
+PK-VIS-0501,PK-FAC-001,2025-11-25,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0502,PK-FAC-002,2025-11-25,General Medicine,Emergency,Severe,7,No,0,No
+PK-VIS-0503,PK-FAC-003,2025-11-26,Pediatrics,Emergency,Moderate,14,No,0,No
+PK-VIS-0504,PK-FAC-004,2025-11-26,Gynecology,Emergency,Severe,11,No,0,No
+PK-VIS-0505,PK-FAC-005,2025-11-26,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0506,PK-FAC-006,2025-11-27,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0507,PK-FAC-007,2025-11-27,General Medicine,Emergency,Moderate,8,No,0,No
+PK-VIS-0508,PK-FAC-008,2025-11-28,Pediatrics,Inpatient,Moderate,1,No,72,Yes
+PK-VIS-0509,PK-FAC-009,2025-11-28,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0510,PK-FAC-010,2025-11-28,Surgery,Inpatient,Critical,10,No,0,No
+PK-VIS-0511,PK-FAC-011,2025-11-29,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0512,PK-FAC-012,2025-11-29,General Medicine,Inpatient,Moderate,15,No,0,No
+PK-VIS-0513,PK-FAC-013,2025-11-30,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0514,PK-FAC-014,2025-11-30,Gynecology,Inpatient,Mild,4,No,48,No
+PK-VIS-0515,PK-FAC-015,2025-11-30,Surgery,Inpatient,Severe,14,No,0,Yes
+PK-VIS-0516,PK-FAC-016,2025-12-01,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0517,PK-FAC-017,2025-12-01,General Medicine,Inpatient,Severe,14,No,0,No
+PK-VIS-0518,PK-FAC-018,2025-12-02,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0519,PK-FAC-019,2025-12-02,Gynecology,Emergency,Mild,3,No,0,No
+PK-VIS-0520,PK-FAC-020,2025-12-02,Surgery,Inpatient,Moderate,2,No,10,No
+PK-VIS-0521,PK-FAC-021,2025-12-03,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0522,PK-FAC-022,2025-12-03,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0523,PK-FAC-023,2025-12-03,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0524,PK-FAC-024,2025-12-04,Gynecology,Inpatient,Moderate,14,No,10,No
+PK-VIS-0525,PK-FAC-025,2025-12-04,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0526,PK-FAC-026,2025-12-05,Emergency,Inpatient,Moderate,1,No,0,No
+PK-VIS-0527,PK-FAC-027,2025-12-05,General Medicine,Inpatient,Mild,10,No,0,No
+PK-VIS-0528,PK-FAC-028,2025-12-05,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0529,PK-FAC-029,2025-12-06,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0530,PK-FAC-030,2025-12-06,Surgery,Inpatient,Moderate,15,No,0,No
+PK-VIS-0531,PK-FAC-031,2025-12-07,Emergency,Inpatient,Critical,3,No,48,No
+PK-VIS-0532,PK-FAC-032,2025-12-07,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0533,PK-FAC-033,2025-12-07,Pediatrics,Emergency,Severe,5,Yes,48,No
+PK-VIS-0534,PK-FAC-034,2025-12-08,Gynecology,Inpatient,Moderate,15,No,0,No
+PK-VIS-0535,PK-FAC-035,2025-12-08,Surgery,Inpatient,Moderate,9,No,48,Yes
+PK-VIS-0536,PK-FAC-036,2025-12-09,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0537,PK-FAC-037,2025-12-09,General Medicine,Inpatient,Moderate,7,No,72,No
+PK-VIS-0538,PK-FAC-038,2025-12-09,Pediatrics,Inpatient,Mild,2,No,0,No
+PK-VIS-0539,PK-FAC-039,2025-12-10,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0540,PK-FAC-040,2025-12-10,Surgery,Emergency,Mild,13,No,0,No
+PK-VIS-0541,PK-FAC-041,2025-12-10,Emergency,Emergency,Mild,8,No,0,No
+PK-VIS-0542,PK-FAC-042,2025-12-11,General Medicine,Inpatient,Moderate,11,No,0,No
+PK-VIS-0543,PK-FAC-043,2025-12-11,Pediatrics,Inpatient,Mild,3,No,0,No
+PK-VIS-0544,PK-FAC-044,2025-12-12,Gynecology,OPD,Critical,0,No,0,No
+PK-VIS-0545,PK-FAC-045,2025-12-12,Surgery,Emergency,Mild,10,No,0,No
+PK-VIS-0546,PK-FAC-046,2025-12-12,Emergency,Emergency,Moderate,1,No,0,No
+PK-VIS-0547,PK-FAC-047,2025-12-13,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0548,PK-FAC-048,2025-12-13,Pediatrics,Emergency,Moderate,9,No,0,No
+PK-VIS-0549,PK-FAC-049,2025-12-14,Gynecology,Inpatient,Moderate,15,No,0,No
+PK-VIS-0550,PK-FAC-050,2025-12-14,Surgery,Emergency,Moderate,6,No,0,No
+PK-VIS-0551,PK-FAC-001,2025-12-14,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0552,PK-FAC-002,2025-12-15,General Medicine,Inpatient,Mild,8,No,10,No
+PK-VIS-0553,PK-FAC-003,2025-12-15,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0554,PK-FAC-004,2025-12-15,Gynecology,Inpatient,Mild,8,No,24,No
+PK-VIS-0555,PK-FAC-005,2025-12-16,Surgery,Inpatient,Severe,6,No,48,No
+PK-VIS-0556,PK-FAC-006,2025-12-16,Emergency,Inpatient,Moderate,3,No,0,No
+PK-VIS-0557,PK-FAC-007,2025-12-17,General Medicine,Inpatient,Moderate,3,No,72,No
+PK-VIS-0558,PK-FAC-008,2025-12-17,Pediatrics,Emergency,Moderate,10,No,0,No
+PK-VIS-0559,PK-FAC-009,2025-12-17,Gynecology,Emergency,Moderate,6,No,0,No
+PK-VIS-0560,PK-FAC-010,2025-12-18,Surgery,Inpatient,Mild,11,No,0,No
+PK-VIS-0561,PK-FAC-011,2025-12-18,Emergency,Inpatient,Critical,11,No,0,Yes
+PK-VIS-0562,PK-FAC-012,2025-12-19,General Medicine,Emergency,Moderate,13,No,0,No
+PK-VIS-0563,PK-FAC-013,2025-12-19,Pediatrics,Emergency,Severe,10,Yes,24,No
+PK-VIS-0564,PK-FAC-014,2025-12-19,Gynecology,Inpatient,Severe,14,No,0,No
+PK-VIS-0565,PK-FAC-015,2025-12-20,Surgery,Emergency,Critical,1,No,0,No
+PK-VIS-0566,PK-FAC-016,2025-12-20,Emergency,Inpatient,Moderate,11,No,0,No
+PK-VIS-0567,PK-FAC-017,2025-12-21,General Medicine,Inpatient,Mild,10,No,0,No
+PK-VIS-0568,PK-FAC-018,2025-12-21,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0569,PK-FAC-019,2025-12-21,Gynecology,Inpatient,Mild,13,No,0,No
+PK-VIS-0570,PK-FAC-020,2025-12-22,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0571,PK-FAC-021,2025-12-22,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0572,PK-FAC-022,2025-12-22,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0573,PK-FAC-023,2025-12-23,Pediatrics,Inpatient,Mild,13,No,0,No
+PK-VIS-0574,PK-FAC-024,2025-12-23,Gynecology,Inpatient,Critical,12,No,72,No
+PK-VIS-0575,PK-FAC-025,2025-12-24,Surgery,Emergency,Moderate,6,No,0,No
+PK-VIS-0576,PK-FAC-026,2025-12-24,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0577,PK-FAC-027,2025-12-24,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0578,PK-FAC-028,2025-12-25,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0579,PK-FAC-029,2025-12-25,Gynecology,Emergency,Moderate,7,No,0,No
+PK-VIS-0580,PK-FAC-030,2025-12-26,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0581,PK-FAC-031,2025-12-26,Emergency,Emergency,Moderate,12,No,0,No
+PK-VIS-0582,PK-FAC-032,2025-12-26,General Medicine,Inpatient,Moderate,14,No,0,No
+PK-VIS-0583,PK-FAC-033,2025-12-27,Pediatrics,Emergency,Moderate,10,No,0,No
+PK-VIS-0584,PK-FAC-034,2025-12-27,Gynecology,Emergency,Moderate,12,No,0,No
+PK-VIS-0585,PK-FAC-035,2025-12-28,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0586,PK-FAC-036,2025-12-28,Emergency,Inpatient,Moderate,1,No,0,No
+PK-VIS-0587,PK-FAC-037,2025-12-28,General Medicine,Emergency,Moderate,6,No,0,No
+PK-VIS-0588,PK-FAC-038,2025-12-29,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0589,PK-FAC-039,2025-12-29,Gynecology,Emergency,Moderate,6,No,0,No
+PK-VIS-0590,PK-FAC-040,2025-12-29,Surgery,Emergency,Moderate,7,No,0,No
+PK-VIS-0591,PK-FAC-041,2025-12-30,Emergency,Inpatient,Severe,9,No,0,Yes
+PK-VIS-0592,PK-FAC-042,2025-12-30,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0593,PK-FAC-043,2025-12-31,Pediatrics,Emergency,Moderate,8,No,0,No
+PK-VIS-0594,PK-FAC-044,2025-12-31,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0595,PK-FAC-045,2025-12-31,Surgery,Emergency,Mild,10,No,0,No
+PK-VIS-0596,PK-FAC-046,2026-01-01,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0597,PK-FAC-047,2026-01-01,General Medicine,Emergency,Critical,15,No,0,No
+PK-VIS-0598,PK-FAC-048,2026-01-02,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0599,PK-FAC-049,2026-01-02,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0600,PK-FAC-050,2026-01-02,Surgery,Inpatient,Moderate,9,No,0,No
+PK-VIS-0601,PK-FAC-001,2026-01-03,Emergency,Emergency,Moderate,15,No,0,No
+PK-VIS-0602,PK-FAC-002,2026-01-03,General Medicine,Inpatient,Moderate,4,No,0,No
+PK-VIS-0603,PK-FAC-003,2026-01-03,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0604,PK-FAC-004,2026-01-04,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0605,PK-FAC-005,2026-01-04,Surgery,Emergency,Moderate,3,No,0,No
+PK-VIS-0606,PK-FAC-006,2026-01-05,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0607,PK-FAC-007,2026-01-05,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0608,PK-FAC-008,2026-01-05,Pediatrics,Inpatient,Severe,15,No,72,No
+PK-VIS-0609,PK-FAC-009,2026-01-06,Gynecology,Inpatient,Mild,11,No,0,No
+PK-VIS-0610,PK-FAC-010,2026-01-06,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0611,PK-FAC-011,2026-01-07,Emergency,Inpatient,Severe,7,No,24,No
+PK-VIS-0612,PK-FAC-012,2026-01-07,General Medicine,Emergency,Moderate,12,No,0,No
+PK-VIS-0613,PK-FAC-013,2026-01-07,Pediatrics,Emergency,Mild,1,No,0,No
+PK-VIS-0614,PK-FAC-014,2026-01-08,Gynecology,Inpatient,Critical,2,No,0,No
+PK-VIS-0615,PK-FAC-015,2026-01-08,Surgery,Inpatient,Mild,8,No,0,No
+PK-VIS-0616,PK-FAC-016,2026-01-09,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0617,PK-FAC-017,2026-01-09,General Medicine,Inpatient,Severe,11,No,0,No
+PK-VIS-0618,PK-FAC-018,2026-01-09,Pediatrics,Inpatient,Mild,6,No,10,No
+PK-VIS-0619,PK-FAC-019,2026-01-10,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0620,PK-FAC-020,2026-01-10,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0621,PK-FAC-021,2026-01-10,Emergency,Inpatient,Moderate,14,No,0,No
+PK-VIS-0622,PK-FAC-022,2026-01-11,General Medicine,Inpatient,Moderate,12,No,0,No
+PK-VIS-0623,PK-FAC-023,2026-01-11,Pediatrics,Inpatient,Mild,8,No,0,Yes
+PK-VIS-0624,PK-FAC-024,2026-01-12,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0625,PK-FAC-025,2026-01-12,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-0626,PK-FAC-026,2026-01-12,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0627,PK-FAC-027,2026-01-13,General Medicine,Emergency,Severe,4,Yes,72,No
+PK-VIS-0628,PK-FAC-028,2026-01-13,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-0629,PK-FAC-029,2026-01-14,Gynecology,Emergency,Severe,9,Yes,10,No
+PK-VIS-0630,PK-FAC-030,2026-01-14,Surgery,Inpatient,Mild,5,No,48,No
+PK-VIS-0631,PK-FAC-031,2026-01-14,Emergency,Inpatient,Moderate,15,No,0,No
+PK-VIS-0632,PK-FAC-032,2026-01-15,General Medicine,Inpatient,Mild,15,No,24,No
+PK-VIS-0633,PK-FAC-033,2026-01-15,Pediatrics,Emergency,Mild,9,No,0,No
+PK-VIS-0634,PK-FAC-034,2026-01-16,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0635,PK-FAC-035,2026-01-16,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0636,PK-FAC-036,2026-01-16,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0637,PK-FAC-037,2026-01-17,General Medicine,Emergency,Severe,10,No,0,No
+PK-VIS-0638,PK-FAC-038,2026-01-17,Pediatrics,Inpatient,Moderate,6,No,10,No
+PK-VIS-0639,PK-FAC-039,2026-01-17,Gynecology,Inpatient,Mild,14,No,0,No
+PK-VIS-0640,PK-FAC-040,2026-01-18,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0641,PK-FAC-041,2026-01-18,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0642,PK-FAC-042,2026-01-19,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0643,PK-FAC-043,2026-01-19,Pediatrics,Inpatient,Moderate,12,No,0,No
+PK-VIS-0644,PK-FAC-044,2026-01-19,Gynecology,Inpatient,Moderate,13,No,0,No
+PK-VIS-0645,PK-FAC-045,2026-01-20,Surgery,Emergency,Moderate,7,No,0,No
+PK-VIS-0646,PK-FAC-046,2026-01-20,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0647,PK-FAC-047,2026-01-21,General Medicine,Inpatient,Severe,8,No,24,No
+PK-VIS-0648,PK-FAC-048,2026-01-21,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0649,PK-FAC-049,2026-01-21,Gynecology,Emergency,Critical,7,No,0,No
+PK-VIS-0650,PK-FAC-050,2026-01-22,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0651,PK-FAC-001,2026-01-22,Emergency,Emergency,Moderate,5,No,0,No
+PK-VIS-0652,PK-FAC-002,2026-01-23,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0653,PK-FAC-003,2026-01-23,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0654,PK-FAC-004,2026-01-23,Gynecology,Emergency,Severe,13,Yes,48,No
+PK-VIS-0655,PK-FAC-005,2026-01-24,Surgery,Inpatient,Severe,7,No,0,No
+PK-VIS-0656,PK-FAC-006,2026-01-24,Emergency,Emergency,Severe,10,Yes,24,No
+PK-VIS-0657,PK-FAC-007,2026-01-24,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0658,PK-FAC-008,2026-01-25,Pediatrics,Inpatient,Moderate,4,No,48,Yes
+PK-VIS-0659,PK-FAC-009,2026-01-25,Gynecology,Inpatient,Mild,11,No,24,Yes
+PK-VIS-0660,PK-FAC-010,2026-01-26,Surgery,Emergency,Moderate,1,No,0,No
+PK-VIS-0661,PK-FAC-011,2026-01-26,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-0662,PK-FAC-012,2026-01-26,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0663,PK-FAC-013,2026-01-27,Pediatrics,Emergency,Mild,7,No,0,No
+PK-VIS-0664,PK-FAC-014,2026-01-27,Gynecology,Inpatient,Moderate,1,No,0,No
+PK-VIS-0665,PK-FAC-015,2026-01-28,Surgery,Inpatient,Moderate,15,No,0,No
+PK-VIS-0666,PK-FAC-016,2026-01-28,Emergency,Emergency,Moderate,14,No,0,No
+PK-VIS-0667,PK-FAC-017,2026-01-28,General Medicine,Emergency,Moderate,6,No,0,No
+PK-VIS-0668,PK-FAC-018,2026-01-29,Pediatrics,Inpatient,Mild,6,No,0,No
+PK-VIS-0669,PK-FAC-019,2026-01-29,Gynecology,Emergency,Mild,4,No,0,No
+PK-VIS-0670,PK-FAC-020,2026-01-29,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-0671,PK-FAC-021,2026-01-30,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0672,PK-FAC-022,2026-01-30,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0673,PK-FAC-023,2026-01-31,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0674,PK-FAC-024,2026-01-31,Gynecology,Inpatient,Moderate,3,No,0,No
+PK-VIS-0675,PK-FAC-025,2026-01-31,Surgery,Inpatient,Mild,5,No,10,No
+PK-VIS-0676,PK-FAC-026,2026-02-01,Emergency,Inpatient,Mild,4,No,0,No
+PK-VIS-0677,PK-FAC-027,2026-02-01,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0678,PK-FAC-028,2026-02-02,Pediatrics,Emergency,Critical,4,Yes,24,No
+PK-VIS-0679,PK-FAC-029,2026-02-02,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0680,PK-FAC-030,2026-02-02,Surgery,Emergency,Moderate,2,No,0,No
+PK-VIS-0681,PK-FAC-031,2026-02-03,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0682,PK-FAC-032,2026-02-03,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-0683,PK-FAC-033,2026-02-04,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0684,PK-FAC-034,2026-02-04,Gynecology,Emergency,Mild,11,No,0,No
+PK-VIS-0685,PK-FAC-035,2026-02-04,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0686,PK-FAC-036,2026-02-05,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0687,PK-FAC-037,2026-02-05,General Medicine,Inpatient,Moderate,6,No,10,No
+PK-VIS-0688,PK-FAC-038,2026-02-05,Pediatrics,Inpatient,Mild,12,No,24,No
+PK-VIS-0689,PK-FAC-039,2026-02-06,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0690,PK-FAC-040,2026-02-06,Surgery,Emergency,Critical,9,No,0,No
+PK-VIS-0691,PK-FAC-041,2026-02-07,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0692,PK-FAC-042,2026-02-07,General Medicine,Emergency,Moderate,14,No,0,No
+PK-VIS-0693,PK-FAC-043,2026-02-07,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0694,PK-FAC-044,2026-02-08,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0695,PK-FAC-045,2026-02-08,Surgery,Inpatient,Moderate,1,No,0,No
+PK-VIS-0696,PK-FAC-046,2026-02-09,Emergency,Emergency,Critical,9,Yes,72,No
+PK-VIS-0697,PK-FAC-047,2026-02-09,General Medicine,Inpatient,Moderate,7,No,0,No
+PK-VIS-0698,PK-FAC-048,2026-02-09,Pediatrics,Inpatient,Severe,7,No,24,No
+PK-VIS-0699,PK-FAC-049,2026-02-10,Gynecology,Inpatient,Moderate,1,No,0,No
+PK-VIS-0700,PK-FAC-050,2026-02-10,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0701,PK-FAC-001,2026-02-11,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0702,PK-FAC-002,2026-02-11,General Medicine,Inpatient,Moderate,7,No,10,No
+PK-VIS-0703,PK-FAC-003,2026-02-11,Pediatrics,Inpatient,Moderate,14,No,0,No
+PK-VIS-0704,PK-FAC-004,2026-02-12,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0705,PK-FAC-005,2026-02-12,Surgery,Inpatient,Mild,3,No,0,No
+PK-VIS-0706,PK-FAC-006,2026-02-12,Emergency,Inpatient,Severe,5,No,72,No
+PK-VIS-0707,PK-FAC-007,2026-02-13,General Medicine,Inpatient,Severe,2,No,10,No
+PK-VIS-0708,PK-FAC-008,2026-02-13,Pediatrics,Inpatient,Mild,15,No,0,Yes
+PK-VIS-0709,PK-FAC-009,2026-02-14,Gynecology,Emergency,Moderate,3,No,0,No
+PK-VIS-0710,PK-FAC-010,2026-02-14,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0711,PK-FAC-011,2026-02-14,Emergency,Inpatient,Critical,2,No,0,No
+PK-VIS-0712,PK-FAC-012,2026-02-15,General Medicine,Inpatient,Mild,14,No,0,No
+PK-VIS-0713,PK-FAC-013,2026-02-15,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0714,PK-FAC-014,2026-02-16,Gynecology,Inpatient,Moderate,10,No,48,No
+PK-VIS-0715,PK-FAC-015,2026-02-16,Surgery,Emergency,Mild,4,No,0,No
+PK-VIS-0716,PK-FAC-016,2026-02-16,Emergency,Inpatient,Mild,3,No,24,Yes
+PK-VIS-0717,PK-FAC-017,2026-02-17,General Medicine,Inpatient,Severe,4,No,0,No
+PK-VIS-0718,PK-FAC-018,2026-02-17,Pediatrics,Inpatient,Mild,15,No,72,No
+PK-VIS-0719,PK-FAC-019,2026-02-18,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0720,PK-FAC-020,2026-02-18,Surgery,Inpatient,Moderate,7,No,0,No
+PK-VIS-0721,PK-FAC-021,2026-02-18,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0722,PK-FAC-022,2026-02-19,General Medicine,Inpatient,Severe,15,No,0,No
+PK-VIS-0723,PK-FAC-023,2026-02-19,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0724,PK-FAC-024,2026-02-19,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0725,PK-FAC-025,2026-02-20,Surgery,Inpatient,Moderate,2,No,10,No
+PK-VIS-0726,PK-FAC-026,2026-02-20,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-0727,PK-FAC-027,2026-02-21,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0728,PK-FAC-028,2026-02-21,Pediatrics,Inpatient,Moderate,1,No,0,No
+PK-VIS-0729,PK-FAC-029,2026-02-21,Gynecology,Inpatient,Severe,15,No,0,No
+PK-VIS-0730,PK-FAC-030,2026-02-22,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0731,PK-FAC-031,2026-02-22,Emergency,Inpatient,Mild,11,No,0,Yes
+PK-VIS-0732,PK-FAC-032,2026-02-23,General Medicine,Inpatient,Mild,10,No,24,No
+PK-VIS-0733,PK-FAC-033,2026-02-23,Pediatrics,Inpatient,Mild,2,No,0,No
+PK-VIS-0734,PK-FAC-034,2026-02-23,Gynecology,Inpatient,Mild,11,No,0,No
+PK-VIS-0735,PK-FAC-035,2026-02-24,Surgery,Inpatient,Severe,3,No,0,No
+PK-VIS-0736,PK-FAC-036,2026-02-24,Emergency,Inpatient,Mild,9,No,0,No
+PK-VIS-0737,PK-FAC-037,2026-02-24,General Medicine,Emergency,Mild,14,No,0,No
+PK-VIS-0738,PK-FAC-038,2026-02-25,Pediatrics,Inpatient,Moderate,9,No,0,No
+PK-VIS-0739,PK-FAC-039,2026-02-25,Gynecology,Inpatient,Critical,6,No,0,No
+PK-VIS-0740,PK-FAC-040,2026-02-26,Surgery,Inpatient,Mild,6,No,0,Yes
+PK-VIS-0741,PK-FAC-041,2026-02-26,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0742,PK-FAC-042,2026-02-26,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0743,PK-FAC-043,2026-02-27,Pediatrics,Inpatient,Moderate,12,No,0,No
+PK-VIS-0744,PK-FAC-044,2026-02-27,Gynecology,Emergency,Moderate,10,No,0,No
+PK-VIS-0745,PK-FAC-045,2026-02-28,Surgery,Emergency,Moderate,1,No,0,No
+PK-VIS-0746,PK-FAC-046,2026-02-28,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0747,PK-FAC-047,2026-02-28,General Medicine,Inpatient,Moderate,5,No,0,No
+PK-VIS-0748,PK-FAC-048,2026-03-01,Pediatrics,Emergency,Moderate,9,No,0,No
+PK-VIS-0749,PK-FAC-049,2026-03-01,Gynecology,Inpatient,Severe,9,No,0,No
+PK-VIS-0750,PK-FAC-050,2026-03-02,Surgery,Inpatient,Critical,7,No,0,No
+PK-VIS-0751,PK-FAC-001,2026-03-02,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0752,PK-FAC-002,2026-03-02,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0753,PK-FAC-003,2026-03-03,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0754,PK-FAC-004,2026-03-03,Gynecology,Emergency,Mild,2,No,0,No
+PK-VIS-0755,PK-FAC-005,2026-03-03,Surgery,Inpatient,Mild,4,No,0,No
+PK-VIS-0756,PK-FAC-006,2026-03-04,Emergency,Inpatient,Moderate,13,No,0,No
+PK-VIS-0757,PK-FAC-007,2026-03-04,General Medicine,Emergency,Mild,8,No,0,No
+PK-VIS-0758,PK-FAC-008,2026-03-05,Pediatrics,Inpatient,Mild,12,No,0,No
+PK-VIS-0759,PK-FAC-009,2026-03-05,Gynecology,Emergency,Mild,3,No,0,No
+PK-VIS-0760,PK-FAC-010,2026-03-05,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0761,PK-FAC-011,2026-03-06,Emergency,Inpatient,Mild,14,No,0,No
+PK-VIS-0762,PK-FAC-012,2026-03-06,General Medicine,Inpatient,Moderate,15,No,0,No
+PK-VIS-0763,PK-FAC-013,2026-03-07,Pediatrics,Inpatient,Severe,1,No,0,No
+PK-VIS-0764,PK-FAC-014,2026-03-07,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0765,PK-FAC-015,2026-03-07,Surgery,Inpatient,Moderate,10,No,0,No
+PK-VIS-0766,PK-FAC-016,2026-03-08,Emergency,Inpatient,Moderate,13,No,0,No
+PK-VIS-0767,PK-FAC-017,2026-03-08,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0768,PK-FAC-018,2026-03-09,Pediatrics,Inpatient,Mild,5,No,0,No
+PK-VIS-0769,PK-FAC-019,2026-03-09,Gynecology,Inpatient,Severe,4,No,0,No
+PK-VIS-0770,PK-FAC-020,2026-03-09,Surgery,Emergency,Severe,11,No,0,No
+PK-VIS-0771,PK-FAC-021,2026-03-10,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0772,PK-FAC-022,2026-03-10,General Medicine,Emergency,Moderate,14,No,0,No
+PK-VIS-0773,PK-FAC-023,2026-03-10,Pediatrics,Inpatient,Mild,7,No,0,No
+PK-VIS-0774,PK-FAC-024,2026-03-11,Gynecology,Inpatient,Mild,5,No,0,Yes
+PK-VIS-0775,PK-FAC-025,2026-03-11,Surgery,Emergency,Mild,9,No,0,No
+PK-VIS-0776,PK-FAC-026,2026-03-12,Emergency,Emergency,Mild,10,No,0,No
+PK-VIS-0777,PK-FAC-027,2026-03-12,General Medicine,Emergency,Mild,8,No,0,No
+PK-VIS-0778,PK-FAC-028,2026-03-12,Pediatrics,Inpatient,Mild,14,No,24,Yes
+PK-VIS-0779,PK-FAC-029,2026-03-13,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0780,PK-FAC-030,2026-03-13,Surgery,Inpatient,Moderate,1,No,72,No
+PK-VIS-0781,PK-FAC-031,2026-03-14,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0782,PK-FAC-032,2026-03-14,General Medicine,Inpatient,Mild,6,No,24,No
+PK-VIS-0783,PK-FAC-033,2026-03-14,Pediatrics,Inpatient,Moderate,6,No,0,No
+PK-VIS-0784,PK-FAC-034,2026-03-15,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0785,PK-FAC-035,2026-03-15,Surgery,Inpatient,Moderate,8,No,10,Yes
+PK-VIS-0786,PK-FAC-036,2026-03-15,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0787,PK-FAC-037,2026-03-16,General Medicine,Emergency,Mild,5,No,0,No
+PK-VIS-0788,PK-FAC-038,2026-03-16,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0789,PK-FAC-039,2026-03-17,Gynecology,Emergency,Mild,4,No,0,No
+PK-VIS-0790,PK-FAC-040,2026-03-17,Surgery,Inpatient,Moderate,2,No,24,No
+PK-VIS-0791,PK-FAC-041,2026-03-17,Emergency,Emergency,Moderate,9,No,0,No
+PK-VIS-0792,PK-FAC-042,2026-03-18,General Medicine,Inpatient,Moderate,14,No,0,No
+PK-VIS-0793,PK-FAC-043,2026-03-18,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0794,PK-FAC-044,2026-03-19,Gynecology,Inpatient,Mild,5,No,24,No
+PK-VIS-0795,PK-FAC-045,2026-03-19,Surgery,Emergency,Critical,9,No,0,No
+PK-VIS-0796,PK-FAC-046,2026-03-19,Emergency,Inpatient,Severe,6,No,0,Yes
+PK-VIS-0797,PK-FAC-047,2026-03-20,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0798,PK-FAC-048,2026-03-20,Pediatrics,Emergency,Mild,11,No,0,No
+PK-VIS-0799,PK-FAC-049,2026-03-21,Gynecology,Emergency,Mild,7,No,0,No
+PK-VIS-0800,PK-FAC-050,2026-03-21,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0801,PK-FAC-001,2026-03-21,Emergency,Inpatient,Mild,1,No,0,Yes
+PK-VIS-0802,PK-FAC-002,2026-03-22,General Medicine,Emergency,Mild,11,No,0,No
+PK-VIS-0803,PK-FAC-003,2026-03-22,Pediatrics,Emergency,Moderate,4,No,0,No
+PK-VIS-0804,PK-FAC-004,2026-03-22,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0805,PK-FAC-005,2026-03-23,Surgery,Inpatient,Mild,2,No,0,No
+PK-VIS-0806,PK-FAC-006,2026-03-23,Emergency,Emergency,Moderate,9,No,0,No
+PK-VIS-0807,PK-FAC-007,2026-03-24,General Medicine,Inpatient,Mild,2,No,0,No
+PK-VIS-0808,PK-FAC-008,2026-03-24,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0809,PK-FAC-009,2026-03-24,Gynecology,Inpatient,Severe,2,No,0,Yes
+PK-VIS-0810,PK-FAC-010,2026-03-25,Surgery,Inpatient,Mild,7,No,0,No
+PK-VIS-0811,PK-FAC-011,2026-03-25,Emergency,Emergency,Critical,14,Yes,72,No
+PK-VIS-0812,PK-FAC-012,2026-03-26,General Medicine,Inpatient,Severe,14,No,0,No
+PK-VIS-0813,PK-FAC-013,2026-03-26,Pediatrics,Emergency,Mild,15,No,0,No
+PK-VIS-0814,PK-FAC-014,2026-03-26,Gynecology,Inpatient,Mild,11,No,0,Yes
+PK-VIS-0815,PK-FAC-015,2026-03-27,Surgery,Inpatient,Mild,3,No,0,No
+PK-VIS-0816,PK-FAC-016,2026-03-27,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0817,PK-FAC-017,2026-03-28,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0818,PK-FAC-018,2026-03-28,Pediatrics,Inpatient,Mild,13,No,48,No
+PK-VIS-0819,PK-FAC-019,2026-03-28,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0820,PK-FAC-020,2026-03-29,Surgery,Inpatient,Mild,7,No,0,No
+PK-VIS-0821,PK-FAC-021,2026-03-29,Emergency,Inpatient,Moderate,6,No,24,No
+PK-VIS-0822,PK-FAC-022,2026-03-29,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0823,PK-FAC-023,2026-03-30,Pediatrics,Inpatient,Moderate,14,No,24,No
+PK-VIS-0824,PK-FAC-024,2026-03-30,Gynecology,Inpatient,Critical,5,No,0,No
+PK-VIS-0825,PK-FAC-025,2026-03-31,Surgery,Inpatient,Mild,9,No,10,No
+PK-VIS-0826,PK-FAC-026,2026-03-31,Emergency,Emergency,Moderate,13,No,0,No
+PK-VIS-0827,PK-FAC-027,2026-03-31,General Medicine,Inpatient,Mild,12,No,0,No
+PK-VIS-0828,PK-FAC-028,2026-04-01,Pediatrics,Inpatient,Moderate,2,No,10,No
+PK-VIS-0829,PK-FAC-029,2026-04-01,Gynecology,Inpatient,Moderate,7,No,0,No
+PK-VIS-0830,PK-FAC-030,2026-04-02,Surgery,Inpatient,Moderate,14,No,10,No
+PK-VIS-0831,PK-FAC-031,2026-04-02,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0832,PK-FAC-032,2026-04-02,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0833,PK-FAC-033,2026-04-03,Pediatrics,Inpatient,Mild,12,No,48,No
+PK-VIS-0834,PK-FAC-034,2026-04-03,Gynecology,Emergency,Severe,8,No,0,No
+PK-VIS-0835,PK-FAC-035,2026-04-04,Surgery,Inpatient,Mild,8,No,0,No
+PK-VIS-0836,PK-FAC-036,2026-04-04,Emergency,Inpatient,Mild,12,No,0,No
+PK-VIS-0837,PK-FAC-037,2026-04-04,General Medicine,Emergency,Moderate,11,No,0,No
+PK-VIS-0838,PK-FAC-038,2026-04-05,Pediatrics,Inpatient,Moderate,15,No,48,No
+PK-VIS-0839,PK-FAC-039,2026-04-05,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0840,PK-FAC-040,2026-04-05,Surgery,Inpatient,Moderate,14,No,0,No
+PK-VIS-0841,PK-FAC-041,2026-04-06,Emergency,Inpatient,Moderate,1,No,0,No
+PK-VIS-0842,PK-FAC-042,2026-04-06,General Medicine,Inpatient,Mild,10,No,10,No
+PK-VIS-0843,PK-FAC-043,2026-04-07,Pediatrics,Inpatient,Mild,4,No,48,No
+PK-VIS-0844,PK-FAC-044,2026-04-07,Gynecology,Inpatient,Moderate,6,No,48,No
+PK-VIS-0845,PK-FAC-045,2026-04-07,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0846,PK-FAC-046,2026-04-08,Emergency,Inpatient,Moderate,12,No,10,No
+PK-VIS-0847,PK-FAC-047,2026-04-08,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0848,PK-FAC-048,2026-04-09,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0849,PK-FAC-049,2026-04-09,Gynecology,Inpatient,Mild,1,No,72,No
+PK-VIS-0850,PK-FAC-050,2026-04-09,Surgery,Emergency,Moderate,9,No,0,No
+PK-VIS-0851,PK-FAC-001,2026-04-10,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0852,PK-FAC-002,2026-04-10,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-0853,PK-FAC-003,2026-04-10,Pediatrics,Emergency,Severe,1,Yes,72,No
+PK-VIS-0854,PK-FAC-004,2026-04-11,Gynecology,Inpatient,Moderate,11,No,0,No
+PK-VIS-0855,PK-FAC-005,2026-04-11,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0856,PK-FAC-006,2026-04-12,Emergency,Emergency,Moderate,3,No,0,No
+PK-VIS-0857,PK-FAC-007,2026-04-12,General Medicine,Inpatient,Moderate,7,No,0,No
+PK-VIS-0858,PK-FAC-008,2026-04-12,Pediatrics,Emergency,Severe,2,Yes,0,No
+PK-VIS-0859,PK-FAC-009,2026-04-13,Gynecology,Emergency,Moderate,7,No,0,No
+PK-VIS-0860,PK-FAC-010,2026-04-13,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0861,PK-FAC-011,2026-04-14,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0862,PK-FAC-012,2026-04-14,General Medicine,Emergency,Mild,7,No,0,No
+PK-VIS-0863,PK-FAC-013,2026-04-14,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0864,PK-FAC-014,2026-04-15,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0865,PK-FAC-015,2026-04-15,Surgery,Inpatient,Moderate,13,No,0,No
+PK-VIS-0866,PK-FAC-016,2026-04-16,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0867,PK-FAC-017,2026-04-16,General Medicine,Emergency,Severe,7,No,0,No
+PK-VIS-0868,PK-FAC-018,2026-04-16,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-0869,PK-FAC-019,2026-04-17,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0870,PK-FAC-020,2026-04-17,Surgery,Emergency,Moderate,14,No,0,No
+PK-VIS-0871,PK-FAC-021,2026-04-17,Emergency,Emergency,Severe,5,No,0,No
+PK-VIS-0872,PK-FAC-022,2026-04-18,General Medicine,Inpatient,Moderate,8,No,0,Yes
+PK-VIS-0873,PK-FAC-023,2026-04-18,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0874,PK-FAC-024,2026-04-19,Gynecology,Inpatient,Critical,15,No,0,No
+PK-VIS-0875,PK-FAC-025,2026-04-19,Surgery,Emergency,Mild,10,No,0,No
+PK-VIS-0876,PK-FAC-026,2026-04-19,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0877,PK-FAC-027,2026-04-20,General Medicine,Emergency,Mild,14,No,0,No
+PK-VIS-0878,PK-FAC-028,2026-04-20,Pediatrics,Inpatient,Moderate,5,No,0,No
+PK-VIS-0879,PK-FAC-029,2026-04-21,Gynecology,Inpatient,Critical,2,No,0,No
+PK-VIS-0880,PK-FAC-030,2026-04-21,Surgery,Emergency,Moderate,10,No,0,No
+PK-VIS-0881,PK-FAC-031,2026-04-21,Emergency,Emergency,Mild,2,No,0,No
+PK-VIS-0882,PK-FAC-032,2026-04-22,General Medicine,Emergency,Moderate,5,No,0,No
+PK-VIS-0883,PK-FAC-033,2026-04-22,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0884,PK-FAC-034,2026-04-23,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0885,PK-FAC-035,2026-04-23,Surgery,Emergency,Mild,6,No,0,No
+PK-VIS-0886,PK-FAC-036,2026-04-23,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0887,PK-FAC-037,2026-04-24,General Medicine,Emergency,Mild,15,No,0,No
+PK-VIS-0888,PK-FAC-038,2026-04-24,Pediatrics,Inpatient,Mild,4,No,0,Yes
+PK-VIS-0889,PK-FAC-039,2026-04-24,Gynecology,Emergency,Mild,14,No,0,No
+PK-VIS-0890,PK-FAC-040,2026-04-25,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-0891,PK-FAC-041,2026-04-25,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0892,PK-FAC-042,2026-04-26,General Medicine,Inpatient,Moderate,15,No,0,No
+PK-VIS-0893,PK-FAC-043,2026-04-26,Pediatrics,Emergency,Mild,4,No,0,No
+PK-VIS-0894,PK-FAC-044,2026-04-26,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0895,PK-FAC-045,2026-04-27,Surgery,Emergency,Mild,8,No,0,No
+PK-VIS-0896,PK-FAC-046,2026-04-27,Emergency,Emergency,Severe,8,Yes,10,No
+PK-VIS-0897,PK-FAC-047,2026-04-28,General Medicine,Inpatient,Mild,15,No,48,No
+PK-VIS-0898,PK-FAC-048,2026-04-28,Pediatrics,Emergency,Severe,5,No,0,No
+PK-VIS-0899,PK-FAC-049,2026-04-28,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0900,PK-FAC-050,2026-04-29,Surgery,Inpatient,Mild,10,No,10,No
+PK-VIS-0901,PK-FAC-001,2026-04-29,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-0902,PK-FAC-002,2026-04-29,General Medicine,Inpatient,Mild,8,No,0,No
+PK-VIS-0903,PK-FAC-003,2026-04-30,Pediatrics,Inpatient,Mild,4,No,0,No
+PK-VIS-0904,PK-FAC-004,2026-04-30,Gynecology,Emergency,Mild,3,No,0,No
+PK-VIS-0905,PK-FAC-005,2026-05-01,Surgery,Inpatient,Moderate,13,No,0,No
+PK-VIS-0906,PK-FAC-006,2026-05-01,Emergency,Emergency,Mild,1,No,0,No
+PK-VIS-0907,PK-FAC-007,2026-05-01,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0908,PK-FAC-008,2026-05-02,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0909,PK-FAC-009,2026-05-02,Gynecology,Inpatient,Moderate,5,No,0,No
+PK-VIS-0910,PK-FAC-010,2026-05-03,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0911,PK-FAC-011,2026-05-03,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0912,PK-FAC-012,2026-05-03,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-0913,PK-FAC-013,2026-05-04,Pediatrics,Inpatient,Mild,6,No,0,No
+PK-VIS-0914,PK-FAC-014,2026-05-04,Gynecology,Emergency,Moderate,10,No,0,No
+PK-VIS-0915,PK-FAC-015,2026-05-05,Surgery,Emergency,Mild,10,No,0,No
+PK-VIS-0916,PK-FAC-016,2026-05-05,Emergency,Inpatient,Moderate,1,No,0,No
+PK-VIS-0917,PK-FAC-017,2026-05-05,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0918,PK-FAC-018,2026-05-06,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0919,PK-FAC-019,2026-05-06,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-0920,PK-FAC-020,2026-05-06,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-0921,PK-FAC-021,2026-05-07,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0922,PK-FAC-022,2026-05-07,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-0923,PK-FAC-023,2026-05-08,Pediatrics,Emergency,Mild,7,No,0,No
+PK-VIS-0924,PK-FAC-024,2026-05-08,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0925,PK-FAC-025,2026-05-08,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-0926,PK-FAC-026,2026-05-09,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0927,PK-FAC-027,2026-05-09,General Medicine,Inpatient,Severe,2,No,0,No
+PK-VIS-0928,PK-FAC-028,2026-05-10,Pediatrics,Emergency,Moderate,3,No,0,No
+PK-VIS-0929,PK-FAC-029,2026-05-10,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-0930,PK-FAC-030,2026-05-10,Surgery,Emergency,Mild,9,No,0,No
+PK-VIS-0931,PK-FAC-031,2026-05-11,Emergency,Inpatient,Moderate,12,No,0,No
+PK-VIS-0932,PK-FAC-032,2026-05-11,General Medicine,Inpatient,Critical,2,No,72,No
+PK-VIS-0933,PK-FAC-033,2026-05-12,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0934,PK-FAC-034,2026-05-12,Gynecology,Emergency,Severe,5,No,0,No
+PK-VIS-0935,PK-FAC-035,2026-05-12,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-0936,PK-FAC-036,2026-05-13,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-0937,PK-FAC-037,2026-05-13,General Medicine,Emergency,Mild,2,No,0,No
+PK-VIS-0938,PK-FAC-038,2026-05-13,Pediatrics,Emergency,Moderate,8,No,0,No
+PK-VIS-0939,PK-FAC-039,2026-05-14,Gynecology,Emergency,Severe,3,Yes,10,No
+PK-VIS-0940,PK-FAC-040,2026-05-14,Surgery,Emergency,Moderate,8,No,0,No
+PK-VIS-0941,PK-FAC-041,2026-05-15,Emergency,Emergency,Mild,11,No,0,No
+PK-VIS-0942,PK-FAC-042,2026-05-15,General Medicine,Emergency,Severe,4,No,0,No
+PK-VIS-0943,PK-FAC-043,2026-05-15,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0944,PK-FAC-044,2026-05-16,Gynecology,Inpatient,Mild,11,No,0,Yes
+PK-VIS-0945,PK-FAC-045,2026-05-16,Surgery,Inpatient,Moderate,9,No,0,No
+PK-VIS-0946,PK-FAC-046,2026-05-17,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0947,PK-FAC-047,2026-05-17,General Medicine,Emergency,Moderate,5,No,0,No
+PK-VIS-0948,PK-FAC-048,2026-05-17,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0949,PK-FAC-049,2026-05-18,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0950,PK-FAC-050,2026-05-18,Surgery,Inpatient,Severe,2,No,72,Yes
+PK-VIS-0951,PK-FAC-001,2026-05-19,Emergency,Emergency,Moderate,9,No,0,No
+PK-VIS-0952,PK-FAC-002,2026-05-19,General Medicine,Inpatient,Moderate,9,No,0,Yes
+PK-VIS-0953,PK-FAC-003,2026-05-19,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0954,PK-FAC-004,2026-05-20,Gynecology,OPD,Critical,0,No,0,No
+PK-VIS-0955,PK-FAC-005,2026-05-20,Surgery,Inpatient,Moderate,11,No,0,No
+PK-VIS-0956,PK-FAC-006,2026-05-20,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0957,PK-FAC-007,2026-05-21,General Medicine,Inpatient,Mild,11,No,0,No
+PK-VIS-0958,PK-FAC-008,2026-05-21,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-0959,PK-FAC-009,2026-05-22,Gynecology,Inpatient,Mild,14,No,0,No
+PK-VIS-0960,PK-FAC-010,2026-05-22,Surgery,Emergency,Severe,3,Yes,24,No
+PK-VIS-0961,PK-FAC-011,2026-05-22,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-0962,PK-FAC-012,2026-05-23,General Medicine,Emergency,Severe,13,Yes,10,No
+PK-VIS-0963,PK-FAC-013,2026-05-23,Pediatrics,Inpatient,Moderate,2,No,10,No
+PK-VIS-0964,PK-FAC-014,2026-05-24,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0965,PK-FAC-015,2026-05-24,Surgery,Inpatient,Moderate,4,No,0,No
+PK-VIS-0966,PK-FAC-016,2026-05-24,Emergency,Emergency,Mild,13,No,0,No
+PK-VIS-0967,PK-FAC-017,2026-05-25,General Medicine,Inpatient,Mild,10,No,10,No
+PK-VIS-0968,PK-FAC-018,2026-05-25,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-0969,PK-FAC-019,2026-05-25,Gynecology,Emergency,Severe,3,No,0,No
+PK-VIS-0970,PK-FAC-020,2026-05-26,Surgery,Inpatient,Mild,10,No,0,No
+PK-VIS-0971,PK-FAC-021,2026-05-26,Emergency,Emergency,Critical,4,No,0,No
+PK-VIS-0972,PK-FAC-022,2026-05-27,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0973,PK-FAC-023,2026-05-27,Pediatrics,Emergency,Mild,12,No,0,No
+PK-VIS-0974,PK-FAC-024,2026-05-27,Gynecology,Inpatient,Moderate,13,No,0,No
+PK-VIS-0975,PK-FAC-025,2026-05-28,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-0976,PK-FAC-026,2026-05-28,Emergency,Emergency,Mild,1,No,0,No
+PK-VIS-0977,PK-FAC-027,2026-05-29,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0978,PK-FAC-028,2026-05-29,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-0979,PK-FAC-029,2026-05-29,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0980,PK-FAC-030,2026-05-30,Surgery,Emergency,Mild,5,No,0,No
+PK-VIS-0981,PK-FAC-031,2026-05-30,Emergency,Inpatient,Mild,11,No,0,No
+PK-VIS-0982,PK-FAC-032,2026-05-31,General Medicine,Inpatient,Severe,2,No,0,No
+PK-VIS-0983,PK-FAC-033,2026-05-31,Pediatrics,Emergency,Moderate,12,No,0,No
+PK-VIS-0984,PK-FAC-034,2026-05-31,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0985,PK-FAC-035,2026-06-01,Surgery,Inpatient,Moderate,11,No,0,No
+PK-VIS-0986,PK-FAC-036,2026-06-01,Emergency,Emergency,Moderate,12,No,0,No
+PK-VIS-0987,PK-FAC-037,2026-06-01,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-0988,PK-FAC-038,2026-06-02,Pediatrics,Inpatient,Moderate,6,No,0,Yes
+PK-VIS-0989,PK-FAC-039,2026-06-02,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-0990,PK-FAC-040,2026-06-03,Surgery,Inpatient,Moderate,1,No,0,No
+PK-VIS-0991,PK-FAC-041,2026-06-03,Emergency,Inpatient,Mild,12,No,0,Yes
+PK-VIS-0992,PK-FAC-042,2026-06-03,General Medicine,Inpatient,Severe,14,No,0,No
+PK-VIS-0993,PK-FAC-043,2026-06-04,Pediatrics,Inpatient,Severe,8,No,24,Yes
+PK-VIS-0994,PK-FAC-044,2026-06-04,Gynecology,Emergency,Critical,3,No,0,No
+PK-VIS-0995,PK-FAC-045,2026-06-05,Surgery,Emergency,Mild,8,No,0,No
+PK-VIS-0996,PK-FAC-046,2026-06-05,Emergency,Inpatient,Moderate,13,No,0,No
+PK-VIS-0997,PK-FAC-047,2026-06-05,General Medicine,Emergency,Severe,10,No,0,No
+PK-VIS-0998,PK-FAC-048,2026-06-06,Pediatrics,Emergency,Severe,2,Yes,24,No
+PK-VIS-0999,PK-FAC-049,2026-06-06,Gynecology,Inpatient,Mild,11,No,0,No
+PK-VIS-1000,PK-FAC-050,2026-06-07,Surgery,Inpatient,Severe,3,No,0,Yes
+PK-VIS-1001,PK-FAC-001,2026-06-07,Emergency,Inpatient,Moderate,5,No,48,No
+PK-VIS-1002,PK-FAC-002,2026-06-07,General Medicine,Emergency,Mild,12,No,0,No
+PK-VIS-1003,PK-FAC-003,2026-06-08,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-1004,PK-FAC-004,2026-06-08,Gynecology,Inpatient,Mild,7,No,72,Yes
+PK-VIS-1005,PK-FAC-005,2026-06-08,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1006,PK-FAC-006,2026-06-09,Emergency,Inpatient,Moderate,4,No,10,No
+PK-VIS-1007,PK-FAC-007,2026-06-09,General Medicine,Inpatient,Mild,14,No,0,No
+PK-VIS-1008,PK-FAC-008,2026-06-10,Pediatrics,Inpatient,Severe,6,No,24,No
+PK-VIS-1009,PK-FAC-009,2026-06-10,Gynecology,Inpatient,Mild,4,No,0,No
+PK-VIS-1010,PK-FAC-010,2026-06-10,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-1011,PK-FAC-011,2026-06-11,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1012,PK-FAC-012,2026-06-11,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1013,PK-FAC-013,2026-06-12,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1014,PK-FAC-014,2026-06-12,Gynecology,Inpatient,Severe,5,No,0,No
+PK-VIS-1015,PK-FAC-015,2026-06-12,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1016,PK-FAC-016,2026-06-13,Emergency,Inpatient,Mild,10,No,0,No
+PK-VIS-1017,PK-FAC-017,2026-06-13,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1018,PK-FAC-018,2026-06-14,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1019,PK-FAC-019,2026-06-14,Gynecology,Inpatient,Moderate,2,No,0,No
+PK-VIS-1020,PK-FAC-020,2026-06-14,Surgery,Emergency,Moderate,10,No,0,No
+PK-VIS-1021,PK-FAC-021,2026-06-15,Emergency,Emergency,Severe,12,Yes,10,No
+PK-VIS-1022,PK-FAC-022,2026-06-15,General Medicine,Inpatient,Moderate,4,No,48,No
+PK-VIS-1023,PK-FAC-023,2026-06-15,Pediatrics,Inpatient,Moderate,11,No,10,No
+PK-VIS-1024,PK-FAC-024,2026-06-16,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-1025,PK-FAC-025,2026-06-16,Surgery,Inpatient,Moderate,11,No,0,Yes
+PK-VIS-1026,PK-FAC-026,2026-06-17,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1027,PK-FAC-027,2026-06-17,General Medicine,Emergency,Severe,3,No,0,No
+PK-VIS-1028,PK-FAC-028,2026-06-17,Pediatrics,Inpatient,Moderate,15,No,24,No
+PK-VIS-1029,PK-FAC-029,2026-06-18,Gynecology,Emergency,Mild,10,No,0,No
+PK-VIS-1030,PK-FAC-030,2026-06-18,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1031,PK-FAC-031,2026-06-19,Emergency,Emergency,Critical,6,Yes,24,No
+PK-VIS-1032,PK-FAC-032,2026-06-19,General Medicine,Emergency,Mild,13,No,0,No
+PK-VIS-1033,PK-FAC-033,2026-06-19,Pediatrics,Inpatient,Severe,2,No,48,No
+PK-VIS-1034,PK-FAC-034,2026-06-20,Gynecology,Emergency,Mild,14,No,0,No
+PK-VIS-1035,PK-FAC-035,2026-06-20,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1036,PK-FAC-036,2026-06-20,Emergency,Emergency,Mild,4,No,0,No
+PK-VIS-1037,PK-FAC-037,2026-06-21,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1038,PK-FAC-038,2026-06-21,Pediatrics,Emergency,Moderate,3,No,0,No
+PK-VIS-1039,PK-FAC-039,2026-06-22,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-1040,PK-FAC-040,2026-06-22,Surgery,Emergency,Mild,15,No,0,No
+PK-VIS-1041,PK-FAC-041,2026-06-22,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1042,PK-FAC-042,2026-06-23,General Medicine,Emergency,Severe,3,No,0,No
+PK-VIS-1043,PK-FAC-043,2026-06-23,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-1044,PK-FAC-044,2026-06-24,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1045,PK-FAC-045,2026-06-24,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1046,PK-FAC-046,2026-06-24,Emergency,Emergency,Mild,15,No,0,No
+PK-VIS-1047,PK-FAC-047,2026-06-25,General Medicine,Emergency,Critical,4,No,0,No
+PK-VIS-1048,PK-FAC-048,2026-06-25,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1049,PK-FAC-049,2026-06-26,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1050,PK-FAC-050,2026-06-26,Surgery,Inpatient,Mild,14,No,0,No
+PK-VIS-1051,PK-FAC-001,2026-06-26,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1052,PK-FAC-002,2026-06-27,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1053,PK-FAC-003,2026-06-27,Pediatrics,Inpatient,Mild,4,No,10,No
+PK-VIS-1054,PK-FAC-004,2026-06-27,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-1055,PK-FAC-005,2026-06-28,Surgery,Emergency,Mild,12,No,0,No
+PK-VIS-1056,PK-FAC-006,2026-06-28,Emergency,Emergency,Mild,8,No,0,No
+PK-VIS-1057,PK-FAC-007,2026-06-29,General Medicine,Emergency,Severe,6,Yes,72,No
+PK-VIS-1058,PK-FAC-008,2026-06-29,Pediatrics,Emergency,Moderate,5,No,0,No
+PK-VIS-1059,PK-FAC-009,2026-06-29,Gynecology,Inpatient,Mild,13,No,24,No
+PK-VIS-1060,PK-FAC-010,2026-06-30,Surgery,Inpatient,Severe,10,No,24,No
+PK-VIS-1061,PK-FAC-011,2026-06-30,Emergency,Emergency,Mild,13,No,0,No
+PK-VIS-1062,PK-FAC-012,2026-07-01,General Medicine,Inpatient,Moderate,6,No,0,No
+PK-VIS-1063,PK-FAC-013,2026-07-01,Pediatrics,Inpatient,Severe,6,No,0,No
+PK-VIS-1064,PK-FAC-014,2026-07-01,Gynecology,Inpatient,Mild,10,No,10,No
+PK-VIS-1065,PK-FAC-015,2026-07-02,Surgery,Inpatient,Severe,4,No,0,No
+PK-VIS-1066,PK-FAC-016,2026-07-02,Emergency,Inpatient,Critical,7,No,24,No
+PK-VIS-1067,PK-FAC-017,2026-07-03,General Medicine,Inpatient,Severe,1,No,0,Yes
+PK-VIS-1068,PK-FAC-018,2026-07-03,Pediatrics,Emergency,Mild,3,No,0,No
+PK-VIS-1069,PK-FAC-019,2026-07-03,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1070,PK-FAC-020,2026-07-04,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1071,PK-FAC-021,2026-07-04,Emergency,Inpatient,Severe,11,No,72,Yes
+PK-VIS-1072,PK-FAC-022,2026-07-04,General Medicine,Inpatient,Moderate,13,No,0,No
+PK-VIS-1073,PK-FAC-023,2026-07-05,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1074,PK-FAC-024,2026-07-05,Gynecology,Inpatient,Severe,9,No,72,No
+PK-VIS-1075,PK-FAC-025,2026-07-06,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-1076,PK-FAC-026,2026-07-06,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-1077,PK-FAC-027,2026-07-06,General Medicine,Inpatient,Severe,8,No,0,No
+PK-VIS-1078,PK-FAC-028,2026-07-07,Pediatrics,Inpatient,Moderate,13,No,0,No
+PK-VIS-1079,PK-FAC-029,2026-07-07,Gynecology,OPD,Critical,0,No,0,No
+PK-VIS-1080,PK-FAC-030,2026-07-08,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1081,PK-FAC-031,2026-07-08,Emergency,Inpatient,Critical,14,No,10,No
+PK-VIS-1082,PK-FAC-032,2026-07-08,General Medicine,Emergency,Severe,7,Yes,72,No
+PK-VIS-1083,PK-FAC-033,2026-07-09,Pediatrics,Inpatient,Severe,13,No,0,No
+PK-VIS-1084,PK-FAC-034,2026-07-09,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1085,PK-FAC-035,2026-07-09,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1086,PK-FAC-036,2026-07-10,Emergency,Inpatient,Mild,11,No,0,No
+PK-VIS-1087,PK-FAC-037,2026-07-10,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1088,PK-FAC-038,2026-07-11,Pediatrics,Inpatient,Severe,13,No,0,No
+PK-VIS-1089,PK-FAC-039,2026-07-11,Gynecology,Emergency,Severe,13,No,0,No
+PK-VIS-1090,PK-FAC-040,2026-07-11,Surgery,Emergency,Moderate,5,No,0,No
+PK-VIS-1091,PK-FAC-041,2026-07-12,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1092,PK-FAC-042,2026-07-12,General Medicine,Inpatient,Moderate,6,No,72,No
+PK-VIS-1093,PK-FAC-043,2026-07-13,Pediatrics,Emergency,Mild,2,No,0,No
+PK-VIS-1094,PK-FAC-044,2026-07-13,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1095,PK-FAC-045,2026-07-13,Surgery,Inpatient,Moderate,10,No,0,Yes
+PK-VIS-1096,PK-FAC-046,2026-07-14,Emergency,Inpatient,Moderate,1,No,10,Yes
+PK-VIS-1097,PK-FAC-047,2026-07-14,General Medicine,Emergency,Moderate,5,No,0,No
+PK-VIS-1098,PK-FAC-048,2026-07-15,Pediatrics,Inpatient,Mild,4,No,0,No
+PK-VIS-1099,PK-FAC-049,2026-07-15,Gynecology,Inpatient,Critical,13,No,0,No
+PK-VIS-1100,PK-FAC-050,2026-07-15,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1101,PK-FAC-001,2026-07-16,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1102,PK-FAC-002,2026-07-16,General Medicine,Inpatient,Moderate,3,No,24,No
+PK-VIS-1103,PK-FAC-003,2026-07-16,Pediatrics,Inpatient,Mild,11,No,0,No
+PK-VIS-1104,PK-FAC-004,2026-07-17,Gynecology,Emergency,Critical,11,No,0,No
+PK-VIS-1105,PK-FAC-005,2026-07-17,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1106,PK-FAC-006,2026-07-18,Emergency,Emergency,Mild,11,No,0,No
+PK-VIS-1107,PK-FAC-007,2026-07-18,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1108,PK-FAC-008,2026-07-18,Pediatrics,Emergency,Mild,12,No,0,No
+PK-VIS-1109,PK-FAC-009,2026-07-19,Gynecology,Inpatient,Moderate,6,No,0,No
+PK-VIS-1110,PK-FAC-010,2026-07-19,Surgery,Inpatient,Moderate,2,No,0,No
+PK-VIS-1111,PK-FAC-011,2026-07-20,Emergency,Inpatient,Mild,3,No,48,No
+PK-VIS-1112,PK-FAC-012,2026-07-20,General Medicine,Inpatient,Moderate,1,No,48,No
+PK-VIS-1113,PK-FAC-013,2026-07-20,Pediatrics,Emergency,Severe,5,No,0,No
+PK-VIS-1114,PK-FAC-014,2026-07-21,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1115,PK-FAC-015,2026-07-21,Surgery,Emergency,Severe,15,Yes,24,No
+PK-VIS-1116,PK-FAC-016,2026-07-22,Emergency,Inpatient,Moderate,14,No,48,No
+PK-VIS-1117,PK-FAC-017,2026-07-22,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1118,PK-FAC-018,2026-07-22,Pediatrics,Inpatient,Moderate,6,No,0,No
+PK-VIS-1119,PK-FAC-019,2026-07-23,Gynecology,Emergency,Moderate,14,No,0,No
+PK-VIS-1120,PK-FAC-020,2026-07-23,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1121,PK-FAC-021,2026-07-23,Emergency,Inpatient,Mild,12,No,0,No
+PK-VIS-1122,PK-FAC-022,2026-07-24,General Medicine,Inpatient,Severe,1,No,72,No
+PK-VIS-1123,PK-FAC-023,2026-07-24,Pediatrics,Emergency,Mild,3,No,0,No
+PK-VIS-1124,PK-FAC-024,2026-07-25,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1125,PK-FAC-025,2026-07-25,Surgery,Inpatient,Moderate,15,No,0,Yes
+PK-VIS-1126,PK-FAC-026,2026-07-25,Emergency,Emergency,Mild,3,No,0,No
+PK-VIS-1127,PK-FAC-027,2026-07-26,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1128,PK-FAC-028,2026-07-26,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1129,PK-FAC-029,2026-07-27,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1130,PK-FAC-030,2026-07-27,Surgery,Inpatient,Severe,5,No,24,No
+PK-VIS-1131,PK-FAC-031,2026-07-27,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-1132,PK-FAC-032,2026-07-28,General Medicine,Emergency,Moderate,6,No,0,No
+PK-VIS-1133,PK-FAC-033,2026-07-28,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1134,PK-FAC-034,2026-07-29,Gynecology,Inpatient,Moderate,10,No,0,No
+PK-VIS-1135,PK-FAC-035,2026-07-29,Surgery,Emergency,Mild,4,No,0,No
+PK-VIS-1136,PK-FAC-036,2026-07-29,Emergency,Inpatient,Severe,5,No,0,Yes
+PK-VIS-1137,PK-FAC-037,2026-07-30,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-1138,PK-FAC-038,2026-07-30,Pediatrics,Emergency,Critical,6,No,0,No
+PK-VIS-1139,PK-FAC-039,2026-07-30,Gynecology,Emergency,Mild,13,No,0,No
+PK-VIS-1140,PK-FAC-040,2026-07-31,Surgery,Emergency,Mild,11,No,0,No
+PK-VIS-1141,PK-FAC-041,2026-07-31,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1142,PK-FAC-042,2026-08-01,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1143,PK-FAC-043,2026-08-01,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-1144,PK-FAC-044,2026-08-01,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1145,PK-FAC-045,2026-08-02,Surgery,Inpatient,Severe,9,No,0,No
+PK-VIS-1146,PK-FAC-046,2026-08-02,Emergency,Inpatient,Mild,3,No,0,No
+PK-VIS-1147,PK-FAC-047,2026-08-03,General Medicine,Inpatient,Mild,5,No,0,No
+PK-VIS-1148,PK-FAC-048,2026-08-03,Pediatrics,Inpatient,Mild,5,No,0,No
+PK-VIS-1149,PK-FAC-049,2026-08-03,Gynecology,Inpatient,Critical,12,No,0,No
+PK-VIS-1150,PK-FAC-050,2026-08-04,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-1151,PK-FAC-001,2026-08-04,Emergency,Emergency,Moderate,13,No,0,No
+PK-VIS-1152,PK-FAC-002,2026-08-04,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-1153,PK-FAC-003,2026-08-05,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1154,PK-FAC-004,2026-08-05,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1155,PK-FAC-005,2026-08-06,Surgery,Emergency,Critical,15,Yes,48,No
+PK-VIS-1156,PK-FAC-006,2026-08-06,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1157,PK-FAC-007,2026-08-06,General Medicine,Inpatient,Severe,7,No,0,No
+PK-VIS-1158,PK-FAC-008,2026-08-07,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-1159,PK-FAC-009,2026-08-07,Gynecology,Inpatient,Moderate,15,No,0,No
+PK-VIS-1160,PK-FAC-010,2026-08-08,Surgery,Emergency,Moderate,4,No,0,No
+PK-VIS-1161,PK-FAC-011,2026-08-08,Emergency,Emergency,Severe,13,Yes,48,No
+PK-VIS-1162,PK-FAC-012,2026-08-08,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1163,PK-FAC-013,2026-08-09,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1164,PK-FAC-014,2026-08-09,Gynecology,Inpatient,Moderate,2,No,0,Yes
+PK-VIS-1165,PK-FAC-015,2026-08-10,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1166,PK-FAC-016,2026-08-10,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1167,PK-FAC-017,2026-08-10,General Medicine,Inpatient,Severe,10,No,0,No
+PK-VIS-1168,PK-FAC-018,2026-08-11,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-1169,PK-FAC-019,2026-08-11,Gynecology,Inpatient,Severe,2,No,24,No
+PK-VIS-1170,PK-FAC-020,2026-08-11,Surgery,Inpatient,Mild,12,No,0,Yes
+PK-VIS-1171,PK-FAC-021,2026-08-12,Emergency,Inpatient,Mild,4,No,0,No
+PK-VIS-1172,PK-FAC-022,2026-08-12,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1173,PK-FAC-023,2026-08-13,Pediatrics,Inpatient,Moderate,7,No,0,Yes
+PK-VIS-1174,PK-FAC-024,2026-08-13,Gynecology,Emergency,Mild,9,No,0,No
+PK-VIS-1175,PK-FAC-025,2026-08-13,Surgery,Inpatient,Moderate,13,No,0,Yes
+PK-VIS-1176,PK-FAC-026,2026-08-14,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1177,PK-FAC-027,2026-08-14,General Medicine,Emergency,Severe,3,Yes,72,No
+PK-VIS-1178,PK-FAC-028,2026-08-15,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-1179,PK-FAC-029,2026-08-15,Gynecology,Inpatient,Mild,1,No,0,No
+PK-VIS-1180,PK-FAC-030,2026-08-15,Surgery,Inpatient,Mild,8,No,24,No
+PK-VIS-1181,PK-FAC-031,2026-08-16,Emergency,Inpatient,Moderate,3,No,0,No
+PK-VIS-1182,PK-FAC-032,2026-08-16,General Medicine,Inpatient,Critical,3,No,0,No
+PK-VIS-1183,PK-FAC-033,2026-08-17,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1184,PK-FAC-034,2026-08-17,Gynecology,Inpatient,Critical,10,No,72,No
+PK-VIS-1185,PK-FAC-035,2026-08-17,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1186,PK-FAC-036,2026-08-18,Emergency,Inpatient,Severe,13,No,0,Yes
+PK-VIS-1187,PK-FAC-037,2026-08-18,General Medicine,Emergency,Mild,3,No,0,No
+PK-VIS-1188,PK-FAC-038,2026-08-18,Pediatrics,Inpatient,Moderate,5,No,0,Yes
+PK-VIS-1189,PK-FAC-039,2026-08-19,Gynecology,Inpatient,Moderate,15,No,0,No
+PK-VIS-1190,PK-FAC-040,2026-08-19,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1191,PK-FAC-041,2026-08-20,Emergency,Inpatient,Moderate,14,No,0,No
+PK-VIS-1192,PK-FAC-042,2026-08-20,General Medicine,Inpatient,Moderate,3,No,24,No
+PK-VIS-1193,PK-FAC-043,2026-08-20,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1194,PK-FAC-044,2026-08-21,Gynecology,Emergency,Mild,11,No,0,No
+PK-VIS-1195,PK-FAC-045,2026-08-21,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1196,PK-FAC-046,2026-08-22,Emergency,Inpatient,Severe,5,No,0,No
+PK-VIS-1197,PK-FAC-047,2026-08-22,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1198,PK-FAC-048,2026-08-22,Pediatrics,Emergency,Critical,14,Yes,72,No
+PK-VIS-1199,PK-FAC-049,2026-08-23,Gynecology,Inpatient,Mild,12,No,0,No
+PK-VIS-1200,PK-FAC-050,2026-08-23,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1201,PK-FAC-001,2026-08-23,Emergency,Emergency,Severe,5,No,0,No
+PK-VIS-1202,PK-FAC-002,2026-08-24,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1203,PK-FAC-003,2026-08-24,Pediatrics,Inpatient,Severe,6,No,0,No
+PK-VIS-1204,PK-FAC-004,2026-08-25,Gynecology,Emergency,Moderate,2,No,0,No
+PK-VIS-1205,PK-FAC-005,2026-08-25,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1206,PK-FAC-006,2026-08-25,Emergency,Inpatient,Mild,2,No,0,No
+PK-VIS-1207,PK-FAC-007,2026-08-26,General Medicine,Emergency,Severe,14,Yes,72,No
+PK-VIS-1208,PK-FAC-008,2026-08-26,Pediatrics,Emergency,Mild,11,No,0,No
+PK-VIS-1209,PK-FAC-009,2026-08-27,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-1210,PK-FAC-010,2026-08-27,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1211,PK-FAC-011,2026-08-27,Emergency,Inpatient,Mild,12,No,0,Yes
+PK-VIS-1212,PK-FAC-012,2026-08-28,General Medicine,Emergency,Moderate,2,No,0,No
+PK-VIS-1213,PK-FAC-013,2026-08-28,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-1214,PK-FAC-014,2026-08-29,Gynecology,Inpatient,Mild,15,No,10,No
+PK-VIS-1215,PK-FAC-015,2026-08-29,Surgery,Inpatient,Mild,11,No,0,Yes
+PK-VIS-1216,PK-FAC-016,2026-08-29,Emergency,Emergency,Moderate,1,No,0,No
+PK-VIS-1217,PK-FAC-017,2026-08-30,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1218,PK-FAC-018,2026-08-30,Pediatrics,Emergency,Mild,8,No,0,No
+PK-VIS-1219,PK-FAC-019,2026-08-30,Gynecology,Inpatient,Severe,13,No,0,No
+PK-VIS-1220,PK-FAC-020,2026-08-31,Surgery,Inpatient,Severe,4,No,24,No
+PK-VIS-1221,PK-FAC-021,2026-08-31,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1222,PK-FAC-022,2026-09-01,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-1223,PK-FAC-023,2026-09-01,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1224,PK-FAC-024,2026-09-01,Gynecology,Inpatient,Moderate,13,No,0,No
+PK-VIS-1225,PK-FAC-025,2026-09-02,Surgery,Inpatient,Mild,11,No,0,No
+PK-VIS-1226,PK-FAC-026,2026-09-02,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1227,PK-FAC-027,2026-09-03,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-1228,PK-FAC-028,2026-09-03,Pediatrics,Emergency,Moderate,12,No,0,No
+PK-VIS-1229,PK-FAC-029,2026-09-03,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1230,PK-FAC-030,2026-09-04,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1231,PK-FAC-031,2026-09-04,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1232,PK-FAC-032,2026-09-05,General Medicine,Inpatient,Moderate,12,No,0,No
+PK-VIS-1233,PK-FAC-033,2026-09-05,Pediatrics,Inpatient,Severe,14,No,72,Yes
+PK-VIS-1234,PK-FAC-034,2026-09-05,Gynecology,Inpatient,Moderate,7,No,0,No
+PK-VIS-1235,PK-FAC-035,2026-09-06,Surgery,Inpatient,Mild,3,No,0,Yes
+PK-VIS-1236,PK-FAC-036,2026-09-06,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1237,PK-FAC-037,2026-09-06,General Medicine,Inpatient,Critical,13,No,24,No
+PK-VIS-1238,PK-FAC-038,2026-09-07,Pediatrics,Emergency,Mild,6,No,0,No
+PK-VIS-1239,PK-FAC-039,2026-09-07,Gynecology,Inpatient,Moderate,8,No,0,No
+PK-VIS-1240,PK-FAC-040,2026-09-08,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1241,PK-FAC-041,2026-09-08,Emergency,Emergency,Mild,6,No,0,No
+PK-VIS-1242,PK-FAC-042,2026-09-08,General Medicine,Emergency,Moderate,4,No,0,No
+PK-VIS-1243,PK-FAC-043,2026-09-09,Pediatrics,Inpatient,Severe,3,No,24,No
+PK-VIS-1244,PK-FAC-044,2026-09-09,Gynecology,Inpatient,Severe,13,No,0,No
+PK-VIS-1245,PK-FAC-045,2026-09-10,Surgery,Inpatient,Mild,6,No,0,No
+PK-VIS-1246,PK-FAC-046,2026-09-10,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1247,PK-FAC-047,2026-09-10,General Medicine,Emergency,Moderate,14,No,0,No
+PK-VIS-1248,PK-FAC-048,2026-09-11,Pediatrics,Inpatient,Mild,5,No,0,No
+PK-VIS-1249,PK-FAC-049,2026-09-11,Gynecology,Inpatient,Moderate,1,No,0,No
+PK-VIS-1250,PK-FAC-050,2026-09-12,Surgery,Emergency,Severe,11,Yes,48,No
+PK-VIS-1251,PK-FAC-001,2026-09-12,Emergency,Inpatient,Mild,14,No,0,No
+PK-VIS-1252,PK-FAC-002,2026-09-12,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1253,PK-FAC-003,2026-09-13,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1254,PK-FAC-004,2026-09-13,Gynecology,Inpatient,Moderate,3,No,48,No
+PK-VIS-1255,PK-FAC-005,2026-09-13,Surgery,Emergency,Severe,9,No,0,No
+PK-VIS-1256,PK-FAC-006,2026-09-14,Emergency,Emergency,Severe,11,Yes,24,No
+PK-VIS-1257,PK-FAC-007,2026-09-14,General Medicine,Emergency,Moderate,14,No,0,No
+PK-VIS-1258,PK-FAC-008,2026-09-15,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1259,PK-FAC-009,2026-09-15,Gynecology,Inpatient,Moderate,4,No,0,No
+PK-VIS-1260,PK-FAC-010,2026-09-15,Surgery,Inpatient,Critical,6,No,24,No
+PK-VIS-1261,PK-FAC-011,2026-09-16,Emergency,Emergency,Mild,12,No,0,No
+PK-VIS-1262,PK-FAC-012,2026-09-16,General Medicine,Inpatient,Mild,5,No,0,No
+PK-VIS-1263,PK-FAC-013,2026-09-17,Pediatrics,Emergency,Critical,8,No,0,No
+PK-VIS-1264,PK-FAC-014,2026-09-17,Gynecology,Inpatient,Moderate,11,No,0,No
+PK-VIS-1265,PK-FAC-015,2026-09-17,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1266,PK-FAC-016,2026-09-18,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1267,PK-FAC-017,2026-09-18,General Medicine,Inpatient,Moderate,3,No,10,No
+PK-VIS-1268,PK-FAC-018,2026-09-18,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1269,PK-FAC-019,2026-09-19,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1270,PK-FAC-020,2026-09-19,Surgery,Inpatient,Moderate,8,No,0,No
+PK-VIS-1271,PK-FAC-021,2026-09-20,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1272,PK-FAC-022,2026-09-20,General Medicine,Emergency,Mild,1,No,0,No
+PK-VIS-1273,PK-FAC-023,2026-09-20,Pediatrics,Inpatient,Mild,3,No,0,No
+PK-VIS-1274,PK-FAC-024,2026-09-21,Gynecology,Emergency,Critical,5,Yes,72,No
+PK-VIS-1275,PK-FAC-025,2026-09-21,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1276,PK-FAC-026,2026-09-22,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1277,PK-FAC-027,2026-09-22,General Medicine,Emergency,Moderate,13,No,0,No
+PK-VIS-1278,PK-FAC-028,2026-09-22,Pediatrics,Inpatient,Severe,7,No,0,Yes
+PK-VIS-1279,PK-FAC-029,2026-09-23,Gynecology,Inpatient,Moderate,4,No,72,No
+PK-VIS-1280,PK-FAC-030,2026-09-23,Surgery,Inpatient,Mild,9,No,72,No
+PK-VIS-1281,PK-FAC-031,2026-09-24,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1282,PK-FAC-032,2026-09-24,General Medicine,Emergency,Moderate,14,No,0,No
+PK-VIS-1283,PK-FAC-033,2026-09-24,Pediatrics,Inpatient,Moderate,14,No,0,No
+PK-VIS-1284,PK-FAC-034,2026-09-25,Gynecology,Inpatient,Mild,5,No,0,No
+PK-VIS-1285,PK-FAC-035,2026-09-25,Surgery,Inpatient,Mild,4,No,0,No
+PK-VIS-1286,PK-FAC-036,2026-09-25,Emergency,Inpatient,Severe,6,No,24,Yes
+PK-VIS-1287,PK-FAC-037,2026-09-26,General Medicine,Emergency,Severe,14,Yes,48,No
+PK-VIS-1288,PK-FAC-038,2026-09-26,Pediatrics,Inpatient,Moderate,7,No,0,No
+PK-VIS-1289,PK-FAC-039,2026-09-27,Gynecology,Inpatient,Mild,11,No,48,No
+PK-VIS-1290,PK-FAC-040,2026-09-27,Surgery,Inpatient,Moderate,8,No,0,No
+PK-VIS-1291,PK-FAC-041,2026-09-27,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1292,PK-FAC-042,2026-09-28,General Medicine,OPD,Critical,0,No,0,No
+PK-VIS-1293,PK-FAC-043,2026-09-28,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1294,PK-FAC-044,2026-09-29,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-1295,PK-FAC-045,2026-09-29,Surgery,Inpatient,Mild,3,No,0,No
+PK-VIS-1296,PK-FAC-046,2026-09-29,Emergency,Inpatient,Moderate,5,No,0,Yes
+PK-VIS-1297,PK-FAC-047,2026-09-30,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1298,PK-FAC-048,2026-09-30,Pediatrics,Inpatient,Critical,6,No,0,No
+PK-VIS-1299,PK-FAC-049,2026-10-01,Gynecology,Inpatient,Moderate,7,No,0,No
+PK-VIS-1300,PK-FAC-050,2026-10-01,Surgery,Inpatient,Mild,11,No,0,No
+PK-VIS-1301,PK-FAC-001,2026-10-01,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1302,PK-FAC-002,2026-10-02,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1303,PK-FAC-003,2026-10-02,Pediatrics,Emergency,Moderate,3,No,0,No
+PK-VIS-1304,PK-FAC-004,2026-10-02,Gynecology,Emergency,Moderate,1,No,0,No
+PK-VIS-1305,PK-FAC-005,2026-10-03,Surgery,Inpatient,Moderate,13,No,0,No
+PK-VIS-1306,PK-FAC-006,2026-10-03,Emergency,Inpatient,Severe,13,No,0,No
+PK-VIS-1307,PK-FAC-007,2026-10-04,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1308,PK-FAC-008,2026-10-04,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-1309,PK-FAC-009,2026-10-04,Gynecology,Inpatient,Mild,1,No,0,No
+PK-VIS-1310,PK-FAC-010,2026-10-05,Surgery,Inpatient,Moderate,11,No,10,No
+PK-VIS-1311,PK-FAC-011,2026-10-05,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1312,PK-FAC-012,2026-10-06,General Medicine,Inpatient,Critical,2,No,0,No
+PK-VIS-1313,PK-FAC-013,2026-10-06,Pediatrics,Emergency,Critical,9,No,0,No
+PK-VIS-1314,PK-FAC-014,2026-10-06,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1315,PK-FAC-015,2026-10-07,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-1316,PK-FAC-016,2026-10-07,Emergency,Emergency,Critical,3,Yes,72,No
+PK-VIS-1317,PK-FAC-017,2026-10-08,General Medicine,Emergency,Moderate,8,No,0,No
+PK-VIS-1318,PK-FAC-018,2026-10-08,Pediatrics,Inpatient,Severe,6,No,0,No
+PK-VIS-1319,PK-FAC-019,2026-10-08,Gynecology,Emergency,Severe,4,Yes,48,No
+PK-VIS-1320,PK-FAC-020,2026-10-09,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1321,PK-FAC-021,2026-10-09,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1322,PK-FAC-022,2026-10-09,General Medicine,Inpatient,Moderate,9,No,48,No
+PK-VIS-1323,PK-FAC-023,2026-10-10,Pediatrics,Emergency,Mild,13,No,0,No
+PK-VIS-1324,PK-FAC-024,2026-10-10,Gynecology,Inpatient,Critical,5,No,48,No
+PK-VIS-1325,PK-FAC-025,2026-10-11,Surgery,Emergency,Critical,2,No,0,No
+PK-VIS-1326,PK-FAC-026,2026-10-11,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1327,PK-FAC-027,2026-10-11,General Medicine,Emergency,Severe,14,No,0,No
+PK-VIS-1328,PK-FAC-028,2026-10-12,Pediatrics,Emergency,Mild,15,No,0,No
+PK-VIS-1329,PK-FAC-029,2026-10-12,Gynecology,Inpatient,Mild,6,No,24,No
+PK-VIS-1330,PK-FAC-030,2026-10-13,Surgery,Emergency,Mild,5,No,0,No
+PK-VIS-1331,PK-FAC-031,2026-10-13,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1332,PK-FAC-032,2026-10-13,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1333,PK-FAC-033,2026-10-14,Pediatrics,Inpatient,Severe,15,No,0,No
+PK-VIS-1334,PK-FAC-034,2026-10-14,Gynecology,Emergency,Moderate,14,No,0,No
+PK-VIS-1335,PK-FAC-035,2026-10-14,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1336,PK-FAC-036,2026-10-15,Emergency,Inpatient,Moderate,1,No,0,No
+PK-VIS-1337,PK-FAC-037,2026-10-15,General Medicine,Emergency,Mild,4,No,0,No
+PK-VIS-1338,PK-FAC-038,2026-10-16,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1339,PK-FAC-039,2026-10-16,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1340,PK-FAC-040,2026-10-16,Surgery,Inpatient,Severe,7,No,0,No
+PK-VIS-1341,PK-FAC-041,2026-10-17,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1342,PK-FAC-042,2026-10-17,General Medicine,Emergency,Moderate,15,No,0,No
+PK-VIS-1343,PK-FAC-043,2026-10-18,Pediatrics,Inpatient,Mild,12,No,0,No
+PK-VIS-1344,PK-FAC-044,2026-10-18,Gynecology,Inpatient,Severe,7,No,24,No
+PK-VIS-1345,PK-FAC-045,2026-10-18,Surgery,Emergency,Mild,6,No,0,No
+PK-VIS-1346,PK-FAC-046,2026-10-19,Emergency,Inpatient,Mild,11,No,72,No
+PK-VIS-1347,PK-FAC-047,2026-10-19,General Medicine,Emergency,Critical,10,No,0,No
+PK-VIS-1348,PK-FAC-048,2026-10-20,Pediatrics,Inpatient,Moderate,7,No,0,No
+PK-VIS-1349,PK-FAC-049,2026-10-20,Gynecology,Emergency,Moderate,3,No,0,No
+PK-VIS-1350,PK-FAC-050,2026-10-20,Surgery,Inpatient,Moderate,10,No,0,No
+PK-VIS-1351,PK-FAC-001,2026-10-21,Emergency,Inpatient,Moderate,13,No,72,No
+PK-VIS-1352,PK-FAC-002,2026-10-21,General Medicine,Inpatient,Moderate,15,No,0,No
+PK-VIS-1353,PK-FAC-003,2026-10-21,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1354,PK-FAC-004,2026-10-22,Gynecology,Inpatient,Moderate,7,No,0,No
+PK-VIS-1355,PK-FAC-005,2026-10-22,Surgery,Inpatient,Severe,4,No,72,Yes
+PK-VIS-1356,PK-FAC-006,2026-10-23,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1357,PK-FAC-007,2026-10-23,General Medicine,Inpatient,Severe,8,No,0,No
+PK-VIS-1358,PK-FAC-008,2026-10-23,Pediatrics,Inpatient,Critical,4,No,0,No
+PK-VIS-1359,PK-FAC-009,2026-10-24,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1360,PK-FAC-010,2026-10-24,Surgery,Emergency,Severe,3,Yes,48,No
+PK-VIS-1361,PK-FAC-011,2026-10-25,Emergency,Inpatient,Moderate,11,No,0,No
+PK-VIS-1362,PK-FAC-012,2026-10-25,General Medicine,Inpatient,Moderate,14,No,0,No
+PK-VIS-1363,PK-FAC-013,2026-10-25,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1364,PK-FAC-014,2026-10-26,Gynecology,Emergency,Moderate,6,No,0,No
+PK-VIS-1365,PK-FAC-015,2026-10-26,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1366,PK-FAC-016,2026-10-27,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-1367,PK-FAC-017,2026-10-27,General Medicine,Emergency,Severe,3,No,0,No
+PK-VIS-1368,PK-FAC-018,2026-10-27,Pediatrics,Inpatient,Mild,10,No,0,No
+PK-VIS-1369,PK-FAC-019,2026-10-28,Gynecology,Inpatient,Mild,13,No,0,No
+PK-VIS-1370,PK-FAC-020,2026-10-28,Surgery,Inpatient,Critical,12,No,0,No
+PK-VIS-1371,PK-FAC-021,2026-10-28,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1372,PK-FAC-022,2026-10-29,General Medicine,Emergency,Moderate,5,No,0,No
+PK-VIS-1373,PK-FAC-023,2026-10-29,Pediatrics,Inpatient,Mild,4,No,0,Yes
+PK-VIS-1374,PK-FAC-024,2026-10-30,Gynecology,Emergency,Mild,13,No,0,No
+PK-VIS-1375,PK-FAC-025,2026-10-30,Surgery,Inpatient,Mild,10,No,10,No
+PK-VIS-1376,PK-FAC-026,2026-10-30,Emergency,Emergency,Moderate,13,No,0,No
+PK-VIS-1377,PK-FAC-027,2026-10-31,General Medicine,Inpatient,Mild,11,No,0,No
+PK-VIS-1378,PK-FAC-028,2026-10-31,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1379,PK-FAC-029,2026-11-01,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1380,PK-FAC-030,2026-11-01,Surgery,Inpatient,Mild,12,No,0,No
+PK-VIS-1381,PK-FAC-031,2026-11-01,Emergency,Emergency,Critical,13,Yes,0,No
+PK-VIS-1382,PK-FAC-032,2026-11-02,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1383,PK-FAC-033,2026-11-02,Pediatrics,Inpatient,Moderate,12,No,0,No
+PK-VIS-1384,PK-FAC-034,2026-11-02,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1385,PK-FAC-035,2026-11-03,Surgery,Inpatient,Moderate,12,No,0,No
+PK-VIS-1386,PK-FAC-036,2026-11-03,Emergency,Inpatient,Critical,3,No,0,No
+PK-VIS-1387,PK-FAC-037,2026-11-04,General Medicine,Emergency,Mild,9,No,0,No
+PK-VIS-1388,PK-FAC-038,2026-11-04,Pediatrics,Inpatient,Severe,15,No,0,No
+PK-VIS-1389,PK-FAC-039,2026-11-04,Gynecology,Inpatient,Mild,13,No,0,Yes
+PK-VIS-1390,PK-FAC-040,2026-11-05,Surgery,Emergency,Moderate,8,No,0,No
+PK-VIS-1391,PK-FAC-041,2026-11-05,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1392,PK-FAC-042,2026-11-06,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1393,PK-FAC-043,2026-11-06,Pediatrics,Inpatient,Mild,2,No,0,No
+PK-VIS-1394,PK-FAC-044,2026-11-06,Gynecology,Emergency,Moderate,5,No,0,No
+PK-VIS-1395,PK-FAC-045,2026-11-07,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1396,PK-FAC-046,2026-11-07,Emergency,Emergency,Moderate,3,No,0,No
+PK-VIS-1397,PK-FAC-047,2026-11-08,General Medicine,Inpatient,Mild,10,No,0,Yes
+PK-VIS-1398,PK-FAC-048,2026-11-08,Pediatrics,Inpatient,Mild,8,No,72,No
+PK-VIS-1399,PK-FAC-049,2026-11-08,Gynecology,Inpatient,Severe,12,No,10,No
+PK-VIS-1400,PK-FAC-050,2026-11-09,Surgery,Emergency,Severe,15,Yes,0,No
+PK-VIS-1401,PK-FAC-001,2026-11-09,Emergency,Emergency,Critical,12,No,0,No
+PK-VIS-1402,PK-FAC-002,2026-11-09,General Medicine,Inpatient,Critical,12,No,0,No
+PK-VIS-1403,PK-FAC-003,2026-11-10,Pediatrics,Emergency,Moderate,6,No,0,No
+PK-VIS-1404,PK-FAC-004,2026-11-10,Gynecology,Inpatient,Mild,1,No,0,No
+PK-VIS-1405,PK-FAC-005,2026-11-11,Surgery,OPD,Severe,0,No,0,No
+PK-VIS-1406,PK-FAC-006,2026-11-11,Emergency,Emergency,Mild,1,No,0,No
+PK-VIS-1407,PK-FAC-007,2026-11-11,General Medicine,Emergency,Critical,10,Yes,48,No
+PK-VIS-1408,PK-FAC-008,2026-11-12,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1409,PK-FAC-009,2026-11-12,Gynecology,Emergency,Mild,12,No,0,No
+PK-VIS-1410,PK-FAC-010,2026-11-13,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-1411,PK-FAC-011,2026-11-13,Emergency,Inpatient,Moderate,3,No,72,Yes
+PK-VIS-1412,PK-FAC-012,2026-11-13,General Medicine,Inpatient,Severe,14,No,0,No
+PK-VIS-1413,PK-FAC-013,2026-11-14,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-1414,PK-FAC-014,2026-11-14,Gynecology,Emergency,Moderate,9,No,0,No
+PK-VIS-1415,PK-FAC-015,2026-11-15,Surgery,Inpatient,Critical,10,No,0,Yes
+PK-VIS-1416,PK-FAC-016,2026-11-15,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1417,PK-FAC-017,2026-11-15,General Medicine,OPD,Moderate,0,No,0,No
+PK-VIS-1418,PK-FAC-018,2026-11-16,Pediatrics,Emergency,Severe,11,No,0,No
+PK-VIS-1419,PK-FAC-019,2026-11-16,Gynecology,Inpatient,Critical,13,No,24,No
+PK-VIS-1420,PK-FAC-020,2026-11-16,Surgery,Inpatient,Mild,6,No,0,No
+PK-VIS-1421,PK-FAC-021,2026-11-17,Emergency,Inpatient,Moderate,4,No,0,No
+PK-VIS-1422,PK-FAC-022,2026-11-17,General Medicine,Emergency,Mild,13,No,0,No
+PK-VIS-1423,PK-FAC-023,2026-11-18,Pediatrics,Emergency,Severe,2,Yes,10,No
+PK-VIS-1424,PK-FAC-024,2026-11-18,Gynecology,Inpatient,Mild,4,No,72,Yes
+PK-VIS-1425,PK-FAC-025,2026-11-18,Surgery,Emergency,Severe,1,Yes,72,No
+PK-VIS-1426,PK-FAC-026,2026-11-19,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-1427,PK-FAC-027,2026-11-19,General Medicine,Inpatient,Moderate,14,No,0,Yes
+PK-VIS-1428,PK-FAC-028,2026-11-20,Pediatrics,Inpatient,Moderate,9,No,0,Yes
+PK-VIS-1429,PK-FAC-029,2026-11-20,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1430,PK-FAC-030,2026-11-20,Surgery,Emergency,Moderate,10,No,0,No
+PK-VIS-1431,PK-FAC-031,2026-11-21,Emergency,Emergency,Mild,5,No,0,No
+PK-VIS-1432,PK-FAC-032,2026-11-21,General Medicine,Inpatient,Severe,2,No,48,No
+PK-VIS-1433,PK-FAC-033,2026-11-22,Pediatrics,Emergency,Moderate,7,No,0,No
+PK-VIS-1434,PK-FAC-034,2026-11-22,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1435,PK-FAC-035,2026-11-22,Surgery,Emergency,Critical,1,Yes,24,No
+PK-VIS-1436,PK-FAC-036,2026-11-23,Emergency,Emergency,Moderate,9,No,0,No
+PK-VIS-1437,PK-FAC-037,2026-11-23,General Medicine,OPD,Mild,0,No,0,No
+PK-VIS-1438,PK-FAC-038,2026-11-23,Pediatrics,OPD,Critical,0,No,0,No
+PK-VIS-1439,PK-FAC-039,2026-11-24,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1440,PK-FAC-040,2026-11-24,Surgery,Inpatient,Mild,4,No,0,No
+PK-VIS-1441,PK-FAC-041,2026-11-25,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1442,PK-FAC-042,2026-11-25,General Medicine,OPD,Severe,0,No,0,No
+PK-VIS-1443,PK-FAC-043,2026-11-25,Pediatrics,Inpatient,Moderate,10,No,0,No
+PK-VIS-1444,PK-FAC-044,2026-11-26,Gynecology,Emergency,Moderate,6,No,0,No
+PK-VIS-1445,PK-FAC-045,2026-11-26,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1446,PK-FAC-046,2026-11-27,Emergency,OPD,Moderate,0,No,0,No
+PK-VIS-1447,PK-FAC-047,2026-11-27,General Medicine,Emergency,Severe,4,Yes,24,No
+PK-VIS-1448,PK-FAC-048,2026-11-27,Pediatrics,Inpatient,Mild,4,No,0,No
+PK-VIS-1449,PK-FAC-049,2026-11-28,Gynecology,Inpatient,Mild,15,No,0,No
+PK-VIS-1450,PK-FAC-050,2026-11-28,Surgery,Inpatient,Moderate,1,No,0,No
+PK-VIS-1451,PK-FAC-001,2026-11-28,Emergency,OPD,Critical,0,No,0,No
+PK-VIS-1452,PK-FAC-002,2026-11-29,General Medicine,Inpatient,Moderate,5,No,24,Yes
+PK-VIS-1453,PK-FAC-003,2026-11-29,Pediatrics,Emergency,Moderate,10,No,0,No
+PK-VIS-1454,PK-FAC-004,2026-11-30,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1455,PK-FAC-005,2026-11-30,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1456,PK-FAC-006,2026-11-30,Emergency,Inpatient,Mild,9,No,24,No
+PK-VIS-1457,PK-FAC-007,2026-12-01,General Medicine,Inpatient,Severe,4,No,0,No
+PK-VIS-1458,PK-FAC-008,2026-12-01,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-1459,PK-FAC-009,2026-12-02,Gynecology,Inpatient,Mild,9,No,48,No
+PK-VIS-1460,PK-FAC-010,2026-12-02,Surgery,OPD,Critical,0,No,0,No
+PK-VIS-1461,PK-FAC-011,2026-12-02,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1462,PK-FAC-012,2026-12-03,General Medicine,Emergency,Moderate,2,No,0,No
+PK-VIS-1463,PK-FAC-013,2026-12-03,Pediatrics,OPD,Severe,0,No,0,No
+PK-VIS-1464,PK-FAC-014,2026-12-04,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-1465,PK-FAC-015,2026-12-04,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1466,PK-FAC-016,2026-12-04,Emergency,Emergency,Severe,4,Yes,24,No
+PK-VIS-1467,PK-FAC-017,2026-12-05,General Medicine,Inpatient,Mild,6,No,0,No
+PK-VIS-1468,PK-FAC-018,2026-12-05,Pediatrics,OPD,Mild,0,No,0,No
+PK-VIS-1469,PK-FAC-019,2026-12-05,Gynecology,OPD,Moderate,0,No,0,No
+PK-VIS-1470,PK-FAC-020,2026-12-06,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1471,PK-FAC-021,2026-12-06,Emergency,Inpatient,Severe,11,No,0,No
+PK-VIS-1472,PK-FAC-022,2026-12-07,General Medicine,Inpatient,Severe,13,No,0,No
+PK-VIS-1473,PK-FAC-023,2026-12-07,Pediatrics,Inpatient,Mild,11,No,0,No
+PK-VIS-1474,PK-FAC-024,2026-12-07,Gynecology,Inpatient,Critical,5,No,0,No
+PK-VIS-1475,PK-FAC-025,2026-12-08,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1476,PK-FAC-026,2026-12-08,Emergency,OPD,Severe,0,No,0,No
+PK-VIS-1477,PK-FAC-027,2026-12-09,General Medicine,Emergency,Mild,14,No,0,No
+PK-VIS-1478,PK-FAC-028,2026-12-09,Pediatrics,Inpatient,Mild,2,No,0,No
+PK-VIS-1479,PK-FAC-029,2026-12-09,Gynecology,Emergency,Mild,2,No,0,No
+PK-VIS-1480,PK-FAC-030,2026-12-10,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1481,PK-FAC-031,2026-12-10,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1482,PK-FAC-032,2026-12-11,General Medicine,Emergency,Critical,3,Yes,48,No
+PK-VIS-1483,PK-FAC-033,2026-12-11,Pediatrics,Inpatient,Moderate,5,No,0,No
+PK-VIS-1484,PK-FAC-034,2026-12-11,Gynecology,OPD,Severe,0,No,0,No
+PK-VIS-1485,PK-FAC-035,2026-12-12,Surgery,OPD,Mild,0,No,0,No
+PK-VIS-1486,PK-FAC-036,2026-12-12,Emergency,Emergency,Moderate,7,No,0,No
+PK-VIS-1487,PK-FAC-037,2026-12-12,General Medicine,Inpatient,Mild,7,No,0,No
+PK-VIS-1488,PK-FAC-038,2026-12-13,Pediatrics,OPD,Moderate,0,No,0,No
+PK-VIS-1489,PK-FAC-039,2026-12-13,Gynecology,Inpatient,Moderate,6,No,0,No
+PK-VIS-1490,PK-FAC-040,2026-12-14,Surgery,OPD,Moderate,0,No,0,No
+PK-VIS-1491,PK-FAC-041,2026-12-14,Emergency,OPD,Mild,0,No,0,No
+PK-VIS-1492,PK-FAC-042,2026-12-14,General Medicine,Emergency,Severe,2,No,0,No
+PK-VIS-1493,PK-FAC-043,2026-12-15,Pediatrics,Emergency,Severe,2,Yes,10,No
+PK-VIS-1494,PK-FAC-044,2026-12-15,Gynecology,OPD,Mild,0,No,0,No
+PK-VIS-1495,PK-FAC-045,2026-12-16,Surgery,Inpatient,Moderate,4,No,0,No
+PK-VIS-1496,PK-FAC-046,2026-12-16,Emergency,Emergency,Severe,14,Yes,10,No
+PK-VIS-1497,PK-FAC-047,2026-12-16,General Medicine,Emergency,Moderate,6,No,0,No
+PK-VIS-1498,PK-FAC-048,2026-12-17,Pediatrics,Inpatient,Moderate,2,No,0,No
+PK-VIS-1499,PK-FAC-049,2026-12-17,Gynecology,Inpatient,Mild,12,No,0,No
+PK-VIS-1500,PK-FAC-050,2026-12-18,Surgery,Inpatient,Moderate,13,No,0,No

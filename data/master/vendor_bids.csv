@@ -1,0 +1,51 @@
+bid_id,lot,vendor_name,city,knockdown_pass,technical_score,financial_bid_pkr_million,status
+PK-BID-001,Lot 1 - Security,Indus Logistics (Pvt.) Ltd,Vehari,Yes,46,36.24,Non-Responsive
+PK-BID-002,Lot 2 - Janitorial,Chenab Healthcare (Pvt.) Ltd,Vehari,Yes,76,28.83,Responsive
+PK-BID-003,Lot 1 - Security,Ravi Services (Pvt.) Ltd,Multan,Yes,88,23.34,Responsive
+PK-BID-004,Lot 2 - Janitorial,Margalla Enterprises (Pvt.) Ltd,Lahore,Yes,49,78.66,Non-Responsive
+PK-BID-005,Lot 1 - Security,Bolan Supplies (Pvt.) Ltd,Faisalabad,Yes,85,48.02,Responsive
+PK-BID-006,Lot 2 - Janitorial,Mehran Logistics (Pvt.) Ltd,Rawalpindi,Yes,49,114.76,Non-Responsive
+PK-BID-007,Lot 1 - Security,Sutlej Healthcare (Pvt.) Ltd,Bahawalpur,Yes,83,94.34,Responsive
+PK-BID-008,Lot 2 - Janitorial,Jhelum Services (Pvt.) Ltd,Sahiwal,Yes,90,118.97,Responsive
+PK-BID-009,Lot 1 - Security,Khyber Enterprises (Pvt.) Ltd,Gujranwala,Yes,85,66.63,Responsive
+PK-BID-010,Lot 2 - Janitorial,Kohsar Supplies (Pvt.) Ltd,Sialkot,No,0,32.49,Non-Responsive
+PK-BID-011,Lot 1 - Security,Multan Logistics (Pvt.) Ltd,DG Khan,Yes,54,41.43,Non-Responsive
+PK-BID-012,Lot 2 - Janitorial,Lahore Healthcare (Pvt.) Ltd,Lodhran,Yes,58,129.12,Non-Responsive
+PK-BID-013,Lot 1 - Security,Mailsi Services (Pvt.) Ltd,Karachi,Yes,74,72.59,Responsive
+PK-BID-014,Lot 2 - Janitorial,Vehari Enterprises (Pvt.) Ltd,Islamabad,Yes,61,98.97,Responsive
+PK-BID-015,Lot 1 - Security,Pothohar Supplies (Pvt.) Ltd,Peshawar,Yes,69,79.19,Responsive
+PK-BID-016,Lot 2 - Janitorial,Cholistan Logistics (Pvt.) Ltd,Quetta,Yes,70,24.62,Responsive
+PK-BID-017,Lot 1 - Security,Thar Healthcare (Pvt.) Ltd,Vehari,Yes,90,37.61,Responsive
+PK-BID-018,Lot 2 - Janitorial,Swat Services (Pvt.) Ltd,Vehari,Yes,72,70.18,Responsive
+PK-BID-019,Lot 1 - Security,Gwadar Enterprises (Pvt.) Ltd,Multan,Yes,84,93.27,Responsive
+PK-BID-020,Lot 2 - Janitorial,Sial Supplies (Pvt.) Ltd,Lahore,No,0,95.69,Non-Responsive
+PK-BID-021,Lot 1 - Security,Indus Logistics (Pvt.) Ltd,Faisalabad,Yes,75,91.07,Responsive
+PK-BID-022,Lot 2 - Janitorial,Chenab Healthcare (Pvt.) Ltd,Rawalpindi,Yes,77,134.16,Responsive
+PK-BID-023,Lot 1 - Security,Ravi Services (Pvt.) Ltd,Bahawalpur,Yes,51,53.36,Non-Responsive
+PK-BID-024,Lot 2 - Janitorial,Margalla Enterprises (Pvt.) Ltd,Sahiwal,Yes,60,78.77,Responsive
+PK-BID-025,Lot 1 - Security,Bolan Supplies (Pvt.) Ltd,Gujranwala,Yes,71,126.86,Responsive
+PK-BID-026,Lot 2 - Janitorial,Mehran Logistics (Pvt.) Ltd,Sialkot,Yes,72,131.94,Responsive
+PK-BID-027,Lot 1 - Security,Sutlej Healthcare (Pvt.) Ltd,DG Khan,Yes,51,125.16,Non-Responsive
+PK-BID-028,Lot 2 - Janitorial,Jhelum Services (Pvt.) Ltd,Lodhran,Yes,52,27.07,Non-Responsive
+PK-BID-029,Lot 1 - Security,Khyber Enterprises (Pvt.) Ltd,Karachi,Yes,66,44.61,Responsive
+PK-BID-030,Lot 2 - Janitorial,Kohsar Supplies (Pvt.) Ltd,Islamabad,No,0,106.6,Non-Responsive
+PK-BID-031,Lot 1 - Security,Multan Logistics (Pvt.) Ltd,Peshawar,Yes,93,129.24,Responsive
+PK-BID-032,Lot 2 - Janitorial,Lahore Healthcare (Pvt.) Ltd,Quetta,Yes,69,42.52,Responsive
+PK-BID-033,Lot 1 - Security,Mailsi Services (Pvt.) Ltd,Vehari,Yes,59,104.82,Non-Responsive
+PK-BID-034,Lot 2 - Janitorial,Vehari Enterprises (Pvt.) Ltd,Vehari,Yes,79,72.04,Responsive
+PK-BID-035,Lot 1 - Security,Pothohar Supplies (Pvt.) Ltd,Multan,Yes,61,36.04,Responsive
+PK-BID-036,Lot 2 - Janitorial,Cholistan Logistics (Pvt.) Ltd,Lahore,Yes,76,111.52,Responsive
+PK-BID-037,Lot 1 - Security,Thar Healthcare (Pvt.) Ltd,Faisalabad,Yes,89,62.72,Responsive
+PK-BID-038,Lot 2 - Janitorial,Swat Services (Pvt.) Ltd,Rawalpindi,Yes,90,141.49,Responsive
+PK-BID-039,Lot 1 - Security,Gwadar Enterprises (Pvt.) Ltd,Bahawalpur,Yes,53,121.78,Non-Responsive
+PK-BID-040,Lot 2 - Janitorial,Sial Supplies (Pvt.) Ltd,Sahiwal,No,0,109.46,Non-Responsive
+PK-BID-041,Lot 1 - Security,Indus Logistics (Pvt.) Ltd,Gujranwala,Yes,59,79.79,Non-Responsive
+PK-BID-042,Lot 2 - Janitorial,Chenab Healthcare (Pvt.) Ltd,Sialkot,Yes,93,108.12,Responsive
+PK-BID-043,Lot 1 - Security,Ravi Services (Pvt.) Ltd,DG Khan,Yes,88,46.45,Responsive
+PK-BID-044,Lot 2 - Janitorial,Margalla Enterprises (Pvt.) Ltd,Lodhran,Yes,81,138.58,Responsive
+PK-BID-045,Lot 1 - Security,Bolan Supplies (Pvt.) Ltd,Karachi,Yes,49,134.87,Non-Responsive
+PK-BID-046,Lot 2 - Janitorial,Mehran Logistics (Pvt.) Ltd,Islamabad,Yes,91,77.63,Responsive
+PK-BID-047,Lot 1 - Security,Sutlej Healthcare (Pvt.) Ltd,Peshawar,Yes,53,124.08,Non-Responsive
+PK-BID-048,Lot 2 - Janitorial,Jhelum Services (Pvt.) Ltd,Quetta,Yes,86,66.16,Responsive
+PK-BID-049,Lot 1 - Security,Khyber Enterprises (Pvt.) Ltd,Vehari,Yes,88,130.83,Responsive
+PK-BID-050,Lot 2 - Janitorial,Kohsar Supplies (Pvt.) Ltd,Vehari,No,0,65.84,Non-Responsive
