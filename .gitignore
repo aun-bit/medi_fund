@@ -1,4 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches and build artifacts
 __pycache__/
 *.py[cod]
-.venv/
+*.pyo
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local secrets and environment files (never commit API keys)
+.env
+.env.*
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Local scratch, temp, and log files
+tmp/
+temp/
+scratch/
+*.tmp
+*.log
+*.bak
+*.swp
+*~
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
