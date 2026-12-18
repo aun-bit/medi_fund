@@ -779,8 +779,20 @@ def _pill(status: object) -> str:
     return f'<span class="status-pill {_pill_class(text)}">{_esc(text)}</span>'
 
 
+def _clean_html(markup: str) -> str:
+    """Flatten HTML blocks so Markdown never treats indented lines as code."""
+    return "\n".join(
+        line.strip() for line in str(markup).splitlines() if line.strip()
+    )
+
+
+def _render_html(markup: str) -> None:
+    """Render custom HTML without leading indentation or blank lines."""
+    st.markdown(_clean_html(markup), unsafe_allow_html=True)
+
+
 def _render_hero(updated_at: str) -> None:
-    st.markdown(
+    _render_html(
         f"""
         <div class="mf-hero">
           <div class="mf-hero-top">
@@ -801,8 +813,7 @@ def _render_hero(updated_at: str) -> None:
             <span class="dept-badge dept-units">Units: Rs. Million (PKR Millions)</span>
           </div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
 
@@ -857,9 +868,8 @@ def _render_kpis(
             </div>
             """
         )
-    st.markdown(
-        f'<div class="mf-kpi-grid">{"".join(html_cards)}</div>',
-        unsafe_allow_html=True,
+    _render_html(
+        f'<div class="mf-kpi-grid">{"".join(html_cards)}</div>'
     )
 
 
@@ -884,9 +894,8 @@ def _render_alerts(alerts: list[str]) -> None:
             </div>
             """
         )
-    st.markdown(
-        f'<div class="mf-alert-stack">{"".join(cards)}</div>',
-        unsafe_allow_html=True,
+    _render_html(
+        f'<div class="mf-alert-stack">{"".join(cards)}</div>'
     )
 
 
@@ -923,7 +932,7 @@ def _render_ai_brief(summary_df: pd.DataFrame, stock_df: pd.DataFrame):
     if brief.localized_disclaimer != brief.disclaimer:
         disclaimers = f"{disclaimers} · {_esc(brief.disclaimer)}"
 
-    st.markdown(
+    _render_html(
         f"""
         <div class="mf-ai-panel">
           <div class="mf-ai-topline">
@@ -941,8 +950,7 @@ def _render_ai_brief(summary_df: pd.DataFrame, stock_df: pd.DataFrame):
             orders. All monetary values are in PKR Millions (Rs. Million / Rs. M).
           </div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
     return brief
 
@@ -1314,7 +1322,7 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
-st.markdown(CSS, unsafe_allow_html=True)
+_render_html(CSS)
 
 if not st.session_state.get("initialized", False):
     _reset_state()
@@ -1334,7 +1342,7 @@ account_heads = dict(
 # Sidebar: deterministic controls with live mutation & audit logging
 # ---------------------------------------------------------------------------
 with st.sidebar:
-    st.markdown(
+    _render_html(
         """
         <div class="mf-sidebar-brand">
           <span class="mf-brand-mark">MF</span>
@@ -1343,8 +1351,7 @@ with st.sidebar:
             <div class="mf-sidebar-sub">Finance · Medicine · Procurement</div>
           </div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
     st.markdown("### ⚡ Quick Actions")
 
@@ -1465,9 +1472,8 @@ _render_hero(st.session_state.last_updated_at)
 # ---------------------------------------------------------------------------
 # Global Department filter + PO search/status controls
 # ---------------------------------------------------------------------------
-st.markdown(
-    '<div class="mf-section-title">🎛️ Department Scope & Purchase Order Filters</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">🎛️ Department Scope & Purchase Order Filters</div>'
 )
 filter_col1, filter_col2, filter_col3 = st.columns([1.05, 1.55, 1.1])
 with filter_col1:
@@ -1513,15 +1519,14 @@ summary_df = calculate_budget_summary(finance_view, orders_scoped)
 stock_df = calculate_stock_risk(stock_scoped)
 alerts = generate_management_summary(summary_df, stock_df)
 
-st.markdown(
+_render_html(
     '<div class="mf-filter-chips">'
     f'<span class="mf-chip active">Scope: {_esc(scope_label)}</span>'
     '<span class="mf-chip">💳 Finance</span>'
     '<span class="mf-chip">💊 Medicine</span>'
     '<span class="mf-chip">📦 Procurement</span>'
     '<span class="mf-chip">Units: Rs. Million</span>'
-    "</div>",
-    unsafe_allow_html=True,
+    "</div>"
 )
 
 # ---------------------------------------------------------------------------
@@ -1546,18 +1551,16 @@ _render_kpis(
 # ---------------------------------------------------------------------------
 # Color-coded alert banners driven by src/alerts.py
 # ---------------------------------------------------------------------------
-st.markdown(
-    '<div class="mf-section-title">🚨 Management Alerts & Action Queue</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">🚨 Management Alerts & Action Queue</div>'
 )
 _render_alerts(alerts)
 
 # ---------------------------------------------------------------------------
 # Optional AI Executive Brief — advisory-only with deterministic fallback
 # ---------------------------------------------------------------------------
-st.markdown(
-    '<div class="mf-section-title">🤖 Optional AI Executive Brief — Advisory Only</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">🤖 Optional AI Executive Brief — Advisory Only</div>'
 )
 with st.container(border=True):
     _render_ai_brief(summary_df, stock_df)
@@ -1565,9 +1568,8 @@ with st.container(border=True):
 # ---------------------------------------------------------------------------
 # Interactive Altair charts (horizontal exposure with 100% threshold + stacked)
 # ---------------------------------------------------------------------------
-st.markdown(
-    '<div class="mf-section-title">📈 Budget Exposure & Commitment Breakdown</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">📈 Budget Exposure & Commitment Breakdown</div>'
 )
 chart_col1, chart_col2 = st.columns([1.05, 1.0])
 with chart_col1:
@@ -1577,7 +1579,7 @@ with chart_col1:
         if exposure_chart is not None:
             st.altair_chart(exposure_chart, width="stretch")
         else:
-            st.markdown(_fallback_exposure_html(summary_df), unsafe_allow_html=True)
+            _render_html(_fallback_exposure_html(summary_df))
         st.caption(
             "Dashed crimson line = 100% budget threshold. Exposures ≥ 100% are Red "
             "and require escalation. Accounts with missing/zero budget are Review "
@@ -1608,11 +1610,10 @@ with chart_col2:
 # ---------------------------------------------------------------------------
 # Styled Department Budget Summary table with colored status pills
 # ---------------------------------------------------------------------------
-st.markdown(
-    '<div class="mf-section-title">🏦 Department Budget Summary — PKR Millions (Rs. Million)</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">🏦 Department Budget Summary — PKR Millions (Rs. Million)</div>'
 )
-st.markdown(_budget_table_html(summary_df), unsafe_allow_html=True)
+_render_html(_budget_table_html(summary_df))
 
 summary_export = summary_df.rename(
     columns={
@@ -1676,62 +1677,55 @@ with export_col2:
 # ---------------------------------------------------------------------------
 # Medicine Stock Runway cards with progress bars
 # ---------------------------------------------------------------------------
-st.markdown(
-    '<div class="mf-section-title">💊 Medicine Stock Runway — Stock Days Remaining</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">💊 Medicine Stock Runway — Stock Days Remaining</div>'
 )
-st.markdown(
+_render_html(
     '<div class="mf-note">Progress bars show stock days remaining (full bar = 30+ days). '
     "Critical priority items at or below 5.0 days are flagged Critical Low Stock; "
-    "zero/missing consumption is flagged No Consumption Data.</div>",
-    unsafe_allow_html=True,
+    "zero/missing consumption is flagged No Consumption Data.</div>"
 )
-st.markdown(_stock_cards_html(stock_df), unsafe_allow_html=True)
+_render_html(_stock_cards_html(stock_df))
 
 # ---------------------------------------------------------------------------
 # Purchase orders searchable ledger
 # ---------------------------------------------------------------------------
-st.markdown(
-    '<div class="mf-section-title">🧾 Purchase Orders — Searchable Ledger (Rs. Million)</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">🧾 Purchase Orders — Searchable Ledger (Rs. Million)</div>'
 )
 filtered_orders = _filter_orders(
     orders_scoped, selected_account, po_search, selected_status
 )
-st.markdown(
+_render_html(
     f'<div class="mf-note">Showing <strong>{len(filtered_orders)}</strong> of '
     f"<strong>{len(orders_scoped)}</strong> purchase orders in selected scope. "
-    "Order values and paid amounts are in PKR Millions (Rs. Million).</div>",
-    unsafe_allow_html=True,
+    "Order values and paid amounts are in PKR Millions (Rs. Million).</div>"
 )
-st.markdown(_orders_table_html(filtered_orders), unsafe_allow_html=True)
+_render_html(_orders_table_html(filtered_orders))
 
 # ---------------------------------------------------------------------------
 # Decision & Validation Audit Log
 # ---------------------------------------------------------------------------
 audit_log = st.session_state.get("audit_log", [])
-st.markdown(
-    '<div class="mf-section-title">🗂️ Decision & Validation Audit Log</div>',
-    unsafe_allow_html=True,
+_render_html(
+    '<div class="mf-section-title">🗂️ Decision & Validation Audit Log</div>'
 )
-st.markdown(
+_render_html(
     f'<div class="mf-note">Session audit trail — <strong>{len(audit_log)}</strong> '
     "event(s). Accepted actions and rejected validations are recorded with action type, "
     "reference ID, timestamp, status, and notes. "
-    f"<strong>Last Successful Update:</strong> {_esc(st.session_state.last_updated_at)}.</div>",
-    unsafe_allow_html=True,
+    f"<strong>Last Successful Update:</strong> {_esc(st.session_state.last_updated_at)}.</div>"
 )
-st.markdown(_audit_table_html(audit_log), unsafe_allow_html=True)
+_render_html(_audit_table_html(audit_log))
 
 # ---------------------------------------------------------------------------
 # Footer
 # ---------------------------------------------------------------------------
-st.markdown(
+_render_html(
     '<div class="mf-footer">MEDIFUND AI · Strict 3-department scope: Finance, '
     "Medicine, Procurement · Deterministic decision support in all core controls · "
     "Optional AI executive brief is advisory-only with rule-based offline fallback "
     "and zero mutation authority · Human approval required for all procurement, "
     "budget, and payment actions · All monetary values in PKR Millions "
-    "(Rs. Million).</div>",
-    unsafe_allow_html=True,
+    "(Rs. Million).</div>"
 )

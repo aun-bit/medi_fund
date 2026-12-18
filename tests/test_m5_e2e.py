@@ -9,6 +9,8 @@ Plus duplicate PO rejection, blank invoice acceptance, and headless render check
 
 from __future__ import annotations
 
+import html
+import re
 import time
 from pathlib import Path
 
@@ -308,3 +310,24 @@ def test_headless_ui_renders_without_errors():
     assert "100%" in md and "threshold" in md.lower()
     assert len(at.get("vega_lite_chart")) == 2
     assert len(at.get("download_button")) == 2
+
+
+def test_rendered_markdown_has_no_literal_html_tags():
+    """Custom HTML must render as markup, never as visible literal tags."""
+    at = _run_app()
+    assert not at.exception
+    visible_text = []
+    for element in at.markdown:
+        source = element.value
+        # HTML blocks must be flush-left; 4+ leading spaces render as code.
+        for line in source.splitlines():
+            assert not re.match(r"^[ \t]{4,}<(?:div|span)\b", line), (
+                f"Indented HTML would render literally: {line!r}"
+            )
+        # AppTest stores raw Markdown/HTML source, so strip valid tags and
+        # inspect visible text for escaped or literal tags.
+        visible = html.unescape(re.sub(r"<[^>]+>", "", source))
+        visible_text.append(visible)
+    rendered = "\n".join(visible_text)
+    assert "<div class=" not in rendered
+    assert "<span class=" not in rendered
