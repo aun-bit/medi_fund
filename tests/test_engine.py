@@ -34,10 +34,10 @@ def _new_po(**overrides) -> dict:
         "account_code": "MED-001",
         "item_name": "Urgent Insulin",
         "vendor": "Test Vendor",
-        "order_value_pkr_m": 10.0,
+        "order_value_pkr": 10.0,
         "invoice_id": "",
         "bill_status": "Open Order",
-        "paid_amount_pkr_m": 0.0,
+        "paid_amount_pkr": 0.0,
         "order_date": "2026-12-17",
     }
     base.update(overrides)
@@ -50,10 +50,10 @@ def _cancelled_order() -> dict:
         "account_code": "MED-001",
         "item_name": "Cancelled Test Order",
         "vendor": "Old Vendor",
-        "order_value_pkr_m": 50.0,
+        "order_value_pkr": 50.0,
         "invoice_id": "",
         "bill_status": "Cancelled",
-        "paid_amount_pkr_m": 0.0,
+        "paid_amount_pkr": 0.0,
         "order_date": "2026-11-20",
     }
 
@@ -96,7 +96,7 @@ def test_duplicate_po_and_invoice_rejected(seed_data, valid_codes):
                 po_id="PO-998",
                 invoice_id="INV-501",
                 bill_status="Unpaid Bill",
-                paid_amount_pkr_m=0.0,
+                paid_amount_pkr=0.0,
             ),
             valid_codes,
         )
@@ -127,7 +127,7 @@ def test_unpaid_to_paid_preserves_total_exposure(seed_data):
 
     po = updated[updated["po_id"] == "PO-102"].iloc[0]
     assert po["bill_status"] == "Paid"
-    assert po["paid_amount_pkr_m"] == pytest.approx(20.0)
+    assert po["paid_amount_pkr"] == pytest.approx(20.0)
     # Original DataFrame is not mutated.
     assert orders_df.loc[orders_df["po_id"] == "PO-102", "bill_status"].iloc[0] == "Unpaid Bill"
 
@@ -194,14 +194,14 @@ def test_medicine_stock_days_and_critical_flag(seed_data):
     risk = calculate_stock_risk(stock_df)
     item = risk[risk["item_id"] == "ITEM-01"].iloc[0]
     assert item["Stock_Days"] == pytest.approx(3.0)
-    assert item["Stock_Status"] == "Critical Stock Alert"
+    assert item["Stock_Status"] == "Critical Low Stock"
 
 
 def test_zero_budget_no_division_by_zero(seed_data):
     finance_df, orders_df, _ = seed_data
     zero_finance = finance_df.copy()
     zero_finance.loc[
-        zero_finance["account_code"] == "EMG-003", "revised_budget_pkr_m"
+        zero_finance["account_code"] == "EMG-003", "revised_budget_pkr"
     ] = 0.0
     summary = calculate_budget_summary(zero_finance, orders_df)
     row = summary[summary["account_code"] == "EMG-003"].iloc[0]
@@ -223,5 +223,5 @@ def test_zero_consumption_and_summary_output(seed_data, valid_codes):
     summary = calculate_budget_summary(finance_df, updated)
     alerts = generate_management_summary(summary, risk)
     assert any("Red" in message for message in alerts)
-    assert any("Critical Stock Alert" in message for message in alerts)
+    assert any("Critical Low Stock" in message for message in alerts)
     assert len(alerts) == len(set(alerts))

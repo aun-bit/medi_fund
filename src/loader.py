@@ -2,6 +2,9 @@
 
 All validators raise ``ValueError`` with a clear, user-readable message on
 invalid data. They never silently swallow bad rows.
+
+Monetary columns use the ``*_pkr`` suffix and store PKR millions
+(e.g. ``100.0`` == Rs. 100 million).
 """
 
 from __future__ import annotations
@@ -14,9 +17,9 @@ import pandas as pd
 REQUIRED_FINANCE_COLS = [
     "account_code",
     "head_of_account",
-    "revised_budget_pkr_m",
-    "cash_released_pkr_m",
-    "prior_year_liability_pkr_m",
+    "revised_budget_pkr",
+    "cash_released_pkr",
+    "prior_year_liability_pkr",
     "last_updated",
 ]
 REQUIRED_ORDER_COLS = [
@@ -24,10 +27,10 @@ REQUIRED_ORDER_COLS = [
     "account_code",
     "item_name",
     "vendor",
-    "order_value_pkr_m",
+    "order_value_pkr",
     "invoice_id",
     "bill_status",
-    "paid_amount_pkr_m",
+    "paid_amount_pkr",
     "order_date",
 ]
 REQUIRED_STOCK_COLS = [
@@ -84,6 +87,11 @@ def _validate_iso_dates(series: pd.Series, col: str, name: str) -> None:
 
 
 def validate_finance(finance_df: pd.DataFrame) -> pd.DataFrame:
+    """Validate the finance budget table and return a normalized copy.
+
+    Zero or missing ``revised_budget_pkr`` is intentionally allowed so the
+    deterministic engine can flag the account as ``Review`` downstream.
+    """
     _check_required_cols(finance_df, REQUIRED_FINANCE_COLS, "finance")
     df = finance_df.copy()
 
@@ -93,10 +101,10 @@ def validate_finance(finance_df: pd.DataFrame) -> pd.DataFrame:
         raise ValueError(f"finance contains duplicate account_code values: {dups}")
 
     # Zero or missing revised budget is allowed so the engine can flag Review.
-    df["revised_budget_pkr_m"] = _coerce_numeric(
-        df["revised_budget_pkr_m"], "revised_budget_pkr_m", "finance", allow_missing=True
+    df["revised_budget_pkr"] = _coerce_numeric(
+        df["revised_budget_pkr"], "revised_budget_pkr", "finance", allow_missing=True
     )
-    for col in ("cash_released_pkr_m", "prior_year_liability_pkr_m"):
+    for col in ("cash_released_pkr", "prior_year_liability_pkr"):
         df[col] = _coerce_numeric(df[col], col, "finance")
 
     _validate_iso_dates(df["last_updated"], "last_updated", "finance")
@@ -104,6 +112,7 @@ def validate_finance(finance_df: pd.DataFrame) -> pd.DataFrame:
 
 
 def validate_orders(orders_df: pd.DataFrame, valid_account_codes: set[str]) -> pd.DataFrame:
+    """Validate procurement orders against the known finance account codes."""
     _check_required_cols(orders_df, REQUIRED_ORDER_COLS, "procurement_orders")
     df = orders_df.copy()
     valid_codes = {str(c) for c in valid_account_codes}
@@ -129,26 +138,26 @@ def validate_orders(orders_df: pd.DataFrame, valid_account_codes: set[str]) -> p
     if invalid_statuses:
         raise ValueError(f"procurement_orders contains invalid bill_status values: {invalid_statuses}")
 
-    df["order_value_pkr_m"] = _coerce_numeric(
-        df["order_value_pkr_m"], "order_value_pkr_m", "procurement_orders"
+    df["order_value_pkr"] = _coerce_numeric(
+        df["order_value_pkr"], "order_value_pkr", "procurement_orders"
     )
-    if (df["order_value_pkr_m"] <= 0).any():
-        raise ValueError("procurement_orders order_value_pkr_m must be > 0")
+    if (df["order_value_pkr"] < 0).any():
+        raise ValueError("procurement_orders order_value_pkr must be >= 0")
 
-    df["paid_amount_pkr_m"] = _coerce_numeric(
-        df["paid_amount_pkr_m"], "paid_amount_pkr_m", "procurement_orders"
+    df["paid_amount_pkr"] = _coerce_numeric(
+        df["paid_amount_pkr"], "paid_amount_pkr", "procurement_orders"
     )
 
     paid_mask = df["bill_status"] == "Paid"
-    paid_amount = df.loc[paid_mask, "paid_amount_pkr_m"]
-    order_value = df.loc[paid_mask, "order_value_pkr_m"]
+    paid_amount = df.loc[paid_mask, "paid_amount_pkr"]
+    order_value = df.loc[paid_mask, "order_value_pkr"]
     if not np.allclose(paid_amount, order_value, rtol=0.0, atol=1e-9):
         raise ValueError(
-            "procurement_orders: Paid orders must have paid_amount_pkr_m equal to order_value_pkr_m"
+            "procurement_orders: Paid orders must have paid_amount_pkr equal to order_value_pkr"
         )
-    if not np.allclose(df.loc[~paid_mask, "paid_amount_pkr_m"], 0.0, rtol=0.0, atol=1e-9):
+    if not np.allclose(df.loc[~paid_mask, "paid_amount_pkr"], 0.0, rtol=0.0, atol=1e-9):
         raise ValueError(
-            "procurement_orders: Non-Paid orders must have paid_amount_pkr_m equal to 0.0"
+            "procurement_orders: Non-Paid orders must have paid_amount_pkr equal to 0.0"
         )
 
     _validate_iso_dates(df["order_date"], "order_date", "procurement_orders")
@@ -156,6 +165,7 @@ def validate_orders(orders_df: pd.DataFrame, valid_account_codes: set[str]) -> p
 
 
 def validate_stock(stock_df: pd.DataFrame, valid_account_codes: set[str]) -> pd.DataFrame:
+    """Validate the medicine stock table against the known account codes."""
     _check_required_cols(stock_df, REQUIRED_STOCK_COLS, "medicine_stock")
     df = stock_df.copy()
     valid_codes = {str(c) for c in valid_account_codes}
@@ -174,8 +184,17 @@ def validate_stock(stock_df: pd.DataFrame, valid_account_codes: set[str]) -> pd.
     if invalid_tiers:
         raise ValueError(f"medicine_stock contains invalid priority_tier values: {invalid_tiers}")
 
-    for col in ("usable_stock_units", "avg_daily_consumption"):
-        df[col] = _coerce_numeric(df[col], col, "medicine_stock")
+    df["usable_stock_units"] = _coerce_numeric(
+        df["usable_stock_units"], "usable_stock_units", "medicine_stock"
+    )
+    # Missing consumption is non-blocking: downstream maps it to
+    # "No Consumption Data" (Stock_Status).
+    df["avg_daily_consumption"] = _coerce_numeric(
+        df["avg_daily_consumption"],
+        "avg_daily_consumption",
+        "medicine_stock",
+        allow_missing=True,
+    )
 
     _validate_iso_dates(df["expiry_date"], "expiry_date", "medicine_stock")
     return df

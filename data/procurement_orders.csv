@@ -1,4 +1,4 @@
-po_id,account_code,item_name,vendor,order_value_pkr_m,invoice_id,bill_status,paid_amount_pkr_m,order_date
+po_id,account_code,item_name,vendor,order_value_pkr,invoice_id,bill_status,paid_amount_pkr,order_date
 PO-101,MED-001,IV Antibiotics Batch A,Alpha Pharma,60.0,INV-501,Paid,60.0,2026-11-01
 PO-102,MED-001,Emergency Insulin Supply,Beta Meds,20.0,INV-502,Unpaid Bill,0.0,2026-11-20
 PO-103,MED-001,Cardiac Emergency Kits,Gamma Health,15.0,,Open Order,0.0,2026-12-10
