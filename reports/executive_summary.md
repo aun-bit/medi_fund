@@ -1,6 +1,6 @@
 # MEDIFUND AI — Executive Summary
 
-Generated: 2026-12-18T21:15:47+00:00  
+Generated: 2026-12-18T21:27:04+00:00  
 Scope: Pakistan-only healthcare capacity, FY 2026-27 budget/cash-release reconciliation, inventory and procurement evaluation  
 Audited source reports: `reports/budget_audit.json`, `reports/ops_analytics.json`  
 Units: PKR millions for budget, release, commitment, expenditure, payable and vendor bid values; PKR for SKU stock values; rates in percent.

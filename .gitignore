@@ -1,0 +1,21 @@
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local environment / secrets
+.env
+.env.*
+*.pem
+
+# Temporary staging / hand-off exploded directory
+reports/medifund_handoff_bundle/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

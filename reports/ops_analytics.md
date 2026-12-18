@@ -1,6 +1,6 @@
 # MEDIFUND AI — Supply-Chain, Capacity & Procurement Analytics
 
-Generated: 2026-12-19T02:01:47  
+Generated: 2026-12-19T02:27:03  
 Scope: Pakistan-only, canonical clean data + master allow-lists  
 Units: stock values in PKR; vendor bids in PKR millions; rates in %
 

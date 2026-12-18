@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T21:15:47+00:00",
+  "generated_at": "2026-12-18T21:27:04+00:00",
   "summary_markdown": "executive_summary.md",
   "summary_docx": "executive_summary.docx",
   "sources": {
     "budget_audit": {
       "path": "D:\\Github\\MEDIFUND AI\\medi_fund\\reports\\budget_audit.json",
-      "generated_at": "2026-12-19T01:57:30",
+      "generated_at": "2026-12-19T02:27:02",
       "units": "PKR millions (Rs. Million)",
       "budget_years": [
         "2026-27"
@@ -18,7 +18,7 @@
     },
     "ops_analytics": {
       "path": "D:\\Github\\MEDIFUND AI\\medi_fund\\reports\\ops_analytics.json",
-      "generated_at": "2026-12-19T02:01:47",
+      "generated_at": "2026-12-19T02:27:03",
       "reconciliation_all_passed": true,
       "checks_total": 23,
       "checks_passed": 23,

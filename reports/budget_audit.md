@@ -1,6 +1,6 @@
 # MEDIFUND AI — Budget, Ledger & Payables Reconciliation
 
-Generated: 2026-12-19T01:57:30  
+Generated: 2026-12-19T02:27:02  
 Scope: FY 2026-27, account codes A03927 / A03305 / A03942  
 Units: PKR millions (Rs. Million)  
 Reconciliation tolerance: ±0.01 Rs. M
