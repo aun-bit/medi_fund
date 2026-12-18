@@ -10,6 +10,7 @@ Plus duplicate PO rejection, blank invoice acceptance, and headless render check
 from __future__ import annotations
 
 import html
+import json
 import re
 import time
 from pathlib import Path
@@ -331,3 +332,17 @@ def test_rendered_markdown_has_no_literal_html_tags():
     rendered = "\n".join(visible_text)
     assert "<div class=" not in rendered
     assert "<span class=" not in rendered
+
+
+def test_chart_specs_avoid_invalid_scale_bindings_and_dotted_fields():
+    """Altair specs must not bind nominal scales or use dotted field names."""
+    at = _run_app()
+    charts = at.get("vega_lite_chart")
+    assert len(charts) == 2
+    specs = [json.loads(chart.proto.spec) for chart in charts]
+    for spec in specs:
+        assert "params" not in spec
+        assert "bind" not in json.dumps(spec)
+    commitment_spec = json.dumps(specs[1])
+    assert "Amount_Rs_M" in commitment_spec
+    assert "Amount (Rs. M)" not in commitment_spec

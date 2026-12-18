@@ -129,6 +129,7 @@ header[data-testid="stHeader"] {
 .mf-hero::before {
   content: "";
   position: absolute;
+  pointer-events: none;
   width: 280px;
   height: 280px;
   right: -80px;
@@ -139,6 +140,7 @@ header[data-testid="stHeader"] {
 .mf-hero::after {
   content: "";
   position: absolute;
+  pointer-events: none;
   width: 190px;
   height: 190px;
   left: -70px;
@@ -243,6 +245,7 @@ header[data-testid="stHeader"] {
 .mf-kpi::after {
   content: "";
   position: absolute;
+  pointer-events: none;
   width: 130px;
   height: 130px;
   right: -45px;
@@ -295,6 +298,7 @@ header[data-testid="stHeader"] {
 .mf-section-title::before {
   content: "";
   display: inline-block;
+  pointer-events: none;
   width: 6px;
   height: 22px;
   border-radius: 999px;
@@ -513,7 +517,7 @@ table.mf-table td.num, table.mf-table th.num {
   background: #E2E8F0;
   overflow: hidden;
 }
-.runway-fill { height: 100%; border-radius: 999px; }
+.runway-fill { height: 100%; border-radius: 999px; pointer-events: none; }
 .runway-critical { background: linear-gradient(90deg, #F97316, #EF4444); }
 .runway-low { background: linear-gradient(90deg, #F59E0B, #F97316); }
 .runway-adequate { background: linear-gradient(90deg, #10B981, #2563EB); }
@@ -545,9 +549,10 @@ table.mf-table td.num, table.mf-table th.num {
   border-radius: 999px;
   background: #E2E8F0;
 }
-.mf-hbar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #2563EB, #7C3AED); }
+.mf-hbar-fill { height: 100%; border-radius: 999px; pointer-events: none; background: linear-gradient(90deg, #2563EB, #7C3AED); }
 .mf-threshold-line {
   position: absolute;
+  pointer-events: none;
   top: -5px;
   bottom: -5px;
   width: 0;
@@ -1044,7 +1049,6 @@ def _altair_exposure_chart(summary_df: pd.DataFrame):
             labelLimit=220,
         )
         .configure_view(strokeWidth=0)
-        .interactive()
     )
 
 
@@ -1055,7 +1059,7 @@ def _altair_commitment_chart(summary_df: pd.DataFrame):
         id_vars=["head_of_account"],
         value_vars=["Paid", "Unpaid_Bills", "Open_Orders"],
         var_name="Bucket",
-        value_name="Amount",
+        value_name="Amount_Rs_M",
     )
     melt["Bucket"] = melt["Bucket"].map(
         {
@@ -1064,13 +1068,13 @@ def _altair_commitment_chart(summary_df: pd.DataFrame):
             "Open_Orders": "Open Orders",
         }
     )
-    melt["Amount (Rs. M)"] = melt["Amount"].astype(float)
+    melt["Amount_Rs_M"] = melt["Amount_Rs_M"].astype(float)
     return (
         alt.Chart(melt)
         .mark_bar(cornerRadius=6)
         .encode(
             y=alt.Y("head_of_account:N", title=None, sort=None),
-            x=alt.X("Amount (Rs. M):Q", title="Amount (Rs. Million)"),
+            x=alt.X("Amount_Rs_M:Q", title="Amount (Rs. Million)"),
             color=alt.Color(
                 "Bucket:N",
                 scale=alt.Scale(
@@ -1083,7 +1087,7 @@ def _altair_commitment_chart(summary_df: pd.DataFrame):
                 alt.Tooltip("head_of_account:N", title="Head of Account"),
                 alt.Tooltip("Bucket:N", title="Bucket"),
                 alt.Tooltip(
-                    "Amount (Rs. M):Q",
+                    "Amount_Rs_M:Q",
                     title="Amount (Rs. Million)",
                     format=".2f",
                 ),
@@ -1098,7 +1102,6 @@ def _altair_commitment_chart(summary_df: pd.DataFrame):
             labelLimit=220,
         )
         .configure_view(strokeWidth=0)
-        .interactive()
     )
 
 
