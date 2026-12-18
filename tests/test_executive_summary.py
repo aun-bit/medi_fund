@@ -390,6 +390,19 @@ def test_handoff_bundle_separates_audited_records_from_synthetic_fixtures(
             "executive_summary_verification.json",
         }.issubset(report_entries)
 
+        # Dashboard files included so the bundled frontend tests stay runnable.
+        assert {
+            "streamlit_app.py",
+            "dashboard_utils.py",
+            "app_pages/overview.py",
+            "app_pages/finance.py",
+            "app_pages/supply_chain.py",
+            "app_pages/capacity.py",
+            "app_pages/procurement.py",
+            "app_pages/assurance.py",
+            ".streamlit/config.toml",
+        }.issubset(rel_names)
+
         # Manifest checksums and classification.
         manifest = json.loads(zf.read(f"{prefix}MANIFEST.json"))
         assert manifest["checks"]["dataset_verification"] == "PASS"
@@ -423,6 +436,12 @@ def test_handoff_bundle_separates_audited_records_from_synthetic_fixtures(
                 assert entry["category"] == "synthetic_fixtures"
             elif entry["path"].startswith("reports/"):
                 assert entry["category"] == "derived_reports"
+            elif (
+                entry["path"] in {"streamlit_app.py", "dashboard_utils.py"}
+                or entry["path"].startswith("app_pages/")
+                or entry["path"] == ".streamlit/config.toml"
+            ):
+                assert entry["category"] == "dashboard_code"
 
         readme = zf.read(f"{prefix}README.md").decode("utf-8")
         assert "Synthetic Fixture vs. Audited Record Separation" in readme

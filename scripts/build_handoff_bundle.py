@@ -6,6 +6,8 @@ reports:
 - ``audited_data/clean`` + ``audited_data/master``: schema-locked audited CSVs
 - ``reports``: reconciled JSON/Markdown outputs and executive summary
 - ``scripts`` + ``tests`` + ``requirements.txt``: reproducible pipeline/tests
+- ``streamlit_app.py`` + ``dashboard_utils.py`` + ``app_pages/`` +
+  ``.streamlit/config.toml``: read-only Streamlit analytics dashboard
 - ``synthetic_fixtures``: documentation-only isolation area; pytest fixtures
   are generated in temporary directories at runtime and never mixed with
   audited records.
@@ -64,6 +66,7 @@ def _bundle_readme(
     report_count: int,
     script_count: int,
     test_count: int,
+    dashboard_count: int,
 ) -> str:
     lines = [
         "# MEDIFUND AI — Clean Hand-Off Bundle",
@@ -76,6 +79,7 @@ def _bundle_readme(
         f"- `audited_data/master/` — {master_count} master allow-list CSVs used for entity-scoped filtering.",
         f"- `reports/` — {report_count} reconciled report files (JSON, Markdown, DOCX executive summary + verification register).",
         f"- `scripts/` — {script_count} reproducible pipeline scripts.",
+        f"- `streamlit_app.py`, `dashboard_utils.py`, `app_pages/`, `.streamlit/config.toml` — {dashboard_count} Streamlit dashboard files.",
         f"- `tests/` — {test_count} regression test modules; synthetic CSV/XLSX/PDF fixtures are generated only in temporary pytest directories at runtime.",
         "- `synthetic_fixtures/` — reserved isolation area; contains documentation only and never holds audited records.",
         "- `MANIFEST.json` — SHA-256 checksums and classification for every bundled file (manifest itself excluded from the file list).",
@@ -96,6 +100,7 @@ def _bundle_readme(
         "python scripts/generate_executive_summary.py",
         "python scripts/build_handoff_bundle.py",
         "python -m pytest -v",
+        "streamlit run streamlit_app.py",
         "```",
         "",
     ]
@@ -271,6 +276,29 @@ def build_bundle(
             "pipeline_code",
             "test_configuration",
         )
+    dashboard_files = [
+        root / "streamlit_app.py",
+        root / "dashboard_utils.py",
+        *sorted((root / "app_pages").glob("*.py")),
+    ]
+    for path in dashboard_files:
+        if not path.is_file():
+            raise FileNotFoundError(f"Missing dashboard file for bundle: {path}")
+        copy_bundled(
+            path,
+            path.relative_to(root).as_posix(),
+            "dashboard_code",
+            "frontend",
+        )
+    theme_path = root / ".streamlit" / "config.toml"
+    if not theme_path.is_file():
+        raise FileNotFoundError(f"Missing dashboard theme for bundle: {theme_path}")
+    copy_bundled(
+        theme_path,
+        ".streamlit/config.toml",
+        "dashboard_code",
+        "theme",
+    )
 
     # Synthetic fixture isolation documentation.
     synthetic_readme = stage_root / "synthetic_fixtures" / "README.md"
@@ -293,6 +321,9 @@ def build_bundle(
         if e["category"] == "pipeline_code" and e["subcategory"] == "script"
     )
     test_count = sum(1 for e in entries if e["category"] == "test_code")
+    dashboard_count = sum(
+        1 for e in entries if e["category"] == "dashboard_code"
+    )
     bundle_readme = stage_root / "README.md"
     bundle_readme.write_text(
         _bundle_readme(
@@ -303,6 +334,7 @@ def build_bundle(
             report_count=report_count,
             script_count=script_count,
             test_count=test_count,
+            dashboard_count=dashboard_count,
         ),
         encoding="utf-8",
     )
@@ -321,7 +353,8 @@ def build_bundle(
         "root_folder": bundle_name,
         "description": (
             "Clean MEDIFUND AI hand-off bundle separating audited records, "
-            "derived reports, pipeline/test code, and synthetic-fixture isolation."
+            "derived reports, pipeline/test/dashboard code, and "
+            "synthetic-fixture isolation."
         ),
         "classification": {
             "audited_records": [
@@ -330,6 +363,12 @@ def build_bundle(
             ],
             "derived_reports": ["reports/*"],
             "pipeline_code": ["scripts/*.py", "pytest.ini", "requirements.txt"],
+            "dashboard_code": [
+                "streamlit_app.py",
+                "dashboard_utils.py",
+                "app_pages/*.py",
+                ".streamlit/config.toml",
+            ],
             "test_code": ["tests/*.py"],
             "synthetic_fixtures": ["synthetic_fixtures/README.md"],
             "documentation": ["README.md"],
@@ -339,6 +378,7 @@ def build_bundle(
             "audited_master_csvs": master_count,
             "derived_report_files": report_count,
             "pipeline_scripts": script_count,
+            "dashboard_files": dashboard_count,
             "test_files": test_count,
             "synthetic_fixture_files": sum(
                 1 for e in entries if e["category"] == "synthetic_fixtures"
